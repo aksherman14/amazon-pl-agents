@@ -1,8 +1,8 @@
 {
   "id": "rolling-knife-sharpener",
-  "name": "Premium rolling knife sharpener (metal body, N52 magnetic 4-angle block)",
+  "name": "Rolling knife sharpener \u2014 steel roller, N52 magnetic 4-angle block",
   "category": "Kitchen & Dining \u203a Knife Sharpeners",
-  "summary": "15.6K units/mo niche. Mass sellers sit at $39.99; Orivix holds $59.99 for 12+ months at ~1,000/mo with only 373 reviews. Launch a better-built version at $59.99.",
+  "summary": "15.6K units/mo niche, all private label at $39.99. Margin calculated at the LOWEST comparable price ($38.85 = Bogoni 180-day avg), steady-state ads 8%; launch ads shown separately.",
   "amazon": {
     "search_url": "https://www.amazon.com/s?k=rolling+knife+sharpener",
     "amazon_sells": false,
@@ -90,7 +90,8 @@
         "reviews": 3200,
         "rating": 4.5,
         "monthly_units": 1000,
-        "is_private_label": true
+        "is_private_label": true,
+        "comparable": false
       },
       {
         "asin": "B0DK7P1TMC",
@@ -100,7 +101,8 @@
         "reviews": 4500,
         "rating": 4.6,
         "monthly_units": 1000,
-        "is_private_label": false
+        "is_private_label": false,
+        "comparable": false
       },
       {
         "asin": "B09FWWDFF9",
@@ -109,7 +111,8 @@
         "price": 129.95,
         "reviews": 6500,
         "monthly_units": 2000,
-        "is_private_label": false
+        "is_private_label": false,
+        "comparable": false
       },
       {
         "asin": "B0GZHR7SX1",
@@ -118,7 +121,8 @@
         "price": 179.0,
         "reviews": 113,
         "monthly_units": 1000,
-        "is_private_label": false
+        "is_private_label": false,
+        "comparable": false
       },
       {
         "asin": "B089HXZVQS",
@@ -127,11 +131,15 @@
         "price": 19.19,
         "reviews": 2200,
         "monthly_units": 900,
-        "is_private_label": false
+        "is_private_label": false,
+        "comparable": false
       }
     ]
   },
-  "history": {},
+  "history": {
+    "bsr_summary": "Keepa Pro sub-rank current/90d/365d: AIERLIAN #3/#4/#5, Bogoni #17/#14/#19, Orivix #25/#33/#49 \u2014 stable, no spikes",
+    "new_listings_share": 0.4
+  },
   "restrictions": {
     "can_list": null,
     "note": "Seller Central inactive"
@@ -178,10 +186,10 @@
     }
   ],
   "improved_spec": [
-    "Metal roller body + steel axle, screwed discs (#400/#1000 diamond, ceramic hone)",
-    "N52 magnets, non-slip rubber face",
-    "4-angle taller block (15/17/20/22\u00b0)",
-    "Premium gift box, angle guide card"
+    "Steel roller with screwed (not glued) #400/#1000 diamond + ceramic discs",
+    "N52 magnets, rubber non-slip face",
+    "Taller 4-angle block (15/17/20/22\u00b0) for 8\u201310\" chef knives",
+    "Gift box + angle guide card"
   ],
   "bundle": {
     "items": [
@@ -196,45 +204,46 @@
   },
   "manufacturers": [
     {
+      "name": "Shenzhen Bothwinner Plastic Electronic Factory",
+      "url": "https://www.alibaba.com/product-detail/_1601535154574.html",
+      "type": "Manufacturer",
+      "years": 23,
+      "unit_price": 6.99,
+      "moq": 100,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Custom Manufacturer, 23 yrs; steel roller already; tiers $6.67 (100+) / $6.39 (500+) / $6.25 (1000+). $6.99 = 500-tier + est. $0.60 for N52 magnets & taller 4-angle block (confirm by RFQ)"
+    },
+    {
+      "name": "Henan Dibangni Industrial Development Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601427776228.html",
+      "type": "Manufacturer",
+      "years": 4,
+      "unit_price": 9.07,
+      "moq": 10,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Tiers $8.47 (10+) / $7.97 (2000+) / $7.47 (5000+); +$0.60 upgrade"
+    },
+    {
       "name": "Fujian Shunchang Shengsheng Wood Industry Limited Company",
       "url": "https://www.alibaba.com/product-detail/_1601697449720.html",
       "type": "Manufacturer",
-      "audited_by": "Alibaba Verified",
       "years": 7,
-      "unit_price": 10.5,
+      "unit_price": 9.4,
       "moq": 200,
       "trade_assurance": true,
-      "notes": "Custom Manufacturer; $9.90 (200\u2013499), $8.80 (500\u20134,999), $5.80 (5,000+); $10.50 = listed $8.80 + est. $1.70 for metal body upgrade (confirm by RFQ)"
-    },
-    {
-      "name": "Shenzhen Kworth Household Product Co., Ltd.",
-      "url": "https://www.alibaba.com/product-detail/_1601514473924.html",
-      "type": "Manufacturer",
-      "years": 3,
-      "unit_price": 11.5,
-      "moq": 10,
-      "trade_assurance": true,
-      "notes": "5-angle (12/15/17/19/22\u00b0) version already tooled; $11.50 incl. est. upgrade"
-    },
-    {
-      "name": "Yangjiang Amber Industrial Co., Ltd.",
-      "url": "https://www.alibaba.com/product-detail/_1601103453346.html",
-      "type": "Manufacturer",
-      "years": 9,
-      "unit_price": 17.0,
-      "trade_assurance": true,
-      "notes": "Custom Manufacturer in Yangjiang (knife-making hub); higher price, premium option"
+      "country": "CN",
+      "notes": "Custom Manufacturer; $8.80 (500+), $5.80 (5000+); +$0.60 upgrade; walnut wood version"
     }
   ],
   "costs": {
-    "sell_price": 59.99,
+    "sell_price": 39.99,
     "fba_fee": 5.3,
     "fba_fee_source": "2026 fee table, large standard 1.25\u20131.5 lb + 3.5% fuel",
     "freight_per_unit": 1.0,
-    "duty_rate": 0.4,
-    "packaging_per_unit": 0.5,
-    "price_proof_asin": "B0DVB2VDF2"
+    "packaging_per_unit": 0.5
   },
-  "mid_competitor_daily_units": 8,
-  "assumptions": "40% China duty, $1.00/unit sea freight to FBA, ads 15% of sales, 3% returns, factory price incl. est. metal-body upgrade. Verify FBA fee in Revenue Calculator and get RFQ quotes. First order sized on ~8 sales/day (a quarter of Orivix's pace) for a new listing."
+  "mid_competitor_daily_units": 10,
+  "assumptions": "Lowest comparable price $38.85; 40% China duty; $1.00/unit sea freight to FBA; FBA $5.30 (2026 table, 1.26 lb); ads 8% steady state (15% for first 3 months shown separately); 3% returns. Factory price includes est. upgrade cost \u2014 confirm by RFQ and samples."
 }

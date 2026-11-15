@@ -18,8 +18,11 @@ MAX_SEASONALITY_RATIO = 2.0      # best month units / worst month units
 
 # --- Profit gates ---
 DEFAULT_DUTY = 0.40              # China: Sec.301 + 12.5% forced-labor 301 + MFN (conservative)
+DUTY_BY_COUNTRY = {'CN': 0.40, 'IN': 0.20, 'VN': 0.20, 'PK': 0.20, 'TR': 0.20}  # non-China = assumed, verify HTS
 REFERRAL_FEE = 0.15              # most categories; override per product
-TACOS = 0.15                     # ad spend as % of revenue (launch-weighted avg)
+TACOS = 0.08                     # steady-state ad spend (% of revenue) used for the margin gate
+LAUNCH_TACOS = 0.15              # first ~3 months; shown as launch cost, not in margin
+LAUNCH_MONTHS = 3
 RETURNS_RESERVE = 0.03
 MIN_NET_MARGIN = 0.30
 MIN_ROI = 0.80                   # net profit / landed cost

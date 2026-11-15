@@ -71,10 +71,12 @@ def evaluate(p: dict) -> dict:
                     stab["metrics"] = s["metrics"]
         if not any(t.get("keepa") for t in tops):
             stab["flags"].append("No Keepa price data")
-    if not h.get("bsr"):
-        warns.append("Sales-rank spike check not done (needs Keepa Pro)")
-    if not h.get("sellers"):
-        warns.append("Seller-count trend not checked (needs Keepa Pro)")
+    if not h.get("bsr") and not h.get("bsr_summary"):
+        warns.append("Sales-rank spike check not done")
+    if not h.get("sellers") and h.get("new_listings_share") is None:
+        warns.append("New-competitor trend not checked")
+    if (h.get("new_listings_share") or 0) > C.MAX_SELLER_GROWTH_90D:
+        fails.append(f"{h['new_listings_share']:.0%} of top listings launched in last 6 months — crowding fast")
     for f in stab["flags"]:
         (warns if f.startswith("Seasonal") else fails).append(f)
     # Price basis = LOWEST price among comparable sellers doing >=300/mo (Ali's rule),
@@ -101,9 +103,10 @@ def evaluate(p: dict) -> dict:
     # --- Economics (on best verified factory) ---
     econ = order = cash = None
     if mfrs and costs.get("fba_fee"):
-        best = min(mfrs, key=lambda m: m.get("unit_price") or 1e9)
+        best = min(mfrs, key=lambda m: (m.get("country", "CN") != "CN", m.get("unit_price") or 1e9))  # China first
+        duty = C.DUTY_BY_COUNTRY.get(best.get("country", "CN"), C.DEFAULT_DUTY) if costs.get("duty_rate") is None else costs["duty_rate"]
         landed = landed_cost(best["unit_price"], costs.get("freight_per_unit", 0),
-                             costs.get("duty_rate", 0), costs.get("packaging_per_unit", 0))
+                             duty, costs.get("packaging_per_unit", 0))
         bundle_items = (p.get("bundle") or {}).get("items", [])
         landed = round(landed + sum(i.get("unit_cost") or 0 for i in bundle_items if (p.get("bundle") or {}).get("included", True)), 2)
         econ = unit_economics(use_price, landed, costs["fba_fee"],
@@ -117,7 +120,11 @@ def evaluate(p: dict) -> dict:
         order = first_order(p.get("mid_competitor_daily_units") or 0, best.get("moq"))
         if order["note"]:
             warns.append(order["note"])
-        cash = cash_needed(order["units"], landed, sell_price=use_price)
+        monthly = (p.get("mid_competitor_daily_units") or 0) * 30
+        extra_launch_ads = round(monthly * C.LAUNCH_MONTHS * use_price * (C.LAUNCH_TACOS - C.TACOS), 2)
+        cash = cash_needed(order["units"], landed, sell_price=use_price, launch_ads=extra_launch_ads)
+        econ["launch_ads_extra"] = extra_launch_ads
+        econ["net_at_launch_ads"] = round(econ["net_profit"] - use_price * (C.LAUNCH_TACOS - C.TACOS), 2)
     else:
         fails.append("Economics incomplete (need factory price + FBA fee from Revenue Calculator)")
 

@@ -80,10 +80,12 @@ def format_product(p: dict, ev: dict) -> list[str]:
         L.append(f"Sell {money(econ['sell_price'])} − landed {money(econ['landed_cost'])} − FBA {money(econ['fba_fee'])} "
                  f"− referral {money(econ['referral_fee'])} − ads {money(econ['ads'])} − returns {money(econ['returns_reserve'])}")
         L.append(f"= <b>{money(econ['net_profit'])} net</b> · margin {econ['net_margin']:.0%} · ROI {econ['roi']:.0%} · breakeven {money(econ['breakeven_price'])}")
+        if "net_at_launch_ads" in econ:
+            L.append(f"Launch months (ads 15%): {money(econ['net_at_launch_ads'])}/unit · extra launch ad budget {money(econ['launch_ads_extra'])}")
     if order and cash:
         L.append("\n<b>📦 First order</b>")
         L.append(f"{order['units']} units ({order['basis_daily_units']}/day × {order['days']}d + {order['buffer']:.0%} buffer)")
-        L.append(f"Cash: stock {money(cash['stock'])} + samples {money(cash['samples'])} + launch ads {money(cash['launch_ads'])} = <b>{money(cash['total'])}</b>")
+        L.append(f"Cash: stock {money(cash['stock'])} + samples {money(cash['samples'])} + extra launch ads {money(cash['launch_ads'])} = <b>{money(cash['total'])}</b>")
 
     if ev["warnings"]:
         L.append("\n<b>⚠️ Watch</b>")

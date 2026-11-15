@@ -49,7 +49,7 @@ def test_keepa_summary_path():
         t["keepa"] = {"now": 29.99, "avg90": 29.5, "avg180": 29.8, "drops_per_month": 0.7}
     ev = evaluate(p)
     assert ev["verdict"] == "GO", ev["fails"]
-    assert any("Keepa Pro" in w for w in ev["warnings"])
+    assert any("not checked" in w or "not done" in w for w in ev["warnings"])
     p["amazon"]["top_listings"][0]["keepa"]["now"] = 39.99   # pumped
     assert evaluate(p)["verdict"] == "NO-GO"
 
