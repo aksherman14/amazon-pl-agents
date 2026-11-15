@@ -22,6 +22,11 @@ def main(dry: bool) -> int:
     go, rejected = 0, []
     for f in files:
         p = json.loads(f.read_text())
+        if "notice" in p:  # plain message, e.g. a correction
+            print(p["notice"]) if dry else send(p["notice"])
+            if not dry:
+                f.unlink()
+            continue
         ev = evaluate(p)
         p["evaluation"] = {k: ev[k] for k in ("verdict", "fails", "warnings")}
         if ev["verdict"] == "GO":

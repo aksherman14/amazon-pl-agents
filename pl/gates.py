@@ -77,18 +77,12 @@ def evaluate(p: dict) -> dict:
         warns.append("Seller-count trend not checked (needs Keepa Pro)")
     for f in stab["flags"]:
         (warns if f.startswith("Seasonal") else fails).append(f)
-    # size and price on the 12-month median, not today's price
-    price_basis = stab["metrics"].get("price_median_365d") or sell
-    proof = costs.get("price_proof_asin")
-    if proof:
-        pl = next((t for t in tops if t.get("asin") == proof), None)
-        k = (pl or {}).get("keepa") or {}
-        if pl and k.get("avg180") and (pl.get("monthly_units") or 0) >= 300:
-            price_basis = k["avg180"]
-            warns.append(f"Priced as premium: proof listing {pl.get('brand')} holds ${k['avg180']:.2f} (180-day avg) at ~{pl['monthly_units']}/mo")
-        else:
-            fails.append("Premium price proof listing missing Keepa history or sales")
-    use_price = min(sell, price_basis) if price_basis else sell
+    # Price basis = LOWEST price among comparable sellers doing >=300/mo (Ali's rule),
+    # and never above their 180-day averages.
+    comps = [t for t in tops if t.get("comparable", True) and (t.get("monthly_units") or 0) >= 300 and t.get("price")]
+    lows = [t["price"] for t in comps] + [((t.get("keepa") or {}).get("avg180")) for t in comps if (t.get("keepa") or {}).get("avg180")]
+    use_price = min([sell] + [x for x in lows if x]) if lows else sell
+    proof = None
 
     # --- Complaints ---
     fixable = [c for c in p.get("complaints", []) if c.get("fixable") and not c.get("competitor_fixed")]
@@ -115,7 +109,7 @@ def evaluate(p: dict) -> dict:
         econ = unit_economics(use_price, landed, costs["fba_fee"],
                               costs.get("referral_fee", C.REFERRAL_FEE))
         econ["factory"] = best.get("name")
-        econ["price_basis"] = "premium, proven by competitor 180-day avg" if proof else ("market median" if use_price != sell else "current")
+        econ["price_basis"] = "lowest comparable seller price"
         if econ["net_margin"] < C.MIN_NET_MARGIN:
             fails.append(f"Net margin {econ['net_margin']:.0%} < {C.MIN_NET_MARGIN:.0%}")
         if econ["roi"] < C.MIN_ROI:
