@@ -83,6 +83,23 @@ def check(price: list, bsr: list | None = None, sellers: list | None = None,
     return {"metrics": m, "flags": flags, "stable": not flags}
 
 
+def check_summary(s: dict) -> dict:
+    """Keepa free-tier stats: {now, avg90, avg180, low_365, high_365, drops_per_month}."""
+    flags, m = [], {}
+    now, a90, a180 = s.get("now"), s.get("avg90"), s.get("avg180")
+    if not (now and a90 and a180):
+        return {"metrics": m, "flags": ["No Keepa price stats"], "stable": False}
+    m.update(price_now=now, price_median_90d=a90, price_median_365d=a180,
+             price_max_30d_swing=round(max(abs(now / a90 - 1), abs(a90 / a180 - 1)), 3))
+    if abs(now / a180 - 1) > C.MAX_CURRENT_VS_MEDIAN:
+        flags.append(f"Price now ${now:.2f} is {now / a180 - 1:+.0%} vs 180-day average ${a180:.2f}")
+    if abs(a90 / a180 - 1) > C.MAX_PRICE_CHANGE_30D:
+        flags.append(f"90-day avg moved {a90 / a180 - 1:+.0%} vs 180-day — unstable pricing")
+    if (s.get("drops_per_month") or 0) > 4:
+        flags.append(f"{s['drops_per_month']} price drops/month — price war")
+    return {"metrics": m, "flags": flags, "stable": not flags}
+
+
 def _window_pairs(series, days):
     end = _d(series[-1][0])
     start = end - timedelta(days=days)

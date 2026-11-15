@@ -42,3 +42,13 @@ def test_message_fits_telegram():
     ev = evaluate(P)
     msgs = format_product(P, ev)
     assert all(len(m) <= 4096 for m in msgs)
+
+def test_keepa_summary_path():
+    p = copy.deepcopy(P); p["history"] = {}
+    for t in p["amazon"]["top_listings"]:
+        t["keepa"] = {"now": 29.99, "avg90": 29.5, "avg180": 29.8, "drops_per_month": 0.7}
+    ev = evaluate(p)
+    assert ev["verdict"] == "GO", ev["fails"]
+    assert any("Keepa Pro" in w for w in ev["warnings"])
+    p["amazon"]["top_listings"][0]["keepa"]["now"] = 39.99   # pumped
+    assert evaluate(p)["verdict"] == "NO-GO"

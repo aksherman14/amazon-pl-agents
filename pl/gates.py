@@ -2,7 +2,7 @@
 from __future__ import annotations
 from . import config as C
 from .calc import landed_cost, unit_economics, first_order, cash_needed
-from .stability import check as stability_check
+from .stability import check as stability_check, check_summary
 
 
 def is_trader(m: dict) -> bool:
@@ -57,7 +57,22 @@ def evaluate(p: dict) -> dict:
 
     # --- Stability ---
     h = p.get("history", {})
-    stab = stability_check(h.get("price", []), h.get("bsr"), h.get("sellers"), h.get("monthly_units"))
+    if h.get("price"):
+        stab = stability_check(h["price"], h.get("bsr"), h.get("sellers"), h.get("monthly_units"))
+    else:  # Keepa free tier: per-competitor price stats
+        stab = {"metrics": {}, "flags": [], "stable": True}
+        for t in tops:
+            if t.get("keepa"):
+                s = check_summary(t["keepa"])
+                stab["flags"] += [f"{t.get('brand')}: {f}" for f in s["flags"]]
+                if t is tops[0] or not stab["metrics"]:
+                    stab["metrics"] = s["metrics"]
+        if not any(t.get("keepa") for t in tops):
+            stab["flags"].append("No Keepa price data")
+    if not h.get("bsr"):
+        warns.append("Sales-rank spike check not done (needs Keepa Pro)")
+    if not h.get("sellers"):
+        warns.append("Seller-count trend not checked (needs Keepa Pro)")
     for f in stab["flags"]:
         (warns if f.startswith("Seasonal") else fails).append(f)
     # size and price on the 12-month median, not today's price
