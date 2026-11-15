@@ -52,3 +52,10 @@ def test_keepa_summary_path():
     assert any("Keepa Pro" in w for w in ev["warnings"])
     p["amazon"]["top_listings"][0]["keepa"]["now"] = 39.99   # pumped
     assert evaluate(p)["verdict"] == "NO-GO"
+
+def test_fba_estimate_uses_dim_weight():
+    from pl.calc import fba_fee_estimate
+    light_bulky = fba_fee_estimate(13, 6, 5.5, 0.6)   # cable box: dim weight wins
+    assert light_bulky["tier"] == "large standard" and light_bulky["billable_lb"] > 3
+    tiny = fba_fee_estimate(6, 4, 0.5, 0.2)
+    assert tiny["tier"] == "small standard" and tiny["fee"] < 4

@@ -33,3 +33,7 @@ FIRST_ORDER_MAX = 1000
 MIN_MANUFACTURERS = 2            # alternatives required to move forward
 MIN_SUPPLIER_YEARS = 3
 TRADER_NAME_WORDS = ("trading", "import", "export", "supply chain", "commerce", "international trade")
+
+# --- Size pre-screen ---
+MAX_BILLABLE_LB = 2.0
+MAX_FBA_FEE_SHARE = 0.20       # FBA fee / sell price

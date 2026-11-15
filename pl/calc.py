@@ -55,3 +55,25 @@ def cash_needed(units: int, landed: float, samples: float = 150.0,
     total = stock + samples + ads + branding
     return {"stock": round(stock, 2), "samples": samples, "launch_ads": round(ads, 2),
             "branding_photos": branding, "total": round(total, 2)}
+
+
+def fba_fee_estimate(l_in: float, w_in: float, h_in: float, weight_lb: float) -> dict:
+    """2026 US non-apparel, $10–50 price band, non-peak, incl. 3.5% fuel surcharge.
+    Rough estimate for screening only — confirm with Amazon's Revenue Calculator."""
+    dims = sorted([l_in, w_in, h_in], reverse=True)
+    dim_wt = l_in * w_in * h_in / 139
+    if dims[0] <= 15 and dims[1] <= 12 and dims[2] <= 0.75 and weight_lb <= 0.75:
+        tier, ship = "small standard", weight_lb
+        fee = 3.32 if ship <= 0.125 else 3.42 if ship <= 0.25 else 3.60 if ship <= 0.5 else 3.96
+    elif dims[0] <= 18 and dims[1] <= 14 and dims[2] <= 8 and max(weight_lb, dim_wt) <= 20:
+        tier, ship = "large standard", max(weight_lb, dim_wt)
+        table = [(0.25, 3.86), (0.5, 4.08), (0.75, 4.28), (1, 4.65), (1.25, 4.97), (1.5, 5.12),
+                 (1.75, 5.57), (2, 5.82), (2.25, 5.92), (2.5, 6.10), (2.75, 6.26), (3, 6.67)]
+        fee = next((f for w, f in table if ship <= w), None)
+        if fee is None:
+            fee = 6.97 + 0.08 * math.ceil((ship - 3) * 4)
+    else:
+        tier, ship = "bulky", max(weight_lb, dim_wt)
+        fee = 7.55 + 0.38 * max(0, math.ceil(ship - 1))
+    return {"tier": tier, "billable_lb": round(ship, 2), "dim_weight_lb": round(dim_wt, 2),
+            "fee": round(fee * 1.035, 2)}
