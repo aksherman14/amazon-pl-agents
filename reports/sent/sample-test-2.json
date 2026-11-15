@@ -888,5 +888,12 @@
     "duty_rate": 0.25,
     "packaging_per_unit": 0.4
   },
-  "mid_competitor_daily_units": 15
+  "mid_competitor_daily_units": 15,
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Dropped as traders: Sample Trading Co., Ltd."
+    ]
+  }
 }
