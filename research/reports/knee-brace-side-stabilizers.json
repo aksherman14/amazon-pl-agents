@@ -1,0 +1,293 @@
+{
+  "id": "knee-brace-side-stabilizers",
+  "name": "Knee brace with side spring stabilizers + patella gel ring — non-slip silicone bands",
+  "category": "Health & Household › Knee Braces",
+  "summary": "180K units/mo niche, all private label. Mainstream tier $24.98–27.97 held by 5+ sellers (~15K/mo). Every brand's #1 complaint is the brace sliding down the leg — fixable with silicone grip bands and a 3rd strap.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=knee+brace+with+side+stabilizers",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {
+        "asin": "B0F7H5D4ML",
+        "url": "https://www.amazon.com/dp/B0F7H5D4ML",
+        "brand": "JOMVD",
+        "price": 26.99,
+        "reviews": 2500,
+        "monthly_units": 4000,
+        "is_private_label": true,
+        "keepa": {
+          "now": 26.99,
+          "avg90": 31.2,
+          "avg180": 30.8,
+          "drops_per_month": 1.0
+        }
+      },
+      {
+        "asin": "B0HHP4JWLN",
+        "url": "https://www.amazon.com/dp/B0HHP4JWLN",
+        "brand": "Gymsax",
+        "price": 24.98,
+        "reviews": 210,
+        "monthly_units": 4000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0997VXC6D",
+        "url": "https://www.amazon.com/dp/B0997VXC6D",
+        "brand": "NEENCA",
+        "price": 25.97,
+        "reviews": 18700,
+        "monthly_units": 5000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B09F6SNKT4",
+        "url": "https://www.amazon.com/dp/B09F6SNKT4",
+        "brand": "DR. BRACE",
+        "price": 27.97,
+        "reviews": 26400,
+        "monthly_units": 4000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0F2465JS7",
+        "url": "https://www.amazon.com/dp/B0F2465JS7",
+        "brand": "(hinged, newcomer)",
+        "price": 24.99,
+        "reviews": 330,
+        "monthly_units": 600,
+        "is_private_label": true
+      },
+      {
+        "asin": "B08JGP1WYM",
+        "url": "https://www.amazon.com/dp/B08JGP1WYM",
+        "brand": "Modvel",
+        "price": 24.99,
+        "reviews": 82700,
+        "monthly_units": 29000,
+        "is_private_label": true,
+        "comparable": false,
+        "keepa": {
+          "now": 24.99,
+          "avg90": 24.99,
+          "avg180": 25.2,
+          "drops_per_month": 0.3
+        }
+      },
+      {
+        "asin": "B0DKNGN2RC",
+        "url": "https://www.amazon.com/dp/B0DKNGN2RC",
+        "brand": "Bodyprox",
+        "price": 16.99,
+        "reviews": 51900,
+        "monthly_units": 4000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B07DLFP8Q5",
+        "url": "https://www.amazon.com/dp/B07DLFP8Q5",
+        "brand": "Bodyprox",
+        "price": 13.99,
+        "reviews": 43600,
+        "monthly_units": 20000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0F482PFSG",
+        "url": "https://www.amazon.com/dp/B0F482PFSG",
+        "brand": "Knob (newcomer)",
+        "price": 39.99,
+        "reviews": 448,
+        "monthly_units": 600,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0H79KW5JD",
+        "url": "https://www.amazon.com/dp/B0H79KW5JD",
+        "brand": "(compression, newcomer)",
+        "price": 16.99,
+        "reviews": 119,
+        "monthly_units": 800,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B005BINV84",
+        "url": "https://www.amazon.com/dp/B005BINV84",
+        "brand": "Bracoo",
+        "price": 15.99,
+        "reviews": 52300,
+        "monthly_units": 10000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B09W9FZ8WD",
+        "url": "https://www.amazon.com/dp/B09W9FZ8WD",
+        "brand": "Copper knee brace",
+        "price": 9.99,
+        "reviews": 16100,
+        "monthly_units": 10000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B07K66HXZL",
+        "url": "https://www.amazon.com/dp/B07K66HXZL",
+        "brand": "CAMBIVO",
+        "price": 9.99,
+        "reviews": 15600,
+        "monthly_units": 10000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0987XL3WV",
+        "url": "https://www.amazon.com/dp/B0987XL3WV",
+        "brand": "Bodyprox",
+        "price": 12.99,
+        "reviews": 6800,
+        "monthly_units": 6000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B08GV8KK7V",
+        "url": "https://www.amazon.com/dp/B08GV8KK7V",
+        "brand": "(compression sleeve)",
+        "price": 18.99,
+        "reviews": 30100,
+        "monthly_units": 6000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B00Z1KR35O",
+        "url": "https://www.amazon.com/dp/B00Z1KR35O",
+        "brand": "(patella brace)",
+        "price": 34.98,
+        "reviews": 10500,
+        "monthly_units": 5000,
+        "is_private_label": true,
+        "comparable": false
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa Pro: JOMVD Health & Household #1,870 now / #2,636 90d / #3,233 365d, Knee Braces sub-rank #4/#8/#9; price $31.99 most of 90d, now $26.99. Modvel #446/#398/#331, Buy Box $24.99 flat all quarter. No spikes.",
+    "new_listings_share": 0.2
+  },
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "notes": "Non-hinged knee braces are FDA Class I exempt; no medical claims beyond 'support' in listing. Generic design sold by 20+ brands."
+  },
+  "complaints": [
+    {
+      "issue": "Slides down the leg during walking/stairs",
+      "share": 0.12,
+      "severity": 4,
+      "fixable": true,
+      "fix": "Silicone anti-slip bands inside top and bottom edge + third (upper thigh) strap",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0F7H5D4ML#customerReviews",
+        "https://www.amazon.com/dp/B08JGP1WYM#customerReviews",
+        "https://www.amazon.com/dp/B09F6SNKT4#customerReviews"
+      ]
+    },
+    {
+      "issue": "Fit/sizing mixed — too tight or too loose",
+      "share": 0.08,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Open-wrap design (no pull-on) with 3 adjustable straps; size chart printed on the box + insert",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B08JGP1WYM#customerReviews",
+        "https://www.amazon.com/dp/B0997VXC6D#customerReviews"
+      ]
+    },
+    {
+      "issue": "Durability — velcro wears, stabilizers poke through",
+      "share": 0.05,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Industrial hook-and-loop, stabilizers in sewn double-layer pockets",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0997VXC6D#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "Silicone grip bands top + bottom, 3 adjustable straps (open-wrap)",
+    "Dual side spring stabilizers in sewn pockets, patella gel ring",
+    "Breathable perforated neoprene-free fabric",
+    "Size chart on box + insert card"
+  ],
+  "bundle": {
+    "items": [
+      {
+        "name": "Second brace (2-pack variant)",
+        "why": "Modvel's 2-pack is the #1 seller — offer a 2-pack child at ~$39.99",
+        "unit_cost": 3.5
+      }
+    ],
+    "notes": "Optional variation. Base numbers below are single brace.",
+    "included": false
+  },
+  "manufacturers": [
+    {
+      "name": "Hangzhou Zhongzhi Industry Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601889834125.html",
+      "type": "Manufacturer",
+      "years": 17,
+      "unit_price": 3.6,
+      "moq": 300,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Patella gel + side stabilizer brace $3.08 / $2.98 / $2.90; $3.60 = top tier + est. $0.60 for silicone bands + 3rd strap (confirm by RFQ)"
+    },
+    {
+      "name": "Dongguan Zhonghan Daily Necessities Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601600386840.html",
+      "type": "Manufacturer",
+      "years": 12,
+      "unit_price": 4.35,
+      "moq": 300,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Side stabilizers + patella gel $3.75 / $3.51 / $3.30; +$0.60 upgrade"
+    },
+    {
+      "name": "Hebei Chongfeng Technology Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601763313701.html",
+      "type": "Manufacturer",
+      "years": 11,
+      "unit_price": 4.95,
+      "moq": 300,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Adjustable-knob version $4.35 / $3.91 / $3.73; +$0.60. Also Shijiazhuang Maikesi Brace Technology (9y) $4.00–4.98"
+    }
+  ],
+  "costs": {
+    "sell_price": 24.98,
+    "fba_fee": 4.57,
+    "fba_fee_source": "Keepa Pick&Pack fee of JOMVD (same format, 191 g, 26.4×19.8×2.8 cm)",
+    "freight_per_unit": 0.4,
+    "packaging_per_unit": 0.5
+  },
+  "mid_competitor_daily_units": 40,
+  "assumptions": "Price basis $24.98 = lowest seller in the mainstream side-stabilizer tier (5 sellers $24.98–27.97). Bodyprox sells a budget version at $16.99 (51.9K reviews) — at that price this would net only ~$2 (≈12%), so we stay in the $24.98+ tier with the anti-slip upgrade. FBA $4.57 (Keepa, same-size competitor); 40% China duty; $0.40 sea freight; ads 8% (15% launch shown separately); 3% returns (watch sizing returns — use open-wrap)."
+}

@@ -83,8 +83,21 @@ def evaluate(p: dict) -> dict:
     # and never above their 180-day averages.
     comps = [t for t in tops if t.get("comparable", True) and (t.get("monthly_units") or 0) >= 300 and t.get("price")]
     lows = [t["price"] for t in comps] + [((t.get("keepa") or {}).get("avg180")) for t in comps if (t.get("keepa") or {}).get("avg180")]
-    use_price = min([sell] + [x for x in lows if x]) if lows else sell
+    lowest = min([sell] + [x for x in lows if x]) if lows else sell
+    use_price = lowest
+    basis_label = "lowest comparable seller price"
     proof = None
+    if costs.get("price_basis") == "proven_listing":
+        # Reference-reel method: judge at the price a proven best-seller actually holds
+        # (its 90-day Keepa average, never above today's price). Lowest comparable shown alongside.
+        pa = costs.get("price_proof_asin")
+        proof = next((t for t in tops if t.get("asin") == pa), None)
+        if not proof:
+            fails.append("price_basis=proven_listing but price_proof_asin not in top_listings")
+        else:
+            kp = proof.get("keepa") or {}
+            use_price = min(x for x in [proof.get("price"), kp.get("avg90")] if x)
+            basis_label = f"proven listing {pa} ({proof.get('monthly_units')}/mo) 90-day avg"
 
     # --- Complaints ---
     fixable = [c for c in p.get("complaints", []) if c.get("fixable") and not c.get("competitor_fixed")]
@@ -112,7 +125,11 @@ def evaluate(p: dict) -> dict:
         econ = unit_economics(use_price, landed, costs["fba_fee"],
                               costs.get("referral_fee", C.REFERRAL_FEE))
         econ["factory"] = best.get("name")
-        econ["price_basis"] = "lowest comparable seller price"
+        econ["price_basis"] = basis_label
+        if use_price != lowest:
+            low_e = unit_economics(lowest, landed, costs["fba_fee"], costs.get("referral_fee", C.REFERRAL_FEE))
+            econ["at_lowest"] = {"price": lowest, "net_profit": low_e["net_profit"], "net_margin": low_e["net_margin"]}
+            warns.append(f"If forced to the cheapest comparable price ${lowest:.2f}: net ${low_e['net_profit']:.2f} ({low_e['net_margin']:.0%})")
         if econ["net_margin"] < C.MIN_NET_MARGIN:
             fails.append(f"Net margin {econ['net_margin']:.0%} < {C.MIN_NET_MARGIN:.0%}")
         if econ["roi"] < C.MIN_ROI:

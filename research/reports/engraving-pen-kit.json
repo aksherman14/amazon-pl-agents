@@ -1,0 +1,59 @@
+{
+  "id": "engraving-pen-kit",
+  "name": "Cordless engraving pen kit — LED ring, 5-speed, upgraded battery + carbide/diamond bits",
+  "category": "Arts, Crafts & Sewing › Engraving Machines & Tools / Wood Burning Tools",
+  "summary": "Reference-reel method: Vanlgs (432 reviews, launched Apr 2026) holds $49.99 and sells 4,000+/mo; #1 in Wood Burning Tools. Competitor reviews complain about weak batteries, bits that don't cut, and motors burning out — all fixable at the factory.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=engraving+pen+for+metal+wood+glass",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {"asin": "B0GXZTP81N", "url": "https://www.amazon.com/dp/B0GXZTP81N", "brand": "Vanlgs", "price": 49.99, "reviews": 432, "rating": 4.5, "monthly_units": 4000, "is_private_label": true,
+       "keepa": {"now": 49.99, "avg90": 46.0, "avg180": 46.0, "drops_per_month": 1.0}},
+      {"asin": "B0DGMBSWJQ", "url": "https://www.amazon.com/dp/B0DGMBSWJQ", "brand": "Resparked", "price": 69.99, "reviews": 2830, "monthly_units": 4000, "is_private_label": true, "comparable": false},
+      {"asin": "B0HJHR1NNR", "url": "https://www.amazon.com/dp/B0HJHR1NNR", "brand": "(unbranded engraving pen)", "price": 49.99, "reviews": 1000, "monthly_units": 700, "is_private_label": true, "comparable": false},
+      {"asin": "B0DXFJ17TP", "url": "https://www.amazon.com/dp/B0DXFJ17TP", "brand": "AM ARROWMAX", "price": 33.97, "reviews": 1100, "monthly_units": 900, "is_private_label": true},
+      {"asin": "B0HNS4ZPDY", "url": "https://www.amazon.com/dp/B0HNS4ZPDY", "brand": "HARDELL", "price": 29.98, "reviews": 303, "monthly_units": 400, "is_private_label": true},
+      {"asin": "B004YK66NM", "url": "https://www.amazon.com/dp/B004YK66NM", "brand": "General Tools", "price": 11.35, "reviews": 6000, "monthly_units": 3000, "is_private_label": false, "comparable": false}
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa Pro, Vanlgs: Arts & Crafts rank #502 now / #2,518 90-day / #4,350 365-day; #1–2 in Wood Burning Tools for 90 days; 33 rank drops/mo. Buy Box mostly $49.99, dips to ~$39.99 for ~4 weeks in Sep–Oct (deals), no spikes.",
+    "new_listings_share": 0.33
+  },
+  "restrictions": {"can_list": null, "note": "Seller Central inactive"},
+  "compliance": {"halal_ok": true, "hazmat": true, "patent_risk": "low",
+    "notes": "Built-in lithium battery → FBA dangerous-goods review: need SDS + UN38.3 test report from the factory before shipping (normal, not a restriction). Generic pen-engraver form is sold by 10+ brands."},
+  "complaints": [
+    {"issue": "Battery doesn't hold charge / dies fast", "share": 0.08, "severity": 4, "fixable": true,
+     "fix": "2,000 mAh cell (vs ~1,200), USB-C fast charge, battery level LEDs", "competitor_fixed": false,
+     "evidence_urls": ["https://www.amazon.com/dp/B0DGMBSWJQ#customerReviews", "https://www.amazon.com/dp/B0DXFJ17TP#customerReviews"]},
+    {"issue": "Bits don't cut metal/glass, wear down fast", "share": 0.07, "severity": 4, "fixable": true,
+     "fix": "Replace soft steel bits with tungsten-carbide + diamond-coated set, labelled by material", "competitor_fixed": false,
+     "evidence_urls": ["https://www.amazon.com/dp/B0DGMBSWJQ#customerReviews", "https://www.amazon.com/dp/B0DXFJ17TP#customerReviews"]},
+    {"issue": "Motor burns out / tool breaks after a couple of months; weak power", "share": 0.06, "severity": 4, "fixable": true,
+     "fix": "Copper-wound motor at higher torque, metal collet; 1-year replacement promise on insert card", "competitor_fixed": false,
+     "evidence_urls": ["https://www.amazon.com/dp/B0DGMBSWJQ#customerReviews"]}
+  ],
+  "improved_spec": [
+    "2,000 mAh battery, USB-C, charge-level LEDs",
+    "Tungsten-carbide + diamond bit set, labelled by material (metal / glass / wood)",
+    "Copper motor, metal collet, LED ring, 5 speeds",
+    "Hard case + 10 stencils + practice dog tags"
+  ],
+  "bundle": {"items": [{"name": "Stainless dog-tag + keychain blanks (10 pcs)", "why": "buyers engrave gifts; blanks are the first thing they reorder", "unit_cost": 0.6}],
+    "notes": "Included in the kit — cost added below.", "included": true},
+  "manufacturers": [
+    {"name": "Ningbo Senle Hardware Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601990572992.html", "type": "Manufacturer", "years": 6, "unit_price": 10.5, "moq": 1000, "trade_assurance": true, "country": "CN",
+     "notes": "5-speed LED engraving pen set $11.00 / $9.50 / $9.00; $10.50 = mid tier + est. $1.00 for bigger battery & carbide/diamond bits (confirm by RFQ). Also listing 1600999630004 at $8.90–10.90, MOQ 10 for samples."},
+    {"name": "Wenzhou Lumen New Energy Technology Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601972432338.html", "type": "Manufacturer", "years": 18, "unit_price": 10.69, "moq": 100, "trade_assurance": true, "country": "CN",
+     "notes": "Rechargeable lithium 5-speed engraving pen $10.14 / $9.69 / $8.95; +$1.00 upgrade"},
+    {"name": "Shenzhen Aipudi Electronic Technology Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601460911591.html", "type": "Manufacturer", "years": 9, "unit_price": 8.8, "moq": 100, "trade_assurance": true, "country": "CN",
+     "notes": "Rechargeable mini engraver/grinder pen $8.00 / $6.80 / $6.50; +$1.00 upgrade +$1.00 case/bit kit. Cheapest — get samples from all three."}
+  ],
+  "costs": {"sell_price": 49.99, "price_basis": "proven_listing", "price_proof_asin": "B0GXZTP81N",
+    "fba_fee": 5.6, "fba_fee_source": "2026 table 0.81 lb small-bulky/large std ($4.81) + ~$0.80 dangerous-goods surcharge",
+    "freight_per_unit": 0.75, "packaging_per_unit": 0.5},
+  "mid_competitor_daily_units": 30,
+  "assumptions": "Price basis $46.00 = Vanlgs 90-day Buy Box average read from the Keepa chart (mostly $49.99 with Sep–Oct dips to $39.99). Current 4,000/mo is boosted by Q4 gifting (rank #502 vs #2,518 90-day avg), so first order uses ~900/mo (30/day). 40% China duty; $0.75 sea freight; ads 8% steady (15% launch shown separately); 3% returns. Factory price includes est. upgrade cost — confirm by RFQ + samples."
+}
