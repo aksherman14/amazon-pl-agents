@@ -1,0 +1,240 @@
+{
+  "id": "rolling-knife-sharpener",
+  "name": "Premium rolling knife sharpener (metal body, N52 magnetic 4-angle block)",
+  "category": "Kitchen & Dining \u203a Knife Sharpeners",
+  "summary": "15.6K units/mo niche. Mass sellers sit at $39.99; Orivix holds $59.99 for 12+ months at ~1,000/mo with only 373 reviews. Launch a better-built version at $59.99.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=rolling+knife+sharpener",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {
+        "asin": "B0CRDK541R",
+        "url": "https://www.amazon.com/dp/B0CRDK541R",
+        "brand": "AIERLIAN",
+        "price": 39.99,
+        "reviews": 2212,
+        "rating": 4.4,
+        "monthly_units": 5000,
+        "is_private_label": true,
+        "keepa": {
+          "now": 39.99,
+          "avg90": 39.36,
+          "avg180": 39.25,
+          "drops_per_month": 0.3
+        }
+      },
+      {
+        "asin": "B0CSJTK8KL",
+        "url": "https://www.amazon.com/dp/B0CSJTK8KL",
+        "brand": "Bogoni",
+        "price": 39.99,
+        "reviews": 1000,
+        "rating": 4.3,
+        "monthly_units": 2000,
+        "is_private_label": true,
+        "keepa": {
+          "now": 39.99,
+          "avg90": 38.8,
+          "avg180": 38.85,
+          "drops_per_month": 0.7
+        }
+      },
+      {
+        "asin": "B0DVB2VDF2",
+        "url": "https://www.amazon.com/dp/B0DVB2VDF2",
+        "brand": "Orivix",
+        "price": 59.99,
+        "reviews": 373,
+        "rating": 4.4,
+        "monthly_units": 1000,
+        "is_private_label": true,
+        "keepa": {
+          "now": 59.99,
+          "avg90": 59.79,
+          "avg180": 59.83,
+          "drops_per_month": 0.3
+        }
+      },
+      {
+        "asin": "B0HBWGJT1Y",
+        "url": "https://www.amazon.com/dp/B0HBWGJT1Y",
+        "brand": "EUHOME",
+        "price": 39.99,
+        "reviews": 188,
+        "rating": 4.4,
+        "monthly_units": 700,
+        "is_private_label": true,
+        "keepa": {
+          "now": 39.99,
+          "avg90": 39.61,
+          "avg180": 39.61,
+          "drops_per_month": 2.5
+        }
+      },
+      {
+        "asin": "B0HHLRBTKN",
+        "url": "https://www.amazon.com/dp/B0HHLRBTKN",
+        "brand": "COOKOE",
+        "price": 39.99,
+        "reviews": 29,
+        "rating": 4.5,
+        "monthly_units": 1000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0CGGVHBQG",
+        "url": "https://www.amazon.com/dp/B0CGGVHBQG",
+        "brand": "TUMBLER",
+        "price": 129.0,
+        "reviews": 3200,
+        "rating": 4.5,
+        "monthly_units": 1000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0DK7P1TMC",
+        "url": "https://www.amazon.com/dp/B0DK7P1TMC",
+        "brand": "HORL",
+        "price": 119.0,
+        "reviews": 4500,
+        "rating": 4.6,
+        "monthly_units": 1000,
+        "is_private_label": false
+      },
+      {
+        "asin": "B09FWWDFF9",
+        "url": "https://www.amazon.com/dp/B09FWWDFF9",
+        "brand": "Work Sharp",
+        "price": 129.95,
+        "reviews": 6500,
+        "monthly_units": 2000,
+        "is_private_label": false
+      },
+      {
+        "asin": "B0GZHR7SX1",
+        "url": "https://www.amazon.com/dp/B0GZHR7SX1",
+        "brand": "HORL",
+        "price": 179.0,
+        "reviews": 113,
+        "monthly_units": 1000,
+        "is_private_label": false
+      },
+      {
+        "asin": "B089HXZVQS",
+        "url": "https://www.amazon.com/dp/B089HXZVQS",
+        "brand": "Amazon Basics",
+        "price": 19.19,
+        "reviews": 2200,
+        "monthly_units": 900,
+        "is_private_label": false
+      }
+    ]
+  },
+  "history": {},
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "notes": "HORL/Tumbler hold design patents on their own roller shapes; use the common generic disc-roller + magnetic block format sold by 6+ sellers, have factory confirm no patent claims"
+  },
+  "complaints": [
+    {
+      "issue": "Comes apart / breaks after a few uses",
+      "share": 0.09,
+      "severity": 4,
+      "fixable": true,
+      "fix": "Solid aluminium or zinc-alloy roller body, steel axle with ball bearings, screwed (not glued) discs",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0CRDK541R#customerReviews"
+      ]
+    },
+    {
+      "issue": "Magnet too weak \u2014 knife slips off the angle block",
+      "share": 0.08,
+      "severity": 3,
+      "fixable": true,
+      "fix": "N52 neodymium magnets, rubber-coated face",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0CRDK541R#customerReviews"
+      ]
+    },
+    {
+      "issue": "Angle block too short for 8\u201310\" chef knives",
+      "share": 0.05,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Taller block with 4 angles (15/17/20/22\u00b0)",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0CRDK541R#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "Metal roller body + steel axle, screwed discs (#400/#1000 diamond, ceramic hone)",
+    "N52 magnets, non-slip rubber face",
+    "4-angle taller block (15/17/20/22\u00b0)",
+    "Premium gift box, angle guide card"
+  ],
+  "bundle": {
+    "items": [
+      {
+        "name": "Leather honing strop + compound",
+        "why": "stropping is the next step after sharpening; Orivix/Tumbler buyers buy strops separately",
+        "unit_cost": 1.5
+      }
+    ],
+    "notes": "Optional premium variant at $59.99. Base numbers below exclude it.",
+    "included": false
+  },
+  "manufacturers": [
+    {
+      "name": "Fujian Shunchang Shengsheng Wood Industry Limited Company",
+      "url": "https://www.alibaba.com/product-detail/_1601697449720.html",
+      "type": "Manufacturer",
+      "audited_by": "Alibaba Verified",
+      "years": 7,
+      "unit_price": 10.5,
+      "moq": 200,
+      "trade_assurance": true,
+      "notes": "Custom Manufacturer; $9.90 (200\u2013499), $8.80 (500\u20134,999), $5.80 (5,000+); $10.50 = listed $8.80 + est. $1.70 for metal body upgrade (confirm by RFQ)"
+    },
+    {
+      "name": "Shenzhen Kworth Household Product Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601514473924.html",
+      "type": "Manufacturer",
+      "years": 3,
+      "unit_price": 11.5,
+      "moq": 10,
+      "trade_assurance": true,
+      "notes": "5-angle (12/15/17/19/22\u00b0) version already tooled; $11.50 incl. est. upgrade"
+    },
+    {
+      "name": "Yangjiang Amber Industrial Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601103453346.html",
+      "type": "Manufacturer",
+      "years": 9,
+      "unit_price": 17.0,
+      "trade_assurance": true,
+      "notes": "Custom Manufacturer in Yangjiang (knife-making hub); higher price, premium option"
+    }
+  ],
+  "costs": {
+    "sell_price": 59.99,
+    "fba_fee": 5.3,
+    "fba_fee_source": "2026 fee table, large standard 1.25\u20131.5 lb + 3.5% fuel",
+    "freight_per_unit": 1.0,
+    "duty_rate": 0.4,
+    "packaging_per_unit": 0.5,
+    "price_proof_asin": "B0DVB2VDF2"
+  },
+  "mid_competitor_daily_units": 8,
+  "assumptions": "40% China duty, $1.00/unit sea freight to FBA, ads 15% of sales, 3% returns, factory price incl. est. metal-body upgrade. Verify FBA fee in Revenue Calculator and get RFQ quotes. First order sized on ~8 sales/day (a quarter of Orivix's pace) for a new listing."
+}
