@@ -1,0 +1,44 @@
+import json, copy
+from pathlib import Path
+from pl.gates import evaluate
+from pl.stability import check, max_change_within
+from pl.telegram import format_product
+
+P = json.loads((Path(__file__).parent.parent / "schema.example.json").read_text())
+
+def test_sample_is_go():
+    ev = evaluate(P)
+    assert ev["verdict"] == "GO", ev["fails"]
+    assert len(ev["manufacturers_ok"]) == 2          # trader dropped
+    assert ev["first_order"]["units"] == 1050 or ev["first_order"]["units"] == 1000
+
+def test_price_pump_is_rejected():
+    p = copy.deepcopy(P)
+    pr = p["history"]["price"]
+    for i in range(len(pr) - 4, len(pr)):            # last ~20 days pumped +40%
+        pr[i][1] = 42.0
+    ev = evaluate(p)
+    assert ev["verdict"] == "NO-GO"
+    assert any("swung" in f or "median" in f for f in ev["fails"])
+
+def test_restricted_is_rejected():
+    p = copy.deepcopy(P); p["restrictions"]["can_list"] = False
+    assert evaluate(p)["verdict"] == "NO-GO"
+
+def test_one_manufacturer_is_rejected():
+    p = copy.deepcopy(P); p["manufacturers"] = p["manufacturers"][:1]
+    assert evaluate(p)["verdict"] == "NO-GO"
+
+def test_bsr_spike_flagged():
+    bsr = [["2026-%02d-01" % m, 5000] for m in range(1, 11)] + [["2026-11-10", 900]]
+    price = [["2026-%02d-01" % m, 30] for m in range(1, 12)]
+    assert any("Rank spiked" in f for f in check(price, bsr)["flags"])
+
+def test_swing():
+    s = [["2026-01-01", 20], ["2026-01-10", 30], ["2026-03-01", 20]]
+    assert max_change_within(s, 30) == 0.5
+
+def test_message_fits_telegram():
+    ev = evaluate(P)
+    msgs = format_product(P, ev)
+    assert all(len(m) <= 4096 for m in msgs)
