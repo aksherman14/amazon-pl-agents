@@ -236,5 +236,15 @@
     "price_proof_asin": "B0DVB2VDF2"
   },
   "mid_competitor_daily_units": 8,
-  "assumptions": "40% China duty, $1.00/unit sea freight to FBA, ads 15% of sales, 3% returns, factory price incl. est. metal-body upgrade. Verify FBA fee in Revenue Calculator and get RFQ quotes. First order sized on ~8 sales/day (a quarter of Orivix's pace) for a new listing."
+  "assumptions": "40% China duty, $1.00/unit sea freight to FBA, ads 15% of sales, 3% returns, factory price incl. est. metal-body upgrade. Verify FBA fee in Revenue Calculator and get RFQ quotes. First order sized on ~8 sales/day (a quarter of Orivix's pace) for a new listing.",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "Sales-rank spike check not done (needs Keepa Pro)",
+      "Seller-count trend not checked (needs Keepa Pro)",
+      "Priced as premium: proof listing Orivix holds $59.83 (180-day avg) at ~1000/mo"
+    ]
+  }
 }
