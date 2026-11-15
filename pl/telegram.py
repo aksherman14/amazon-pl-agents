@@ -3,6 +3,7 @@ from __future__ import annotations
 import html
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -112,10 +113,22 @@ def _chunk(text: str) -> list[str]:
 
 
 def send(text: str, token: str | None = None, chat_id: str | None = None) -> dict:
-    token = token or os.environ["TELEGRAM_BOT_TOKEN"]
-    chat_id = chat_id or os.environ["TELEGRAM_CHAT_ID"]
+    token = (token or os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat_id = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    if not token or not chat_id:
+        _fail("Missing secret: " + ", ".join(
+            n for n, v in (("TELEGRAM_BOT_TOKEN", token), ("TELEGRAM_CHAT_ID", chat_id)) if not v))
     data = urllib.parse.urlencode({"chat_id": chat_id, "text": text, "parse_mode": "HTML",
                                    "disable_web_page_preview": "true"}).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as err:
+        body = err.read().decode(errors="replace")
+        _fail(f"Telegram error {err.code}: {body}")
+
+
+def _fail(msg: str):
+    print(f"::error::{msg}", flush=True)   # shows as a GitHub Actions annotation
+    raise SystemExit(1)
