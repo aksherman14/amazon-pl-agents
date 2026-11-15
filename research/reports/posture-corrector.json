@@ -1,0 +1,62 @@
+{
+  "id": "posture-corrector",
+  "name": "Figure-8 posture corrector — wide gel-padded underarm straps, front-pull adjust",
+  "category": "Health & Household › Back Braces",
+  "summary": "61K units/mo niche. ComfyBrace holds #1 in Back Braces at a flat $26.97 for a year (20K/mo); pluclike launched at $29.98 and already does 2K/mo. #1 complaint across brands: straps dig into the armpits — fixable with wide gel padding.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=posture+corrector",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {"asin": "B07ZQPKTVV", "url": "https://www.amazon.com/dp/B07ZQPKTVV", "brand": "ComfyBrace", "price": 26.97, "reviews": 47100, "monthly_units": 20000, "is_private_label": true,
+       "keepa": {"now": 26.97, "avg90": 26.8, "avg180": 26.9, "drops_per_month": 0.3}},
+      {"asin": "B0HF88Q9DC", "url": "https://www.amazon.com/dp/B0HF88Q9DC", "brand": "pluclike", "price": 29.98, "reviews": 462, "monthly_units": 2000, "is_private_label": true},
+      {"asin": "B0HC3TKS7X", "url": "https://www.amazon.com/dp/B0HC3TKS7X", "brand": "(newcomer)", "price": 21.99, "reviews": 1, "monthly_units": 2000, "is_private_label": true, "comparable": false},
+      {"asin": "B07VST9VYH", "url": "https://www.amazon.com/dp/B07VST9VYH", "brand": "Schiara", "price": 18.99, "reviews": 31700, "monthly_units": 3000, "is_private_label": true, "comparable": false},
+      {"asin": "B08VNHZMFK", "url": "https://www.amazon.com/dp/B08VNHZMFK", "brand": "(budget)", "price": 19.99, "reviews": 8600, "monthly_units": 2000, "is_private_label": true, "comparable": false},
+      {"asin": "B0C1BVQFT9", "url": "https://www.amazon.com/dp/B0C1BVQFT9", "brand": "BraceTop", "price": 33.99, "reviews": 4000, "monthly_units": 4000, "is_private_label": true, "comparable": false},
+      {"asin": "B09ZQ2QSXS", "url": "https://www.amazon.com/dp/B09ZQ2QSXS", "brand": "Fit Geno", "price": 34.99, "reviews": 6800, "monthly_units": 1000, "is_private_label": true, "comparable": false},
+      {"asin": "B0D7DP76V5", "url": "https://www.amazon.com/dp/B0D7DP76V5", "brand": "Copper Fit", "price": 43.87, "reviews": 4200, "monthly_units": 4000, "is_private_label": false, "comparable": false},
+      {"asin": "B0H37VVK2T", "url": "https://www.amazon.com/dp/B0H37VVK2T", "brand": "Copper Fit", "price": 79.99, "reviews": 302, "monthly_units": 1000, "is_private_label": false, "comparable": false},
+      {"asin": "B07SRW2D38", "url": "https://www.amazon.com/dp/B07SRW2D38", "brand": "Upright", "price": 89.95, "reviews": 6600, "monthly_units": 1000, "is_private_label": false, "comparable": false}
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa Pro, ComfyBrace: Health & Household #1,799 now / #1,502 90d / #2,473 365d; Back Braces sub-rank #1/#1/#1; Buy Box $26.97 flat (one short $21 deal). No spikes.",
+    "new_listings_share": 0.2
+  },
+  "restrictions": {"can_list": null, "note": "Seller Central inactive"},
+  "compliance": {"halal_ok": true, "hazmat": false, "patent_risk": "low",
+    "notes": "Figure-8 clavicle/posture strap is generic (sold by 30+ brands; Class I exempt). Avoid factory models labelled 'New Patented'. No medical claims beyond posture support."},
+  "complaints": [
+    {"issue": "Straps dig into / chafe the armpits", "share": 0.12, "severity": 4, "fixable": true,
+     "fix": "2\" wide gel-padded underarm sleeves, rounded strap edges", "competitor_fixed": false,
+     "evidence_urls": ["https://www.amazon.com/dp/B07ZQPKTVV#customerReviews", "https://www.amazon.com/dp/B07VST9VYH#customerReviews"]},
+    {"issue": "Sizing runs small / one-size doesn't fit", "share": 0.07, "severity": 3, "fixable": true,
+     "fix": "2 sizes (S–L, XL–3XL) + strap extenders in the box; size chart on main image", "competitor_fixed": false,
+     "evidence_urls": ["https://www.amazon.com/dp/B0C1BVQFT9#customerReviews", "https://www.amazon.com/dp/B09ZQ2QSXS#customerReviews"]},
+    {"issue": "Hard to adjust by yourself (buckle at the back)", "share": 0.05, "severity": 3, "fixable": true,
+     "fix": "Front-pull tension straps so it tightens without reaching behind", "competitor_fixed": false,
+     "evidence_urls": ["https://www.amazon.com/dp/B07ZQPKTVV#customerReviews"]}
+  ],
+  "improved_spec": [
+    "Wide gel-padded underarm sleeves",
+    "Front-pull tension adjustment",
+    "Breathable mesh back panel, invisible under a shirt",
+    "2 sizes + strap extenders; wash bag included"
+  ],
+  "bundle": {"items": [{"name": "Strap extenders + mesh wash bag", "why": "solves sizing complaints; buyers ask for extenders", "unit_cost": 0.3}],
+    "notes": "Included in base kit — cost added below.", "included": true},
+  "manufacturers": [
+    {"name": "Yangzhou Maini-Kesi Sports Equipment Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_11000027295077.html", "type": "Manufacturer", "years": 8, "unit_price": 3.4, "moq": 300, "trade_assurance": true, "country": "CN",
+     "notes": "Custom-logo posture corrector $2.90 / $2.70 / $2.50; $3.40 = top tier + est. $0.50 for gel underarm pads + front-pull straps (confirm by RFQ)"},
+    {"name": "Hebei Osky Medical Instrument Limited", "url": "https://www.alibaba.com/product-detail/_1601523627214.html", "type": "Manufacturer", "years": 11, "unit_price": 4.11, "moq": 300, "trade_assurance": true, "country": "CN",
+     "notes": "Breathable universal posture corrector $3.61 / $3.25 / $2.91; +$0.50 upgrade"},
+    {"name": "Shijiazhuang Cearth Imp & Exp Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601927873603.html", "type": "Manufacturer (check)", "years": 7, "unit_price": 2.59, "moq": 300, "trade_assurance": true, "country": "CN",
+     "notes": "$2.09 / $2.05 / $1.99 + $0.50; name says Imp & Exp — verify factory audit before using. Also Shenzhen Fucheng Hook&Loop (18y) for straps."}
+  ],
+  "costs": {"sell_price": 26.97, "fba_fee": 4.36, "fba_fee_source": "Keepa Pick&Pack fee of ComfyBrace (130 g, 12.9×10.6×6.1 cm)",
+    "freight_per_unit": 0.25, "packaging_per_unit": 0.5},
+  "mid_competitor_daily_units": 40,
+  "assumptions": "Price basis $26.97 = ComfyBrace's flat 12-month Buy Box (#1 in Back Braces); pluclike holds $29.98. A budget tier sells the same strap at $18.99–21.99 — at $19.99 this would net ~$5 (≈25%), so launch at $26.97 with the gel-pad upgrade as the reason to pay more. FBA $4.36 (Keepa, ComfyBrace); 40% China duty; $0.25 sea freight; ads 8% (15% launch shown separately); 3% returns."
+}
