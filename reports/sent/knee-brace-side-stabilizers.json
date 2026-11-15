@@ -1,8 +1,8 @@
 {
   "id": "knee-brace-side-stabilizers",
-  "name": "Knee brace with side spring stabilizers + patella gel ring — non-slip silicone bands",
-  "category": "Health & Household › Knee Braces",
-  "summary": "180K units/mo niche, all private label. Mainstream tier $24.98–27.97 held by 5+ sellers (~15K/mo). Every brand's #1 complaint is the brace sliding down the leg — fixable with silicone grip bands and a 3rd strap.",
+  "name": "Knee brace with side spring stabilizers + patella gel ring \u2014 non-slip silicone bands",
+  "category": "Health & Household \u203a Knee Braces",
+  "summary": "180K units/mo niche, all private label. Mainstream tier $24.98\u201327.97 held by 5+ sellers (~15K/mo). Every brand's #1 complaint is the brace sliding down the leg \u2014 fixable with silicone grip bands and a 3rd strap.",
   "amazon": {
     "search_url": "https://www.amazon.com/s?k=knee+brace+with+side+stabilizers",
     "amazon_sells": false,
@@ -206,7 +206,7 @@
       ]
     },
     {
-      "issue": "Fit/sizing mixed — too tight or too loose",
+      "issue": "Fit/sizing mixed \u2014 too tight or too loose",
       "share": 0.08,
       "severity": 3,
       "fixable": true,
@@ -218,7 +218,7 @@
       ]
     },
     {
-      "issue": "Durability — velcro wears, stabilizers poke through",
+      "issue": "Durability \u2014 velcro wears, stabilizers poke through",
       "share": 0.05,
       "severity": 3,
       "fixable": true,
@@ -239,7 +239,7 @@
     "items": [
       {
         "name": "Second brace (2-pack variant)",
-        "why": "Modvel's 2-pack is the #1 seller — offer a 2-pack child at ~$39.99",
+        "why": "Modvel's 2-pack is the #1 seller \u2014 offer a 2-pack child at ~$39.99",
         "unit_cost": 3.5
       }
     ],
@@ -278,16 +278,23 @@
       "moq": 300,
       "trade_assurance": true,
       "country": "CN",
-      "notes": "Adjustable-knob version $4.35 / $3.91 / $3.73; +$0.60. Also Shijiazhuang Maikesi Brace Technology (9y) $4.00–4.98"
+      "notes": "Adjustable-knob version $4.35 / $3.91 / $3.73; +$0.60. Also Shijiazhuang Maikesi Brace Technology (9y) $4.00\u20134.98"
     }
   ],
   "costs": {
     "sell_price": 24.98,
     "fba_fee": 4.57,
-    "fba_fee_source": "Keepa Pick&Pack fee of JOMVD (same format, 191 g, 26.4×19.8×2.8 cm)",
+    "fba_fee_source": "Keepa Pick&Pack fee of JOMVD (same format, 191 g, 26.4\u00d719.8\u00d72.8 cm)",
     "freight_per_unit": 0.4,
     "packaging_per_unit": 0.5
   },
   "mid_competitor_daily_units": 40,
-  "assumptions": "Price basis $24.98 = lowest seller in the mainstream side-stabilizer tier (5 sellers $24.98–27.97). Bodyprox sells a budget version at $16.99 (51.9K reviews) — at that price this would net only ~$2 (≈12%), so we stay in the $24.98+ tier with the anti-slip upgrade. FBA $4.57 (Keepa, same-size competitor); 40% China duty; $0.40 sea freight; ads 8% (15% launch shown separately); 3% returns (watch sizing returns — use open-wrap)."
+  "assumptions": "Price basis $24.98 = lowest seller in the mainstream side-stabilizer tier (5 sellers $24.98\u201327.97). Bodyprox sells a budget version at $16.99 (51.9K reviews) \u2014 at that price this would net only ~$2 (\u224812%), so we stay in the $24.98+ tier with the anti-slip upgrade. FBA $4.57 (Keepa, same-size competitor); 40% China duty; $0.40 sea freight; ads 8% (15% launch shown separately); 3% returns (watch sizing returns \u2014 use open-wrap).",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering"
+    ]
+  }
 }
