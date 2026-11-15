@@ -245,5 +245,12 @@
     "packaging_per_unit": 0.5
   },
   "mid_competitor_daily_units": 10,
-  "assumptions": "Lowest comparable price $38.85; 40% China duty; $1.00/unit sea freight to FBA; FBA $5.30 (2026 table, 1.26 lb); ads 8% steady state (15% for first 3 months shown separately); 3% returns. Factory price includes est. upgrade cost \u2014 confirm by RFQ and samples."
+  "assumptions": "Lowest comparable price $38.85; 40% China duty; $1.00/unit sea freight to FBA; FBA $5.30 (2026 table, 1.26 lb); ads 8% steady state (15% for first 3 months shown separately); 3% returns. Factory price includes est. upgrade cost \u2014 confirm by RFQ and samples.",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering"
+    ]
+  }
 }
