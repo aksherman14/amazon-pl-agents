@@ -19,8 +19,10 @@ def evaluate(p: dict) -> dict:
 
     # --- Restrictions (Seller Central) ---
     r = p.get("restrictions", {})
-    if r.get("can_list") is not True:
-        fails.append("Not confirmed sellable on your account (Seller Central check missing or restricted)")
+    if r.get("can_list") is False:
+        fails.append(f"Restricted on your account: {r.get('note', 'approval required')}")
+    elif r.get("can_list") is not True:
+        warns.append("Sellability NOT checked yet (Seller Central inactive) — verify before ordering")
 
     # --- Compliance ---
     comp = p.get("compliance", {})
@@ -77,6 +79,15 @@ def evaluate(p: dict) -> dict:
         (warns if f.startswith("Seasonal") else fails).append(f)
     # size and price on the 12-month median, not today's price
     price_basis = stab["metrics"].get("price_median_365d") or sell
+    proof = costs.get("price_proof_asin")
+    if proof:
+        pl = next((t for t in tops if t.get("asin") == proof), None)
+        k = (pl or {}).get("keepa") or {}
+        if pl and k.get("avg180") and (pl.get("monthly_units") or 0) >= 300:
+            price_basis = k["avg180"]
+            warns.append(f"Priced as premium: proof listing {pl.get('brand')} holds ${k['avg180']:.2f} (180-day avg) at ~{pl['monthly_units']}/mo")
+        else:
+            fails.append("Premium price proof listing missing Keepa history or sales")
     use_price = min(sell, price_basis) if price_basis else sell
 
     # --- Complaints ---
@@ -100,11 +111,11 @@ def evaluate(p: dict) -> dict:
         landed = landed_cost(best["unit_price"], costs.get("freight_per_unit", 0),
                              costs.get("duty_rate", 0), costs.get("packaging_per_unit", 0))
         bundle_items = (p.get("bundle") or {}).get("items", [])
-        landed = round(landed + sum(i.get("unit_cost") or 0 for i in bundle_items), 2)
+        landed = round(landed + sum(i.get("unit_cost") or 0 for i in bundle_items if (p.get("bundle") or {}).get("included", True)), 2)
         econ = unit_economics(use_price, landed, costs["fba_fee"],
                               costs.get("referral_fee", C.REFERRAL_FEE))
         econ["factory"] = best.get("name")
-        econ["price_basis"] = "12-mo median" if use_price != sell else "current"
+        econ["price_basis"] = "premium, proven by competitor 180-day avg" if proof else ("market median" if use_price != sell else "current")
         if econ["net_margin"] < C.MIN_NET_MARGIN:
             fails.append(f"Net margin {econ['net_margin']:.0%} < {C.MIN_NET_MARGIN:.0%}")
         if econ["roi"] < C.MIN_ROI:

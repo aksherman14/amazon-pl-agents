@@ -17,6 +17,7 @@ MAX_SELLER_GROWTH_90D = 0.50     # seller/listing count growth = price war comin
 MAX_SEASONALITY_RATIO = 2.0      # best month units / worst month units
 
 # --- Profit gates ---
+DEFAULT_DUTY = 0.40              # China: Sec.301 + 12.5% forced-labor 301 + MFN (conservative)
 REFERRAL_FEE = 0.15              # most categories; override per product
 TACOS = 0.15                     # ad spend as % of revenue (launch-weighted avg)
 RETURNS_RESERVE = 0.03

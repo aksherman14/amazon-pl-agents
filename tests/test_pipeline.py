@@ -21,7 +21,7 @@ def test_price_pump_is_rejected():
     assert ev["verdict"] == "NO-GO"
     assert any("swung" in f or "median" in f for f in ev["fails"])
 
-def test_restricted_is_rejected():
+def test_restricted_is_rejected():  # explicit False blocks
     p = copy.deepcopy(P); p["restrictions"]["can_list"] = False
     assert evaluate(p)["verdict"] == "NO-GO"
 

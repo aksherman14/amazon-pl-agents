@@ -89,7 +89,11 @@ def format_product(p: dict, ev: dict) -> list[str]:
         L.append("\n<b>⚠️ Watch</b>")
         L += [f"• {e(w)}" for w in ev["warnings"]]
     r = p.get("restrictions", {})
-    L.append(f"\n✅ Sellable on your account (checked {e(r.get('checked_on', ''))})")
+    if r.get("can_list") is True:
+        L.append(f"\n✅ Sellable on your account (checked {e(r.get('checked_on', ''))})")
+    a = p.get("assumptions")
+    if a:
+        L.append(f"\n<i>Assumptions: {e(a)}</i>")
     return _chunk("\n".join(L))
 
 
