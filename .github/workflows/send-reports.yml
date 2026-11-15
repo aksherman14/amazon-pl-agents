@@ -1,7 +1,7 @@
 name: Send product reports to Telegram
 on:
   push:
-    paths: ["reports/queue/**", "pl/**", "run.py"]
+    paths: ["reports/queue/**", "pl/**", "run.py", ".github/workflows/**"]
   workflow_dispatch:
 permissions:
   contents: write
