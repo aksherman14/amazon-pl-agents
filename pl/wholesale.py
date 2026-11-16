@@ -1,0 +1,77 @@
+"""Agents 15–17: wholesale / brand-resale track.
+15 Brand scout  — finds branded listings already shared by several resellers (proof the brand allows resale).
+16 Brand access — can Ali list this brand/category without approval? (Seller Central "Add a product"; until
+                  the account is active this stays unknown.)
+17 Wholesale profit — max price Ali can pay the distributor and still hit 15% margin / 30% ROI.
+Verdict: CONTACT SUPPLIER / WATCH / REJECT."""
+from __future__ import annotations
+from . import config as C
+
+
+def max_buy_price(price: float, fba: float, referral: float = C.REFERRAL_FEE) -> dict:
+    after_fees = price - fba - price * referral - price * C.WS_RETURNS - C.WS_PREP_INBOUND - C.WS_FREIGHT_US
+    by_roi = after_fees / (1 + C.WS_MIN_ROI)
+    by_margin = after_fees - C.WS_MIN_MARGIN * price
+    return {"after_fees": round(after_fees, 2), "max_buy": round(max(0.0, min(by_roi, by_margin)), 2),
+            "pct_of_price": round(max(0.0, min(by_roi, by_margin)) / price, 2) if price else 0}
+
+
+def evaluate_wholesale(p: dict) -> dict:
+    fails, watch, notes = [], [], []
+    L = p.get("listing", {})
+    cat = (p.get("category") or "").lower()
+    if any(w in cat for w in C.WS_EXCLUDE_CATEGORIES):
+        fails.append("Excluded category (food/drink/clothing)")
+    if (p.get("compliance") or {}).get("halal_ok") is False:
+        fails.append("Not halal")
+    sellers = L.get("fba_sellers")
+    units = L.get("monthly_units") or 0
+    if sellers is None:
+        watch.append("FBA seller count unknown")
+    elif sellers < C.WS_MIN_FBA_SELLERS:
+        fails.append(f"Only {sellers} FBA seller(s) — brand may not allow resellers")
+    elif sellers > C.WS_MAX_FBA_SELLERS:
+        fails.append(f"{sellers} FBA sellers — Buy Box split too thin")
+    if units < C.WS_MIN_MONTHLY_UNITS:
+        fails.append(f"Listing sells {units}/mo, need {C.WS_MIN_MONTHLY_UNITS}")
+    per_seller = round(units / sellers) if sellers else None
+    if per_seller is not None and per_seller < C.WS_MIN_UNITS_PER_SELLER:
+        fails.append(f"Only ~{per_seller} units/mo per seller")
+    amz = L.get("amazon_buybox_share")
+    if amz is None:
+        watch.append("Amazon Buy Box share unknown")
+    elif amz > C.WS_MAX_AMAZON_BUYBOX:
+        fails.append(f"Amazon wins the Buy Box {amz:.0%} of the time")
+    swing = L.get("price_swing_90d")
+    if swing is None:
+        watch.append("Price history not checked")
+    elif swing > C.WS_MAX_PRICE_SWING:
+        fails.append(f"Price swings {swing:.0%} in 90 days — race to the bottom")
+    acc = p.get("access", {})  # {"brand": "ungated"|"approval"|"restricted"|None, "category": ..., "checked_on": ...}
+    if acc.get("brand") in ("restricted",) or acc.get("category") in ("restricted",):
+        fails.append("Brand/category restricted on your account")
+    elif acc.get("brand") == "approval" or acc.get("category") == "approval":
+        watch.append("Needs approval (invoice from an authorised distributor usually unlocks it)")
+    elif acc.get("brand") != "ungated":
+        watch.append("Brand access not checked yet (Seller Central)")
+    if L.get("ip_complaints"):
+        fails.append("Brand files IP complaints against resellers")
+    if L.get("brand_sells_direct_only"):
+        fails.append("Brand sells only direct / MAP-enforced, no distributors")
+
+    price, fba = L.get("buybox_avg90") or L.get("price") or 0, L.get("fba_fee")
+    mb = max_buy_price(price, fba) if price and fba else None
+    econ = None
+    buy = (p.get("supplier") or {}).get("unit_price")
+    if mb and buy:
+        net = round(mb["after_fees"] - buy, 2)
+        econ = {"buy": buy, "net": net, "margin": round(net / price, 3), "roi": round(net / buy, 3)}
+        if econ["margin"] < C.WS_MIN_MARGIN or econ["roi"] < C.WS_MIN_ROI:
+            fails.append(f"At ${buy:.2f} cost: {econ['margin']:.0%} margin / {econ['roi']:.0%} ROI")
+    elif not mb:
+        watch.append("FBA fee or Buy Box price missing")
+    if not (p.get("supplier") or {}).get("name"):
+        notes.append("Distributor not found yet — check brand's 'wholesale / become a retailer' page")
+    verdict = C.V_REJECT if fails else (C.V_WATCH if watch else C.V_CONTACT)
+    return {"verdict": verdict, "fails": fails, "watch": watch, "notes": notes,
+            "per_seller": per_seller, "max_buy": mb, "econ": econ}

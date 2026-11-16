@@ -188,3 +188,38 @@ def send(text: str, token: str | None = None, chat_id: str | None = None) -> dic
 def _fail(msg: str):
     print(f"::error::{msg}", flush=True)   # shows as a GitHub Actions annotation
     raise SystemExit(1)
+
+
+def format_wholesale(p: dict, ev: dict) -> list[str]:
+    icon = {C.V_CONTACT: "🔵", C.V_WATCH: "🟡"}.get(ev["verdict"], "🔴")
+    Ls, acc, sup = p.get("listing", {}), p.get("access", {}), p.get("supplier") or {}
+    L = [f"{icon} <b>WHOLESALE · {e(ev['verdict'])}</b>",
+         f"<b>{e(p.get('brand', ''))} — {e(p['name'])}</b>", f"<i>{e(p.get('category', ''))}</i>"]
+    if ev["watch"]:
+        L.append(f"\n<b>Check first:</b> {e('; '.join(ev['watch']))}")
+    L.append("\n<b>📦 Listing</b>")
+    L.append(f"{link(Ls.get('asin', 'Amazon'), Ls.get('url'))} · Buy Box {money(Ls.get('buybox_avg90') or Ls.get('price') or 0)} (90d avg)")
+    L.append(f"~{Ls.get('monthly_units', 0):,}/mo · {Ls.get('fba_sellers', '?')} FBA sellers → ~{ev['per_seller'] or '?'}/mo each"
+             + (f" · Amazon Buy Box {Ls['amazon_buybox_share']:.0%}" if Ls.get("amazon_buybox_share") is not None else ""))
+    if Ls.get("price_swing_90d") is not None:
+        L.append(f"Price swing 90d: {Ls['price_swing_90d']:.0%}")
+    mb = ev["max_buy"]
+    if mb:
+        L.append("\n<b>💵 What you can pay</b>")
+        L.append(f"After Amazon fees, prep, freight, returns: {money(mb['after_fees'])}/unit")
+        L.append(f"<b>Max buy price: {money(mb['max_buy'])}</b> ({mb['pct_of_price']:.0%} of Buy Box) for "
+                 f"{C.WS_MIN_MARGIN:.0%} margin / {C.WS_MIN_ROI:.0%} ROI")
+    if ev["econ"]:
+        x = ev["econ"]
+        L.append(f"At quoted {money(x['buy'])}: {money(x['net'])} net · {x['margin']:.0%} margin · ROI {x['roi']:.0%}")
+    L.append("\n<b>🔑 Can you sell it?</b>")
+    L.append(f"Brand: {e(acc.get('brand') or 'not checked')} · Category: {e(acc.get('category') or 'not checked')}"
+             + (f" (checked {e(acc['checked_on'])})" if acc.get("checked_on") else ""))
+    L.append("\n<b>🏢 Where to buy</b>")
+    if sup.get("name"):
+        L.append(f"• {link(sup['name'], sup.get('url'))}" + (f" — {e(sup['notes'])}" if sup.get("notes") else ""))
+    for n in ev["notes"]:
+        L.append(f"• {e(n)}")
+    if p.get("why"):
+        L.append(f"\n{e(p['why'])}")
+    return _chunk("\n".join(L))

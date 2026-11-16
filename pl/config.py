@@ -77,3 +77,19 @@ STRESS_MIN_MARGIN_SINGLE = 0.12  # if any single scenario falls below this → W
 
 # --- Final verdict labels ---
 V_REQUEST, V_WATCH, V_REJECT = "REQUEST SAMPLES", "WATCH", "REJECT"
+
+# ===================== Wholesale / brand resale track (Ali, 2026-11-15) =====================
+# Buy an existing brand from the brand or its US distributor and resell on the existing listing.
+WS_MIN_FBA_SELLERS = 3          # 3+ resellers sharing the listing = brand lets people resell
+WS_MAX_FBA_SELLERS = 15         # more = Buy Box split too thin
+WS_MIN_UNITS_PER_SELLER = 30    # listing units / sellers, per month
+WS_MIN_MONTHLY_UNITS = 300      # listing units/month
+WS_MAX_AMAZON_BUYBOX = 0.30     # Amazon holding the Buy Box more than this = skip
+WS_MAX_PRICE_SWING = 0.15       # 90-day price swing
+WS_MIN_MARGIN = 0.15            # wholesale margins are thinner than private label
+WS_MIN_ROI = 0.30
+WS_PREP_INBOUND = 0.50          # $/unit prep + inbound placement
+WS_FREIGHT_US = 0.40            # $/unit distributor → FBA (US ground), estimate
+WS_RETURNS = 0.03
+WS_EXCLUDE_CATEGORIES = ("grocery", "food", "beverage", "clothing", "apparel", "wine", "beer", "spirits")
+V_CONTACT = "CONTACT SUPPLIER"

@@ -83,3 +83,18 @@ def test_final_verdicts():
     bad = copy.deepcopy(p); bad["compliance"]["halal_ok"] = False
     assert evaluate(bad)["verdict"] == "REJECT"
     assert ev["stress"]["rows"]["all"]["margin"] < ev["economics"]["net_margin"]
+
+
+def test_wholesale():
+    from pl.wholesale import evaluate_wholesale
+    p = {"track": "wholesale", "name": "Regular mouth canning lids 24-pack", "brand": "ExampleBrand",
+         "category": "Home & Kitchen › Canning", "listing": {"asin": "B0X", "buybox_avg90": 19.99, "fba_fee": 4.2,
+         "monthly_units": 1500, "fba_sellers": 6, "amazon_buybox_share": 0.1, "price_swing_90d": 0.05},
+         "access": {"brand": "ungated", "category": "ungated"}, "supplier": {"name": "Dist", "unit_price": 8.0}}
+    ev = evaluate_wholesale(p)
+    assert ev["verdict"] == "CONTACT SUPPLIER", ev
+    assert 0 < ev["max_buy"]["max_buy"] < 19.99
+    p["listing"]["fba_sellers"] = 1
+    assert evaluate_wholesale(p)["verdict"] == "REJECT"
+    p["listing"]["fba_sellers"] = 6; p["access"] = {}
+    assert evaluate_wholesale(p)["verdict"] == "WATCH"

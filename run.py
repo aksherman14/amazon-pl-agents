@@ -9,7 +9,9 @@ import sys
 from pathlib import Path
 from pl.gates import evaluate
 from pl.config import V_REQUEST, V_WATCH
-from pl.telegram import format_product, format_summary, send
+from pl.telegram import format_product, format_summary, format_wholesale, send
+from pl.wholesale import evaluate_wholesale
+from pl.config import V_CONTACT
 from pl.registry import load_sent, find_repeat_rec
 
 ROOT = Path(__file__).parent
@@ -21,13 +23,27 @@ def main(dry: bool) -> int:
     if not files:
         print("Queue empty.")
         return 0
-    go, watch, rejected = 0, 0, []
+    go, watch, rejected, ws = 0, 0, [], 0
     sent = load_sent(SENT)
     for f in files:
         p = json.loads(f.read_text())
         if "notice" in p:  # plain message, e.g. a correction
             print(p["notice"]) if dry else send(p["notice"])
             if not dry:
+                f.unlink()
+            continue
+        if p.get("track") == "wholesale":
+            ev = evaluate_wholesale(p)
+            p["evaluation"] = {k: ev[k] for k in ("verdict", "fails", "watch")}
+            if ev["verdict"] in (V_CONTACT, V_WATCH):
+                ws += 1
+                for msg in format_wholesale(p, ev):
+                    print(msg, "\n" + "-" * 40) if dry else send(msg)
+            else:
+                rejected.append((f"[wholesale] {p['name']}", ev["fails"]))
+            if not dry:
+                SENT.mkdir(parents=True, exist_ok=True)
+                (SENT / f.name).write_text(json.dumps(p, indent=2))
                 f.unlink()
             continue
         ev = evaluate(p)
@@ -56,7 +72,7 @@ def main(dry: bool) -> int:
             SENT.mkdir(parents=True, exist_ok=True)
             (SENT / f.name).write_text(json.dumps(p, indent=2))
             f.unlink()
-    summary = format_summary(go, watch, rejected)
+    summary = format_summary(go, watch, rejected) + (f"\n🔵 {ws} wholesale leads" if ws else "")
     print(summary) if dry else send(summary)
     return 0
 
