@@ -1,0 +1,202 @@
+{
+ "id": "stadium-seat-cushion",
+ "concept": "stadium seat cushion foam bleacher",
+ "root_id": 3375251,
+ "name": "Thick stadium seat cushion \u2014 3\" memory foam, non-slip, carry handle (bleachers, hunting, sports)",
+ "category": "Sports & Outdoors \u203a Fan Shop / Stadium Seats & Cushions",
+ "customer": "Sports parents and fans on hard bleachers; hunters on tree stands",
+ "summary": "Cushion-only stadium seats sell at $27\u201340: Chicvault (launched Jul 2026) ~1,000/mo at $39.99 with only 277 reviews; URMONA ~1,000/mo at $29.99 with 285 reviews; Relispo ~700/mo at $26.99; JS LifeStyle (Jul 2026) ~600/mo at $36.97 with 25 reviews. Seat-with-back models (SPORT BEAST ~6,400/mo, Sheenive ~3,000/mo, Maeytau ~2,000/mo) are bigger but heavier.",
+ "differentiation": "Thicker foam than URMONA (its reviews say 'not as thick as advertised'), non-slip bottom, waterproof cover, carry strap \u2014 copy what Chicvault buyers praise (comfort for long sitting, handle) at a lower price.",
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=stadium+seat+cushion",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Sports & Outdoors",
+   "rank": 5723,
+   "source": "Amazon B0HC6RPPQ1",
+   "date": "2026-11-16"
+  },
+  "top_listings": [
+   {
+    "asin": "B0HC6RPPQ1",
+    "parent_asin": "B0HCHWQ8KY",
+    "url": "https://www.amazon.com/dp/B0HC6RPPQ1",
+    "brand": "Chicvault",
+    "price": 39.99,
+    "reviews": 277,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026-07",
+    "is_private_label": true,
+    "keepa": {
+     "now": 39.99,
+     "avg90": 39.69,
+     "avg180": 38.73,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0BNL244ST",
+    "parent_asin": "B0BN5QHBBT",
+    "url": "https://www.amazon.com/dp/B0BNL244ST",
+    "brand": "URMONA",
+    "price": 29.99,
+    "reviews": 285,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2022-11",
+    "is_private_label": true,
+    "keepa": {
+     "now": 29.99,
+     "avg90": 29.75,
+     "avg180": 29.61,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0DJVWD5M3",
+    "parent_asin": "B0H7123JQN",
+    "url": "https://www.amazon.com/dp/B0DJVWD5M3",
+    "brand": "Relispo",
+    "price": 26.99,
+    "reviews": 917,
+    "monthly_units": 700,
+    "units_scope": "asin",
+    "listed_since": "2024-10",
+    "is_private_label": true,
+    "keepa": {
+     "now": 26.99,
+     "avg90": 28.57,
+     "avg180": 30.05,
+     "drops_per_month": 1
+    }
+   },
+   {
+    "asin": "B0H837C5KH",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H837C5KH",
+    "brand": "JS LifeStyle",
+    "price": 36.97,
+    "reviews": 25,
+    "monthly_units": 600,
+    "units_scope": "asin",
+    "listed_since": "2026-07",
+    "is_private_label": true,
+    "keepa": {
+     "now": 36.97,
+     "avg90": 37.9,
+     "avg180": 37.9,
+     "drops_per_month": 0
+    }
+   },
+   {
+    "asin": "B0CLXZDJP5",
+    "parent_asin": "B0FYNKCCKS",
+    "url": "https://www.amazon.com/dp/B0CLXZDJP5",
+    "brand": "Maeytau",
+    "price": 32.99,
+    "reviews": 917,
+    "monthly_units": 2000,
+    "units_scope": "asin (seat with back)",
+    "listed_since": "2023-12",
+    "is_private_label": true,
+    "keepa": {
+     "now": 32.99,
+     "avg90": 31.56,
+     "avg180": 30.5,
+     "drops_per_month": 1
+    }
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa: Chicvault #5,723 vs 365-day avg #5,304; URMONA #3,321 vs #32,757 (seasonal: fall football + hunting season); Relispo #4,511 vs #5,404.",
+  "new_listings_share": 0.3
+ },
+ "mid_competitor_daily_units": 33,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "Avoid 'sciatica'/medical claims.",
+  "fda_class": "Not FDA",
+  "ip_check": "Generic foam cushion; check Chicvault design patent. Not done."
+ },
+ "complaints": [
+  {
+   "issue": "Not as thick/cushiony as advertised (URMONA)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "3\" high-density memory foam, state real thickness",
+   "manufacturable": "yes \u2014 foam spec",
+   "sample_test": "Measure thickness and compression after 1 week",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0BNL244ST#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Nantong Bulawo Home Textile Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_62303849158.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 8,
+   "unit_price": 4.7,
+   "price_type": "advertised",
+   "moq": 200,
+   "country": "CN",
+   "notes": "gel/memory foam seat cushion, custom $4.25\u20134.70"
+  },
+  {
+   "name": "Guangzhou Wenjian Household Products Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601324210286.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 10,
+   "unit_price": 6.5,
+   "price_type": "advertised",
+   "moq": 200,
+   "country": "CN",
+   "notes": "memory foam cushion $5.10\u20136.50"
+  },
+  {
+   "name": "Sunflower Leisure Products Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1600336914338.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 11,
+   "unit_price": 13.95,
+   "price_type": "advertised",
+   "moq": 100,
+   "country": "CN",
+   "notes": "padded 7 cm stadium seat \u2014 the with-back version, for a premium line"
+  }
+ ],
+ "costs": {
+  "sell_price": 36.97,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0H837C5KH",
+  "fba_fee": 7.71,
+  "fba_fee_source": "Keepa pick&pack Chicvault (830 g)",
+  "unit_cost": 6.5,
+  "freight_per_unit": 1.6,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.3
+ },
+ "brand_fit": {
+  "same_customer": false,
+  "same_use": false,
+  "separate_brand": true,
+  "note": "Outdoor/sports brand"
+ },
+ "risks": [
+  "Seasonal \u2014 peaks Aug\u2013Nov (football/hunting); launch by summer",
+  "Bulky: storage + freight per unit higher",
+  "Chicvault priced at $39.99 may not hold"
+ ],
+ "assumptions": "Sell at $36.97 (JS LifeStyle cushion-only price; Chicvault holds $39.69 avg90). Factory price advertised. Duty 40%. Bulky freight ~$1.60/unit.",
+ "share_anyway": true
+}
