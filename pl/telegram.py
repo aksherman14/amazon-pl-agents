@@ -215,6 +215,15 @@ def _chunk(text: str) -> list[str]:
     return out
 
 
+def send_wholesale(text: str) -> dict | None:
+    """Wholesale goes ONLY to its own channel. No channel set → hold, never mix into the main chat."""
+    cid = (os.environ.get("TELEGRAM_WHOLESALE_CHAT_ID") or "").strip()
+    if not cid:
+        print("HOLD (no TELEGRAM_WHOLESALE_CHAT_ID):", text[:80].replace("\n", " "))
+        return None
+    return send(text, chat_id=cid)
+
+
 def send(text: str, token: str | None = None, chat_id: str | None = None) -> dict:
     token = (token or os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     chat_id = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
@@ -282,7 +291,7 @@ def format_wholesale(p: dict, ev: dict) -> list[str]:
 
 
 def format_wholesale_summary(leads: list[tuple[str, str]], rejected: list[tuple[str, list[str]]]) -> str:
-    L = ["<b>🏪 Wholesale scan:</b> " + f"{len(leads)} leads · {len(rejected)} rejected"]
+    L = ["<b>🏪 Wholesale scan:</b> " + f"{len(leads)} lead(s) worth your time"]
     L += [f"{'🔵' if v == C.V_CONTACT else '🟡'} {e(n)}" for n, v in leads]
     L += [f"✗ {e(n)} — {e(f[0])}" for n, f in rejected[:10]]
     return "\n".join(L)[:LIMIT]

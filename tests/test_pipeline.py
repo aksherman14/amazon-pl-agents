@@ -135,3 +135,16 @@ def test_coverage_and_screen(tmp_path):
     db.mark("A1", "sent")
     assert ingest(db, [{"asin": "A9", "title": "Thing holder white", "price": 25, "units": 1300, "root": 1}])["duplicates"] == 1
     db.save(); assert ProductDB(tmp_path / "db").stats()["total"] == 3
+
+
+def test_wholesale_only_actionable_sent():
+    from pl.wholesale import evaluate_wholesale, worth_sending
+    p = {"track": "wholesale", "name": "Lids", "brand": "B", "category": "Home & Kitchen",
+         "listing": {"buybox_avg90": 19.99, "fba_fee": 4.2, "monthly_units": 1500, "fba_sellers": 6,
+                     "amazon_buybox_share": 0.1, "price_swing_90d": 0.05}, "access": {}}
+    assert not worth_sending(evaluate_wholesale(p), p)[0]            # access unknown, no source
+    p["suppliers"] = [{"name": "Dist", "authorised": True}]
+    p["access"] = {"approval_likelihood": "high"}
+    assert worth_sending(evaluate_wholesale(p), p)[0]                # likely approval + authorised source
+    p["access"] = {"approval_likelihood": "medium"}
+    assert not worth_sending(evaluate_wholesale(p), p)[0]

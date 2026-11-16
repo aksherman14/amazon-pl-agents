@@ -9,8 +9,8 @@ import sys
 from pathlib import Path
 from pl.gates import evaluate
 from pl.config import V_REQUEST, V_WATCH
-from pl.telegram import format_product, format_summary, format_wholesale, format_wholesale_summary, send
-from pl.wholesale import evaluate_wholesale
+from pl.telegram import format_product, format_summary, format_wholesale, format_wholesale_summary, send, send_wholesale
+from pl.wholesale import evaluate_wholesale, worth_sending
 from pl.config import V_CONTACT
 from pl.registry import load_sent, find_repeat_rec
 from pl.productdb import ProductDB
@@ -38,12 +38,17 @@ def main(dry: bool) -> int:
         if p.get("track") == "wholesale":
             ev = evaluate_wholesale(p)
             p["evaluation"] = {k: ev[k] for k in ("verdict", "fails", "watch")}
-            if ev["verdict"] in (V_CONTACT, V_WATCH):
+            ok, why = worth_sending(ev, p)
+            p["evaluation"]["sent_to_channel"] = ok
+            if ok:
                 ws_leads.append((f"{p.get('brand', '')} {p['name']}", ev["verdict"]))
                 for msg in format_wholesale(p, ev):
-                    print(msg, "\n" + "-" * 40) if dry else send(msg)
-            else:
-                ws_rej.append((f"{p.get('brand', '')} {p['name']}", ev["fails"]))
+                    print(msg, "\n" + "-" * 40) if dry else send_wholesale(msg)
+            else:  # kept in the repo (research/wholesale-held.md), never sent
+                ws_rej.append((f"{p.get('brand', '')} {p['name']}", [why]))
+                if not dry:
+                    with open(ROOT / "research/wholesale-held.md", "a") as fh:
+                        fh.write(f"- {p.get('brand', '')} {p['name']} ({p.get('listing', {}).get('asin', '')}): {why}\n")
             if not dry:
                 SENT.mkdir(parents=True, exist_ok=True)
                 (SENT / f.name).write_text(json.dumps(p, indent=2))
@@ -91,9 +96,9 @@ def main(dry: bool) -> int:
     if go or watch or rejected:
         summary = format_summary(go, watch, rejected)
         print(summary) if dry else send(summary)
-    if ws_leads or ws_rej:  # separate message for the wholesale track
-        wsum = format_wholesale_summary(ws_leads, ws_rej)
-        print(wsum) if dry else send(wsum)
+    if ws_leads:  # wholesale channel gets a summary only when there is something to act on
+        wsum = format_wholesale_summary(ws_leads, [])
+        print(wsum) if dry else send_wholesale(wsum)
     return 0
 
 

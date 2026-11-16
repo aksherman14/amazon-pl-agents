@@ -99,3 +99,21 @@ def evaluate_wholesale(p: dict) -> dict:
     verdict = C.V_REJECT if fails else (C.V_WATCH if watch else C.V_CONTACT)
     return {"verdict": verdict, "is_food": bool(is_food), "likelihood": lk or ("open" if acc.get("brand") == "ungated" else "unknown"), "fails": fails, "watch": watch, "notes": notes,
             "per_seller": per_seller, "max_buy": mb, "econ": econ}
+
+
+def worth_sending(ev: dict, p: dict) -> tuple[bool, str]:
+    """Only leads Ali can act on reach the wholesale channel (Ali, 2026-11-15: no wasted-time outputs).
+    Send: CONTACT SUPPLIER; or WATCH whose ONLY open item is the Seller Central check, with approval
+    likelihood open/high, an authorised source found and room to buy (max buy price > 0)."""
+    if ev["verdict"] == C.V_REJECT:
+        return False, ev["fails"][0]
+    mb = (ev.get("max_buy") or {}).get("max_buy") or 0
+    has_source = any(x.get("authorised") is True for x in (p.get("suppliers") or [])) or bool((p.get("supplier") or {}).get("name"))
+    if mb <= 0:
+        return False, "no room to buy at a profit"
+    if ev["verdict"] == C.V_CONTACT:
+        return (True, "") if has_source else (False, "no authorised source found yet")
+    only_access = all(w.startswith(("Brand access not checked", "Needs approval")) for w in ev["watch"])
+    if only_access and ev.get("likelihood") in ("open", "high") and has_source:
+        return True, ""
+    return False, "; ".join(ev["watch"]) or "not actionable yet"
