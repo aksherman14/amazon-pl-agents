@@ -111,6 +111,8 @@ def worth_sending(ev: dict, p: dict) -> tuple[bool, str]:
     has_source = any(x.get("authorised") is True for x in (p.get("suppliers") or [])) or bool((p.get("supplier") or {}).get("name"))
     if mb <= 0:
         return False, "no room to buy at a profit"
+    if ev.get("likelihood") not in ("open", "high"):
+        return False, f"approval likelihood {ev.get('likelihood')}"
     if ev["verdict"] == C.V_CONTACT:
         return (True, "") if has_source else (False, "no authorised source found yet")
     only_access = all(w.startswith(("Brand access not checked", "Needs approval")) for w in ev["watch"])
