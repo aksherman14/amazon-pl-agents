@@ -1,0 +1,177 @@
+{
+  "id": "interactive-cat-toy",
+  "concept": "rechargeable interactive cat toy",
+  "root_id": 2619533011,
+  "share_anyway": true,
+  "name": "Rechargeable interactive cat toy \u2014 realistic bird/cricket sounds, auto-moving, volume control, USB-C",
+  "category": "Pet Supplies \u203a Cats \u203a Toys \u203a Interactive",
+  "customer": "Indoor-cat owners who are away during the day",
+  "summary": "Electronic interactive cat toys at $22\u201332 sell big: Qraxond (launched Oct 2025) ~11,000/mo at $31.99 with 390 g / FBA $5.17; YVE LIFE ~8,000/mo at $21.91\u201325; Potaroma ~7,000/mo at $24.98; Aoioploa ~7,000/mo at $23.36. Complaint on the leader: sounds can be too loud.",
+  "differentiation": "Volume control + quiet night mode (fixes 'too loud'), more sound packs, USB-C and a longer battery \u2014 the leader's reviews praise sounds and recharging but complain about noise.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=interactive+cat+toys+indoor+cats+rechargeable",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Pet Supplies",
+      "rank": 796,
+      "source": "Amazon B0FSD5WXP3",
+      "date": "2026-11-16"
+    },
+    "top_listings": [
+      {
+        "asin": "B0FSD5WXP3",
+        "parent_asin": "B0GHDP2RRF",
+        "url": "https://www.amazon.com/dp/B0FSD5WXP3",
+        "brand": "Qraxond",
+        "price": 31.99,
+        "reviews": 3478,
+        "monthly_units": 11000,
+        "units_scope": "parent (2 children)",
+        "listed_since": "2025-10",
+        "is_private_label": true,
+        "keepa": {
+          "now": 31.99,
+          "avg90": 29.45,
+          "avg180": 30.01,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0C7GMX4FT",
+        "parent_asin": "B0F61YLL56",
+        "url": "https://www.amazon.com/dp/B0C7GMX4FT",
+        "brand": "YVE LIFE",
+        "price": 25.0,
+        "reviews": 11205,
+        "monthly_units": 8000,
+        "units_scope": "parent",
+        "listed_since": "2023-06",
+        "is_private_label": true,
+        "keepa": {
+          "now": 25.0,
+          "avg90": 21.91,
+          "avg180": 20.93,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0BX9L7F47",
+        "parent_asin": "B0GLGWMNW6",
+        "url": "https://www.amazon.com/dp/B0BX9L7F47",
+        "brand": "Potaroma",
+        "price": 24.98,
+        "reviews": 7885,
+        "monthly_units": 7000,
+        "units_scope": "parent",
+        "listed_since": "2022-07",
+        "is_private_label": true,
+        "keepa": {
+          "now": 24.98,
+          "avg90": 26.62,
+          "avg180": 26.39,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0FP81JSPR",
+        "parent_asin": "B0HDSPJX5N",
+        "url": "https://www.amazon.com/dp/B0FP81JSPR",
+        "brand": "Aoioploa",
+        "price": 23.36,
+        "reviews": 2115,
+        "monthly_units": 7000,
+        "units_scope": "asin",
+        "listed_since": "2025-08",
+        "is_private_label": true,
+        "keepa": {
+          "now": 23.36,
+          "avg90": 23.85,
+          "avg180": 23.8,
+          "drops_per_month": 0.5
+        }
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa: Qraxond #796 vs 365-day avg #1,009; YVE LIFE #1,122 vs #1,045; Potaroma #1,260 vs #1,430 \u2014 year-round, mild Q4 lift.",
+    "new_listings_share": 0.1
+  },
+  "mid_competitor_daily_units": 230,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "No vet/health claims.",
+    "fda_class": "Not FDA. FCC + UN38.3/MSDS (lithium). Small parts: pet toy, but avoid child-toy positioning (CPSIA).",
+    "ip_check": "Check Qraxond's design/utility patents and sound files (use own sound recordings). Not done."
+  },
+  "complaints": [
+    {
+      "issue": "Sounds can be too loud",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Volume control + quiet/night mode",
+      "manufacturable": "yes \u2014 firmware option, ask factory",
+      "sample_test": "dB at 1 m on each level; 4-hour battery test",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FSD5WXP3#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Shenzhen Lingyu Technology Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601475890142.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 5,
+      "unit_price": 6.8,
+      "price_type": "advertised",
+      "moq": 100,
+      "country": "CN",
+      "notes": "hide-and-seek moving interactive cat toy $6.40\u20136.80"
+    }
+  ],
+  "costs": {
+    "sell_price": 29.45,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0FSD5WXP3",
+    "fba_fee": 5.17,
+    "fba_fee_source": "Keepa pick&pack (Qraxond 390 g)",
+    "freight_per_unit": 0.6,
+    "packaging_per_unit": 0.5,
+    "package_cuft": 0.05
+  },
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": true,
+    "note": "Pet brand (could share with dog nail grinder)"
+  },
+  "risks": [
+    "Sourcing gap: only 1 electronic-toy factory found so far (Shenzhen Lingyu) \u2014 need a 2nd quote",
+    "No listing under 500 reviews \u2014 review barrier is high",
+    "Lithium battery + FCC paperwork",
+    "Price war in the $20\u201325 tier"
+  ],
+  "assumptions": "Factory price advertised (Shenzhen Lingyu electronic toy). Duty 40%. Freight $1.50/kg \u00d7 0.4 kg.",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 0 of top listings under 500 reviews",
+    "fails": [
+      "Only 0 of top listings under 500 reviews",
+      "Only 1 verified manufacturer(s); need 2",
+      "Net margin 19% < 30%",
+      "ROI 53% < 80%"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "Competitor price move (not our price basis): YVE LIFE: Price now $25.00 is +19% vs 180-day average $20.93",
+      "If forced to the cheapest comparable price $20.93: net $-0.72 (-3%)"
+    ]
+  }
+}
