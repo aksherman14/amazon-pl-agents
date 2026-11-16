@@ -90,7 +90,8 @@ function __swCode() {
           s.limits.push(`${key}: Keepa shows max 10,000 rows → split by price`);
           s.seg[key] = {total, got: 0, split: true}; s.i++; save(s); continue;
         }
-        if (/Request failed - no connection/.test(document.body.innerText) || rows.length < total * 0.97) {
+        if (rows.length < total * 0.97) { await sleep(60000); const again = await collect(t, s); if (again.rows.length > rows.length) { rows.length = 0; rows.push(...again.rows); } }
+        if (rows.length < total * 0.97) {
           s.needReload = true; s.log.push(`${key} partial ${rows.length}/${total} — Keepa connection dropped; reload tab and resume`);
           save(s); break;   // segment NOT marked done → retried after reload
         }
@@ -99,7 +100,7 @@ function __swCode() {
         s.seg[key] = {total, got: rows.length, cand: c, at: new Date().toISOString().slice(0, 16)};
         if (rows.length < total) s.limits.push(`${key}: loaded ${rows.length}/${total} rows`);
       } catch (e) { s.seg[key] = {error: String(e).slice(0, 120)}; s.log.push(`${key} ${e}`); }
-      s.i++; save(s);
+      s.i++; save(s); await sleep(2000);
     }
     s.running = false; s.finishedAt = new Date().toISOString(); save(s);
   }
