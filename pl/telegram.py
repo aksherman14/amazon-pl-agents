@@ -6,6 +6,7 @@ import os
 import urllib.error
 import urllib.parse
 import urllib.request
+from .registry import brand_family, family_members
 
 LIMIT = 4000  # Telegram max is 4096
 
@@ -22,7 +23,7 @@ def money(x) -> str:
     return f"${x:,.2f}"
 
 
-def format_product(p: dict, ev: dict) -> list[str]:
+def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
     amz, econ, order, cash = p.get("amazon", {}), ev["economics"], ev["first_order"], ev["cash"]
     st = ev["stability"]["metrics"]
     L = []
@@ -93,6 +94,11 @@ def format_product(p: dict, ev: dict) -> list[str]:
     r = p.get("restrictions", {})
     if r.get("can_list") is True:
         L.append(f"\n✅ Sellable on your account (checked {e(r.get('checked_on', ''))})")
+    fam = brand_family(p)
+    if fam:
+        others = [n for n in family_members(fam["key"], sent or []) if n != p["name"]]
+        L.append(f"\n🏷 <b>{e(fam['label'])}</b> — fits with {len(others)} products already sent. {e(fam.get('pitch', ''))}")
+        L += [f"  • {e(n)}" for n in others[:8]]
     a = p.get("assumptions")
     if a:
         L.append(f"\n<i>Assumptions: {e(a)}</i>")

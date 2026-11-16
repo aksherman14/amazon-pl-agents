@@ -59,3 +59,14 @@ def test_fba_estimate_uses_dim_weight():
     assert light_bulky["tier"] == "large standard" and light_bulky["billable_lb"] > 3
     tiny = fba_fee_estimate(6, 4, 0.5, 0.2)
     assert tiny["tier"] == "small standard" and tiny["fee"] < 4
+
+
+def test_repeat_and_family():
+    from pl.registry import find_repeat, brand_family
+    a = {"id": "x", "name": "Hernia belt", "category": "Health › Hip & Waist Supports",
+         "amazon": {"top_listings": [{"asin": "A1"}, {"asin": "A2"}, {"asin": "A3"}]}}
+    b = {"id": "y", "name": "Other", "amazon": {"top_listings": [{"asin": "A2"}, {"asin": "A3"}]}}
+    c = {"id": "z", "name": "Golf holder", "amazon": {"top_listings": [{"asin": "A3"}, {"asin": "Z9"}]}}
+    assert find_repeat(b, [a]) and not find_repeat(c, [a])
+    assert find_repeat({**a, "resend": True}, [a]) is None
+    assert brand_family(a)["key"] == "orthopedic-support" and brand_family(c) is None

@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 from pl.gates import evaluate
 from pl.telegram import format_product, format_summary, send
+from pl.registry import load_sent, find_repeat
 
 ROOT = Path(__file__).parent
 QUEUE, SENT = ROOT / "reports/queue", ROOT / "reports/sent"
@@ -20,6 +21,7 @@ def main(dry: bool) -> int:
         print("Queue empty.")
         return 0
     go, rejected = 0, []
+    sent = load_sent(SENT)
     for f in files:
         p = json.loads(f.read_text())
         if "notice" in p:  # plain message, e.g. a correction
@@ -27,11 +29,19 @@ def main(dry: bool) -> int:
             if not dry:
                 f.unlink()
             continue
+        rep = find_repeat(p, sent)
+        if rep:  # already sent before: skip, never resend
+            rejected.append((p["name"], [f"REPEAT — {rep}"]))
+            print(f"REPEAT {p['name']}: {rep}")
+            if not dry:
+                f.unlink()
+            continue
         ev = evaluate(p)
         p["evaluation"] = {k: ev[k] for k in ("verdict", "fails", "warnings")}
         if ev["verdict"] == "GO":
             go += 1
-            for msg in format_product(p, ev):
+            sent.append(p)
+            for msg in format_product(p, ev, sent):
                 print(msg, "\n" + "-" * 40) if dry else send(msg)
         else:
             rejected.append((p["name"], ev["fails"]))

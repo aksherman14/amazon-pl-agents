@@ -41,3 +41,13 @@ TRADER_NAME_WORDS = ("trading", "import", "export", "supply chain", "commerce", 
 # --- Size pre-screen ---
 MAX_BILLABLE_LB = 2.0
 MAX_FBA_FEE_SHARE = 0.20       # FBA fee / sell price
+
+# Brand families: products that can launch under one shared brand (Ali's call, 2026-11-15).
+BRAND_FAMILIES = {
+    "orthopedic-support": {
+        "label": "Orthopedic support brand",
+        "keywords": ("brace", "hernia", "truss", "posture", "sacroiliac", "si joint", "lumbar",
+                     "splint", "hip & waist supports", "back support", "knee support", "wrist support"),
+        "pitch": "One brand for braces & belts: shared reviews, cross-sell, bundles, one factory cluster (Hebei).",
+    },
+}
