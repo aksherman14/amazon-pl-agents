@@ -18,5 +18,15 @@ Fix implemented: pl/coverage.py (persistent map, rank segments 1–100 … 5,001
 >10,000), tools/keepa_finder.js (one finder page in the existing Keepa tab), tools/sweep.py (next / ingest /
 pause / report), pl/productdb.py (every ASIN with status + reason), pl/screen.py (cheap Stage A screen).
 
-## Measured on live runs (fill in)
-- Keepa finder rows per page: ?    - max rows per query: ?    - pages/min: ?    - tokens per page: ?
+## Measured on live run 2026-11-16
+- Keepa Product Finder shows at most **10,000 rows per query** (grid total caps at 10,000) → split segments by price.
+- Grid is an ag-grid *infinite* model: rows load in blocks only when scrolled into view; page size can be set to 1,000.
+  Reliable loading = ensureIndexVisible every 20 rows and wait until the row has data (288 rows in ~4 s).
+- Each row carries the full Keepa product object: monthlySold, listedSince, parentAsin, packageWeight, fbaFees,
+  availabilityAmazon, categoryTree, COUNT_REVIEWS_current, BUY_BOX_SHIPPING_current (cents).
+- Server-side filters that work: rootCategory, SALES_current, monthlySold (≥), BUY_BOX_SHIPPING_current ($), packageWeight (g).
+- **The browser tool returns only ~1 KB per call** → rows cannot be shipped out. Screening, dedupe and niche
+  grouping therefore run IN the Keepa tab (tools/keepa_sweep2.js, state in localStorage "sw2"); only niche results
+  come back. Full candidate rows stay in Ali's browser storage; the repo keeps niches, coverage and Stage B records.
+- Coverage meaning: each segment = every product Keepa ranks in that range for the root; Keepa applies the hard
+  filters (≥500/mo, $20–60, ≤900 g) server-side, we screen every survivor.
