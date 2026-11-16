@@ -64,3 +64,9 @@ The auditor (agents/20_auditor.md, tools/audit.py) proposes; Ali approves by num
 Wholesale: always check the brand's own website first (agent 18); rank leads by approval likelihood (agent 19).
 
 - (Ali approved 2026-11-16) Price-stability fails a product only when the price-basis (proof) listing moves; other competitors' moves are warnings.
+
+## Ali, 2026-11-16 16:08 (overrides earlier "ask first" for research output)
+- Don't stop, don't ask approval for sharing: share any promising product; Ali makes the buy/no-buy decision.
+  Near misses go out as 🟠 NEAR MISS with the failed rules listed (`"share_anyway": true` in the report).
+- Battery/electric products allowed if they can carry UL/FCC (and UN38.3 for lithium) — flag the paperwork.
+- Code/threshold changes still recorded in research/proposals; data/report sharing needs no approval.

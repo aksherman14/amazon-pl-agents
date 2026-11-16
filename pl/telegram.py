@@ -24,7 +24,7 @@ def money(x) -> str:
     return f"${x:,.0f}" if abs(x) >= 1000 else f"${x:,.2f}"
 
 
-ICON = {"REQUEST SAMPLES": "🟢", "WATCH": "🟡", "REJECT": "🔴"}
+ICON = {"REQUEST SAMPLES": "🟢", "WATCH": "🟡", "REJECT": "🟠", "NEAR MISS": "🟠"}
 EV_ICON = {"verified": "✅", "estimated": "〰️", "unknown": "❓"}
 
 
@@ -40,7 +40,10 @@ def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
     # ---- 1. Recommendation ----
     up = " ⬆️ upgraded from Watch" if p.get("upgraded_from") else ""
     tier = {"main": "main list", "secondary": "secondary watchlist"}.get(ev.get("tier"), "")
-    L.append(f"{ICON.get(ev['verdict'], '⚪')} <b>{e(ev['verdict'])}</b>{up} · {e(tier)} · confidence {e(ev.get('confidence', '?'))}")
+    vlabel = "NEAR MISS — your call" if ev["verdict"] == "REJECT" else ev["verdict"]
+    L.append(f"{ICON.get(ev['verdict'], '⚪')} <b>{e(vlabel)}</b>{up} · {e(tier)} · confidence {e(ev.get('confidence', '?'))}")
+    if ev["verdict"] == "REJECT":
+        L.append("<b>Fails:</b> " + e("; ".join(ev["fails"][:4])))
     L.append(f"<b>{e(p['name'])}</b>")
     mr = amz.get("main_rank") or {}
     L.append(f"<i>{e(p.get('category', ''))}</i>" + (f" · #{mr['rank']:,} in {e(mr.get('category', ''))}" if mr.get("rank") else ""))

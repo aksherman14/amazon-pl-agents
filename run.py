@@ -70,7 +70,7 @@ def main(dry: bool) -> int:
                 dups += 1
                 continue
         p["evaluation"] = {k: ev[k] for k in ("verdict", "reason", "fails", "warnings")}
-        if ev["verdict"] in (V_REQUEST, V_WATCH):
+        if ev["verdict"] in (V_REQUEST, V_WATCH) or p.get("share_anyway"):   # Ali 16 Nov: share near misses, he decides
             go += ev["verdict"] == V_REQUEST
             watch += ev["verdict"] == V_WATCH
             sent.append(p)
