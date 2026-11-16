@@ -1,8 +1,8 @@
 {
   "id": "golf-cart-phone-holder",
-  "name": "Alloy magnetic golf-cart phone holder — N52 MagSafe mount with frame clamp",
-  "category": "Sports & Outdoors › Golf Cart Accessories",
-  "summary": "20K units/mo niche. A2C's alloy magnetic holder is #1 in Golf Cart Accessories for a full year (S&O rank #406–507) at $28.49–31.99 and ~3K/mo; JOYROOM, MeBetter and several newcomers sell alloy versions at $21.99–24.99. Weighs 130 g, FBA $3.78. Popular golf gift.",
+  "name": "Alloy magnetic golf-cart phone holder \u2014 N52 MagSafe mount with frame clamp",
+  "category": "Sports & Outdoors \u203a Golf Cart Accessories",
+  "summary": "20K units/mo niche. A2C's alloy magnetic holder is #1 in Golf Cart Accessories for a full year (S&O rank #406\u2013507) at $28.49\u201331.99 and ~3K/mo; JOYROOM, MeBetter and several newcomers sell alloy versions at $21.99\u201324.99. Weighs 130 g, FBA $3.78. Popular golf gift.",
   "amazon": {
     "search_url": "https://www.amazon.com/s?k=golf+cart+phone+holder",
     "amazon_sells": false,
@@ -156,7 +156,7 @@
     ]
   },
   "history": {
-    "bsr_summary": "Keepa Pro, A2C B0D2X9PWLR (listed Jul 2024): Sports & Outdoors #507 now / #406 90d / #497 365d; Golf Cart Accessories #1/#1/#1; Buy Box $28.49–29.99. Year-round demand (southern golf), gift spike in Q4.",
+    "bsr_summary": "Keepa Pro, A2C B0D2X9PWLR (listed Jul 2024): Sports & Outdoors #507 now / #406 90d / #497 365d; Golf Cart Accessories #1/#1/#1; Buy Box $28.49\u201329.99. Year-round demand (southern golf), gift spike in Q4.",
     "new_listings_share": 0.45
   },
   "restrictions": {
@@ -197,7 +197,7 @@
       "share": 0.04,
       "severity": 3,
       "fixable": true,
-      "fix": "Clamp range 0.5–2\" + rubber shims for round/square bars",
+      "fix": "Clamp range 0.5\u20132\" + rubber shims for round/square bars",
       "competitor_fixed": false,
       "evidence_urls": [
         "https://www.amazon.com/dp/B0DSL6M7V4#customerReviews"
@@ -205,7 +205,7 @@
     }
   ],
   "improved_spec": [
-    "CNC aluminum arm, 360° ball joint",
+    "CNC aluminum arm, 360\u00b0 ball joint",
     "N52 magnet array + silicone face",
     "Wide-range frame clamp with shims",
     "Gift box with 2 metal rings + safety lanyard"
@@ -231,7 +231,7 @@
       "moq": 500,
       "trade_assurance": true,
       "country": "CN",
-      "notes": "Upgraded N52 magnetic 360° holder $4.50; $5.00 = + est. $0.50 for bar clamp + rings + lanyard (confirm by RFQ)"
+      "notes": "Upgraded N52 magnetic 360\u00b0 holder $4.50; $5.00 = + est. $0.50 for bar clamp + rings + lanyard (confirm by RFQ)"
     },
     {
       "name": "Dongguan Wiiki-Tech Electronic Co., Ltd.",
@@ -242,7 +242,7 @@
       "moq": 500,
       "trade_assurance": true,
       "country": "CN",
-      "notes": "Portable adjustable phone holder $4.54 / $3.80 / $3.75; magnetic 360° models $2.57–3.30; alloy clamp version by RFQ"
+      "notes": "Portable adjustable phone holder $4.54 / $3.80 / $3.75; magnetic 360\u00b0 models $2.57\u20133.30; alloy clamp version by RFQ"
     }
   ],
   "costs": {
@@ -250,10 +250,18 @@
     "price_basis": "proven_listing",
     "price_proof_asin": "B0D2X9PWLR",
     "fba_fee": 3.78,
-    "fba_fee_source": "Keepa Pick&Pack fee of A2C (130 g, 9.6×7.7×1.7 cm)",
+    "fba_fee_source": "Keepa Pick&Pack fee of A2C (130 g, 9.6\u00d77.7\u00d71.7 cm)",
     "freight_per_unit": 0.25,
     "packaging_per_unit": 0.5
   },
   "mid_competitor_daily_units": 25,
-  "assumptions": "Price basis $28.49 = A2C's current Buy Box (#1 in category, $29.99 typical). Watch: other alloy holders sell at $19.99–24.99 and plastic ones at $9.99. Golf gift — Q4 lifts sales. FBA $3.78 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns."
+  "assumptions": "Price basis $28.49 = A2C's current Buy Box (#1 in category, $29.99 typical). Watch: other alloy holders sell at $19.99\u201324.99 and plastic ones at $9.99. Golf gift \u2014 Q4 lifts sales. FBA $3.78 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns.",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $19.99: net $3.26 (16%)"
+    ]
+  }
 }
