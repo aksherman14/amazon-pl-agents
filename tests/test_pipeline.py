@@ -111,3 +111,27 @@ def test_wholesale_food():
     assert evaluate_wholesale({**ok, "name": "Gummy bears (gelatin)"})["verdict"] == "REJECT"
     assert evaluate_wholesale({**base, "name": "Sparkling water 24pk", "category": "Grocery › Beverages"})["verdict"] == "REJECT"
     assert evaluate_wholesale({**ok, "compliance": {}})["verdict"] == "WATCH"
+
+
+def test_coverage_and_screen(tmp_path):
+    from pl import coverage as CV
+    from pl.productdb import ProductDB
+    from pl.screen import ingest, screen_row
+    cov = CV.init_roots(CV.load(tmp_path / "c.json"))
+    cid, seg = CV.next_task(cov)
+    CV.checkpoint(cov, cid, seg, 0, 10)
+    CV.pause_all_running(cov, "runtime")
+    assert CV.next_task(cov) == (cid, seg) and cov["categories"][cid]["segments"][seg]["next_page"] == 1
+    kids = CV.split_segment(cov, cid, seg)
+    assert len(kids) == 5
+    assert screen_row({"title": "x", "price": 25, "units": None})[0] == "needs_data"   # rank alone never passes
+    assert screen_row({"title": "x", "price": 25, "units": 1200})[0] == "candidate_main"
+    assert screen_row({"title": "x", "price": 25, "units": 600})[0] == "candidate_watch"
+    assert screen_row({"title": "x", "price": 25, "units": 1200, "amazon_retail": True})[0] == "screened_out"
+    db = ProductDB(tmp_path / "db")
+    rows = [{"asin": "A1", "title": "Thing holder black", "price": 25, "units": 1200, "root": 1},
+            {"asin": "A2", "parent": "P", "title": "Other", "price": 25, "units": 1200, "root": 1}]
+    assert ingest(db, rows)["new"] == 2
+    db.mark("A1", "sent")
+    assert ingest(db, [{"asin": "A9", "title": "Thing holder white", "price": 25, "units": 1300, "root": 1}])["duplicates"] == 1
+    db.save(); assert ProductDB(tmp_path / "db").stats()["total"] == 3

@@ -39,8 +39,9 @@ def evaluate(p: dict) -> dict:
     sell = costs.get("sell_price") or 0
     if not (C.PRICE_MIN <= sell <= C.PRICE_MAX):
         fails.append(f"Sell price ${sell} outside ${C.PRICE_MIN:.0f}–{C.PRICE_MAX:.0f}")
-    if amz.get("amazon_sells", False) and not C.AMAZON_SELLS:
-        fails.append("Amazon sells this itself")
+    amazon_retail = amz.get("amazon_retail", amz.get("amazon_sells"))
+    if amazon_retail and not C.AMAZON_SELLS:
+        fails.append("Amazon Retail sells this itself")
     easy = sum(1 for t in tops if (t.get("reviews") or 0) < C.TOP_SELLER_MAX_REVIEWS)
     if easy < C.MIN_EASY_COMPETITORS:
         fails.append(f"Only {easy} of top listings under {C.TOP_SELLER_MAX_REVIEWS} reviews")
@@ -54,8 +55,18 @@ def evaluate(p: dict) -> dict:
         uniq.append(t)
     tops_u = uniq
     units = sum(t.get("monthly_units") or 0 for t in tops_u)
-    if units < C.MIN_NICHE_MONTHLY_UNITS:
-        fails.append(f"Niche demand {units}/mo below {C.MIN_NICHE_MONTHLY_UNITS}")
+    # Demand tiers (Ali 2026-11-15): per competing listing, last 30 days, estimates.
+    comp_l = [t for t in tops_u if t.get("comparable", True)]
+    brands_main = sorted({t.get("brand", "?") for t in comp_l if (t.get("monthly_units") or 0) >= C.MAIN_MIN_UNITS})
+    brands_watch = sorted({t.get("brand", "?") for t in comp_l if (t.get("monthly_units") or 0) >= C.WATCH_MIN_UNITS})
+    if len(brands_main) >= C.MIN_BRANDS_AT_THRESHOLD:
+        tier = "main"
+    elif len(brands_watch) >= C.MIN_BRANDS_AT_THRESHOLD:
+        tier = "secondary"
+    else:
+        tier = None
+        fails.append(f"Demand: only {len(brands_watch)} competing brand(s) at {C.WATCH_MIN_UNITS}+/mo "
+                     f"({len(brands_main)} at {C.MAIN_MIN_UNITS}+) — need {C.MIN_BRANDS_AT_THRESHOLD}")
     brand_units: dict[str, int] = {}
     for t in tops_u:
         brand_units[t.get("brand", "?")] = brand_units.get(t.get("brand", "?"), 0) + (t.get("monthly_units") or 0)
@@ -111,7 +122,8 @@ def evaluate(p: dict) -> dict:
             basis_label = f"proven listing {pa} ({proof.get('monthly_units')}/mo) 90-day avg"
 
     # --- Complaints ---
-    fixable = [c for c in p.get("complaints", []) if c.get("fixable") and not c.get("competitor_fixed")]
+    fixable = [c for c in p.get("complaints", []) if c.get("fixable") and not c.get("competitor_fixed")
+               and c.get("type", "defect") not in ("shipping", "isolated")]
     if not fixable:
         fails.append("No fixable complaint left unsolved by competitors — no improvement angle")
 
@@ -125,7 +137,7 @@ def evaluate(p: dict) -> dict:
         fails.append(f"Only {len(mfrs)} verified manufacturer(s); need {C.MIN_MANUFACTURERS}")
 
     # --- Economics (on best verified factory) ---
-    econ = order = cash = None
+    econ = order = cash = best = None
     if mfrs and costs.get("fba_fee"):
         best = min(mfrs, key=lambda m: (m.get("country", "CN") != "CN", m.get("unit_price") or 1e9))  # China first
         duty = C.DUTY_BY_COUNTRY.get(best.get("country", "CN"), C.DEFAULT_DUTY) if costs.get("duty_rate") is None else costs["duty_rate"]
@@ -171,12 +183,21 @@ def evaluate(p: dict) -> dict:
         "niche_monthly_units": units, "top_brand": top_brand, "top_brand_share": round(top_share, 2),
         "stability": stab, "economics": econ, "first_order": order, "cash": cash,
         "manufacturers_ok": mfrs, "fixable_complaints": fixable,
-        "lowest_comparable": lowest,
+        "lowest_comparable": lowest, "tier": tier, "brands_main": brands_main, "brands_watch": brands_watch,
+        "amazon_retail": amazon_retail,
     }
+    ev["scenarios"] = None
+    if econ:
+        econ["profit_before_ads"] = round(econ["net_profit"] + econ["ads"], 2)
+        econ["formulas"] = ("net = price − landed − FBA − referral − inbound − storage − ads − returns; "
+                            "margin = net ÷ price; ROI = net ÷ landed")
+        ev["scenarios"] = A.our_sales(econ, order, p, best)
+
     nc = A.newcomers(p, units)
     ad = A.ads(econ, costs) if econ else None
     st = A.stress(econ, econ["landed_cost"], costs, order, p.get("mid_competitor_daily_units") or 0) if econ else None
     evid = A.evidence(p, ev, nc, ad)
     ev.update(newcomers=nc, ads=ad, stress=st, evidence=evid, **A.final(ev, nc, st, evid))
     ev["unverified"] = [e["label"] for e in evid if e["status"] != A.VERIFIED]
+    ev["confidence"] = A.confidence(evid)
     return ev

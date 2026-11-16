@@ -35,3 +35,24 @@ Use only the tabs Ali keeps in the Claude tab group: Amazon, Alibaba, Keepa. Nev
 - **Telegram**: every report opens with 🟢 REQUEST SAMPLES / 🟡 WATCH, the reason, and what's unverified;
   then money, first order + cash, can a new brand win, ads, stress test, fixes, factories, competitors, evidence.
   Both REQUEST SAMPLES and WATCH are sent; REJECT only appears in the end-of-scan summary.
+
+
+## Ali spec 2026-11-15 (supersedes earlier thresholds) — full text: research/spec-2026-11-15.md
+- Demand: **main list ≥1,000 est. units/mo per competing listing; ≥2 independent brands at that level.**
+  **Secondary watchlist 500–999/mo**, only with margin ≥35%, new-brand traction and differentiation (else REJECT).
+  The old "niche ≥3,000/mo" rule is retired. Competitor sales = evidence of demand, not our forecast.
+- **No daily quota.** Never lower standards to produce Telegram messages.
+- Discovery is systematic and resumable — see agents/01_scout.md, pl/coverage.py, tools/sweep.py.
+- No-repeat: ASIN, parent ASIN, concept, and same supplier product (pl/productdb.py + pl/registry.py).
+  Duplicates are skipped without stopping; meaningful changes go to reports/updates/ (not resent).
+- Report fields to fill (Stage B): `customer`, `differentiation` (why buyers pick ours — required),
+  `amazon.main_rank {category, rank}`, `amazon.amazon_retail`, per listing `units_scope`, `parent_asin`,
+  `listed_since`; complaints: `type` (defect|isolated|shipping), `sample_size`, `manufacturable`,
+  `added_cost` (only if quoted), `sample_test`; suppliers: `price_type` (advertised|quoted), `sample_cost`,
+  `lead_days`, `capability_evidence`, `test_reports`, `customization`, `packaging`, `quote_date`, `terms`;
+  bundle items: `why`, `unit_cost`, `packaging`, `inventory`, `policy`; `brand_fit {same_customer,
+  same_use, separate_brand, note}`; `risks`; `compliance.claims_check / fda_class / ip_check`.
+- Suppliers are "candidates", never "verified manufacturers", until samples/inspection prove capability.
+  Unknown stays unknown — never invent quotes, certificates or verification.
+- Profit shows before/after ads, formulas, low/base/high OUR sales (assumptions), reorder day + cash.
+  Costs not quoted → report says ESTIMATE. Eligibility stays PENDING until Seller Central checks it.

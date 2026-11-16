@@ -5,7 +5,7 @@ PRICE_MIN = 20.0            # sell price range, USD
 PRICE_MAX = 60.0
 TOP_SELLER_MAX_REVIEWS = 500  # at least 3 of top 10 must be under this
 MIN_EASY_COMPETITORS = 3
-MIN_NICHE_MONTHLY_UNITS = 3000   # top-10 combined
+MIN_NICHE_MONTHLY_UNITS = 0      # retired 2026-11-15 — replaced by per-listing tiers below
 MAX_BRAND_SHARE = 0.40           # one brand's share of top-10 units
 AMAZON_SELLS = False             # reject if Amazon itself sells
 
@@ -99,3 +99,30 @@ WS_FOOD_WORDS = ("grocery", "gourmet", "food", "snack", "candy", "spice", "seaso
 WS_HARAM_WORDS = ("pork", "bacon", "ham", "lard", "gelatin", "wine", "rum", "liqueur", "beer", "alcohol", "vanilla extract")
 WS_FOOD_MIN_SHELF_DAYS = 90     # FBA needs ≥90 days of shelf life at arrival
 V_CONTACT = "CONTACT SUPPLIER"
+
+
+# ===================== Demand tiers (Ali spec, 2026-11-15 — replaces the 3,000/mo niche rule) =====================
+# Per COMPETING LISTING (parent counted once), estimated units over the last 30 days.
+MAIN_MIN_UNITS = 1000            # main list
+WATCH_MIN_UNITS = 500            # secondary watchlist 500–999, only with attractive margin/competition/differentiation
+MIN_BRANDS_AT_THRESHOLD = 2      # independent brands sustaining the tier (one bestseller alone ≠ proven)
+WATCH_TIER_MIN_MARGIN = 0.35     # secondary tier needs a better margin than the main list
+TOP_RANK_PRIORITY = 10000        # main-category rank considered "top"; sales estimate decides, rank only prioritises
+RANK_SEGMENTS = [(1, 100), (101, 500), (501, 1000), (1001, 2500), (2501, 5000), (5001, 10000)]
+# Our own sales scenarios (ASSUMPTIONS, not forecasts): share of the median qualifying competitor's daily units
+OUR_SALES_SCENARIOS = {"low": 0.25, "base": 0.5, "high": 1.0}
+PRODUCTION_DAYS = 30             # default when no quote
+SHIPPING_DAYS = 40               # sea freight door-to-FBA incl. check-in
+REORDER_SAFETY_DAYS = 14
+
+# --- Stage-A bulk screen (cheap, per finder row) ---
+PL_EXCLUDE_WORDS = ("grocery", "gourmet food", "beverage", "drink", "clothing", "shoes", "jewelry", "apparel",
+                    "wine", "beer", "whiskey", "liquor", "cocktail", "bar tools", "vape", "cigar", "hookah")
+BIG_BRANDS = ("3m", "amazon basics", "amazonbasics", "mueller", "copper fit", "dr. scholl's", "futuro", "ace",
+              "oxo", "rubbermaid", "cuisinart", "kitchenaid", "anker", "apple", "samsung", "philips", "braun",
+              "nike", "adidas", "under armour", "lego", "hasbro", "mattel", "loreal", "l'oreal", "neutrogena",
+              "cerave", "olay", "dove", "gillette", "colgate", "crest", "oral-b", "purina", "kong", "black+decker",
+              "dewalt", "milwaukee", "stanley", "bosch", "makita", "ryobi", "craftsman", "scotch", "post-it",
+              "sharpie", "bic", "crayola", "elmer's", "hp", "logitech", "sony", "lg", "ninja", "keurig", "yeti",
+              "stanley 1913", "hydro flask", "contigo", "zojirushi", "vitamix", "dyson", "shark", "bissell")
+MAX_SCREEN_WEIGHT_G = 900       # ~2 lb billable ceiling, pre-screen

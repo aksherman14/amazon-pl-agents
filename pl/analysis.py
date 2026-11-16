@@ -103,7 +103,7 @@ def evidence(p: dict, ev: dict, nc: dict, ad: dict | None) -> list[dict]:
         ("brand_share", "Top brand share", "from the same badges", ESTIMATED),
         ("newcomers", "New-seller traction", "listing launch dates (Keepa)", nc["status"]),
         ("stability", "Price/rank stability", "Keepa history" if any(t.get("keepa") for t in tops) or (p.get("history") or {}).get("bsr_summary") else "none",
-         VERIFIED if any(t.get("keepa") for t in tops) else UNKNOWN),
+         VERIFIED if any(t.get("keepa") for t in tops) or (p.get("history") or {}).get("price") else UNKNOWN),
         ("fba_fee", "FBA fee", costs.get("fba_fee_source", "Keepa Pick&Pack / estimate"),
          VERIFIED if costs.get("fba_fee_source") in ("revenue_calculator", "seller_central") else ESTIMATED),
         ("factory_price", "Factory price", "Alibaba listing price, not a quote", ESTIMATED),
@@ -116,14 +116,45 @@ def evidence(p: dict, ev: dict, nc: dict, ad: dict | None) -> list[dict]:
          VERIFIED if (p.get("restrictions") or {}).get("can_list") is True else UNKNOWN),
         ("compliance", "Claims / FDA / IP", "desk check: claims wording, FDA class, USPTO trademark + design-patent search",
          ESTIMATED if all(k in (p.get("compliance") or {}) for k in ("claims_check", "fda_class", "ip_check")) else UNKNOWN),
-        ("capability", "Factory can make the improved version", f"listing only ({mf.get('name', '?')})", UNKNOWN),
+        ("capability", "Factory can make the improved version", f"listing only ({mf.get('name', '?')})",
+         VERIFIED if mf.get("capability_verified") else UNKNOWN),
+        ("units_scope", "Sales scope (parent / child / ASIN)", "recorded per listing",
+         ESTIMATED if tops and all(t.get("units_scope") for t in tops) else UNKNOWN),
+        ("differentiation", "Why customers would pick ours", "complaint analysis", ESTIMATED if p.get("differentiation") else UNKNOWN),
+        ("costs_quoted", "Material costs quoted", "supplier quotes",
+         VERIFIED if mf.get("price_type") == "quoted" else ESTIMATED),
     ]
+    period = {"demand": "last 30 days", "brand_share": "last 30 days", "price": "90 days", "stability": "90–365 days"}
     over = p.get("evidence", {})
     out = []
     for key, label, src, st in rows:
         o = over.get(key, {})
-        out.append({"key": key, "label": label, "source": o.get("source", src),
-                    "date": o.get("date", checked), "status": o.get("status", st)})
+        out.append({"key": key, "label": label, "source": o.get("source", src), "date": o.get("date", checked),
+                    "period": o.get("period", period.get(key, "")), "status": o.get("status", st)})
+    return out
+
+
+# ---------- Our sales scenarios + reorder (ASSUMPTIONS, not forecasts) ----------
+def our_sales(econ: dict, order: dict | None, p: dict, best: dict | None) -> dict:
+    from statistics import median
+    tops = [t for t in p.get("amazon", {}).get("top_listings", []) if t.get("comparable", True)
+            and (t.get("monthly_units") or 0) >= C.WATCH_MIN_UNITS]
+    comp_daily = p.get("mid_competitor_daily_units") or (median(t["monthly_units"] for t in tops) / 30 if tops else 0)
+    rows = {}
+    for k, share in C.OUR_SALES_SCENARIOS.items():
+        d = comp_daily * share
+        rows[k] = {"share": share, "daily": round(d, 1), "monthly_units": round(d * 30),
+                   "monthly_profit": round(d * 30 * econ["net_profit"], 0)}
+    out = {"competitor_daily": round(comp_daily, 1), "rows": rows,
+           "note": "Assumptions as a share of a typical qualifying competitor — not a forecast"}
+    if order and rows["base"]["daily"]:
+        lead = ((best or {}).get("lead_days") or C.PRODUCTION_DAYS) + C.SHIPPING_DAYS + C.REORDER_SAFETY_DAYS
+        last = order["units"] / rows["base"]["daily"]
+        out["reorder"] = {"lead_days": lead, "stock_lasts_days": round(last),
+                          "reorder_on_day": max(0, round(last - lead)),
+                          "cash": round(order["units"] * econ["landed_cost"], 0),
+                          "note": ("reorder must be placed before stock arrives at FBA — order 2 overlaps order 1"
+                                   if last < lead else "")}
     return out
 
 
@@ -131,9 +162,23 @@ def evidence(p: dict, ev: dict, nc: dict, ad: dict | None) -> list[dict]:
 EXPECTED_UNKNOWN = {"ads", "returns", "sellable", "capability"}
 
 
+def confidence(evid: list[dict]) -> str:
+    v = sum(e["status"] == VERIFIED for e in evid)
+    u = sum(e["status"] == UNKNOWN for e in evid)
+    return "high" if v >= len(evid) / 2 and u <= 2 else "low" if u > 5 else "medium"
+
+
 def final(ev: dict, nc: dict, st: dict | None, evid: list[dict]) -> dict:
     if ev["fails"]:
         return {"verdict": C.V_REJECT, "reason": ev["fails"][0]}
+    econ = ev.get("economics") or {}
+    if ev.get("tier") == "secondary":  # 500–999/mo: watchlist only, and only if attractive
+        attractive = (econ.get("net_margin", 0) >= C.WATCH_TIER_MIN_MARGIN and nc.get("ok")
+                      and not (st and st["weak"]) and any(e["key"] == "differentiation" and e["status"] != UNKNOWN for e in evid))
+        if not attractive:
+            return {"verdict": C.V_REJECT, "reason": f"Secondary tier (500–999/mo) without strong margin "
+                                                       f"(≥{C.WATCH_TIER_MIN_MARGIN:.0%}), new-brand traction and differentiation"}
+        return {"verdict": C.V_WATCH, "reason": f"Secondary watchlist: brands at 500–999/mo, margin {econ['net_margin']:.0%}"}
     blockers = [e["label"] for e in evid if e["status"] == UNKNOWN and e["key"] not in EXPECTED_UNKNOWN]
     if blockers:
         return {"verdict": C.V_WATCH, "reason": "Not verified yet: " + ", ".join(blockers)}

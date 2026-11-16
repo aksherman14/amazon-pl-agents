@@ -17,7 +17,8 @@
         "rating": 4.3,
         "monthly_units": 1500,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       },
       {
         "asin": "B0SAMPLE1",
@@ -26,9 +27,10 @@
         "price": 29.99,
         "reviews": 900,
         "rating": 4.3,
-        "monthly_units": 900,
+        "monthly_units": 1100,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       },
       {
         "asin": "B0SAMPLE2",
@@ -39,7 +41,8 @@
         "rating": 4.3,
         "monthly_units": 700,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       },
       {
         "asin": "B0SAMPLE3",
@@ -50,7 +53,8 @@
         "rating": 4.3,
         "monthly_units": 600,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       },
       {
         "asin": "B0SAMPLE4",
@@ -61,7 +65,8 @@
         "rating": 4.3,
         "monthly_units": 500,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       },
       {
         "asin": "B0SAMPLE5",
@@ -72,7 +77,8 @@
         "rating": 4.3,
         "monthly_units": 400,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       },
       {
         "asin": "B0SAMPLE6",
@@ -83,9 +89,17 @@
         "rating": 4.3,
         "monthly_units": 300,
         "sellers_on_listing": 1,
-        "is_private_label": true
+        "is_private_label": true,
+        "units_scope": "parent"
       }
-    ]
+    ],
+    "main_rank": {
+      "category": "Home & Kitchen",
+      "rank": 4200,
+      "source": "Keepa",
+      "date": "2026-11-15"
+    },
+    "amazon_retail": false
   },
   "history": {
     "price": [
@@ -888,5 +902,13 @@
     "duty_rate": 0.25,
     "packaging_per_unit": 0.4
   },
-  "mid_competitor_daily_units": 15
+  "mid_competitor_daily_units": 15,
+  "customer": "Office workers who pack lunch daily",
+  "differentiation": "Leak-proof lid fixes the #1 complaint; competitors still leak",
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": true,
+    "note": "Kitchen, not orthopedic"
+  }
 }

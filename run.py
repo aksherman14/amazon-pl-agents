@@ -13,6 +13,7 @@ from pl.telegram import format_product, format_summary, format_wholesale, format
 from pl.wholesale import evaluate_wholesale
 from pl.config import V_CONTACT
 from pl.registry import load_sent, find_repeat_rec
+from pl.productdb import ProductDB
 
 ROOT = Path(__file__).parent
 QUEUE, SENT = ROOT / "reports/queue", ROOT / "reports/sent"
@@ -23,8 +24,10 @@ def main(dry: bool) -> int:
     if not files:
         print("Queue empty.")
         return 0
-    go, watch, rejected, ws_leads, ws_rej = 0, 0, [], [], []
+    go, watch, rejected, ws_leads, ws_rej, dups = 0, 0, [], [], [], 0
     sent = load_sent(SENT)
+    db = ProductDB()
+    UPD = ROOT / "reports/updates"
     for f in files:
         p = json.loads(f.read_text())
         if "notice" in p:  # plain message, e.g. a correction
@@ -52,11 +55,14 @@ def main(dry: bool) -> int:
             prev = (rec[1].get("evaluation") or {}).get("verdict")
             if prev == V_WATCH and ev["verdict"] == V_REQUEST:
                 p["upgraded_from"] = V_WATCH
-            else:
-                rejected.append((p["name"], [f"REPEAT — {rec[0]}"]))
+            else:  # duplicate: skip delivery, keep discovery going; meaningful changes go to the update queue
                 print(f"REPEAT {p['name']}: {rec[0]}")
                 if not dry:
+                    if p.get("update_note"):
+                        UPD.mkdir(parents=True, exist_ok=True)
+                        (UPD / f.name).write_text(json.dumps(p, indent=2))
                     f.unlink()
+                dups += 1
                 continue
         p["evaluation"] = {k: ev[k] for k in ("verdict", "reason", "fails", "warnings")}
         if ev["verdict"] in (V_REQUEST, V_WATCH):
@@ -68,10 +74,20 @@ def main(dry: bool) -> int:
         else:
             rejected.append((p["name"], ev["fails"]))
             print(f"REJECT {p['name']}: {ev['fails']}")
+        status = "sent" if ev["verdict"] in (V_REQUEST, V_WATCH) else "rejected"
+        for t in p.get("amazon", {}).get("top_listings", []):
+            if t.get("asin"):
+                db.upsert({"asin": t["asin"], "parent": t.get("parent_asin"), "brand": t.get("brand"),
+                           "title": p.get("concept") or p["name"], "root": p.get("root_id", "analysed")})
+                db.mark(t["asin"], status, ev.get("reason"), report=p.get("id"), verdict=ev["verdict"])
         if not dry:
             SENT.mkdir(parents=True, exist_ok=True)
             (SENT / f.name).write_text(json.dumps(p, indent=2))
             f.unlink()
+    if not dry:
+        db.save()
+    if dups:
+        print(f"{dups} duplicates skipped")
     if go or watch or rejected:
         summary = format_summary(go, watch, rejected)
         print(summary) if dry else send(summary)
