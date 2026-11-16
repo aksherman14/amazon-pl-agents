@@ -1,8 +1,8 @@
 {
   "id": "umbilical-hernia-belt",
-  "name": "Umbilical hernia belt — 6\" compression band with pocketed navel pad",
-  "category": "Health & Household › Hip & Waist Supports",
-  "summary": "Sister SKU to #3 (inguinal belt) — same factory, same buyers. ~8K units/mo; BLITZU and ORTONYX hold $25.95–29.95 with flat prices all year. Common complaints: navel pad shifts off the hernia and the band rolls at the edges.",
+  "name": "Umbilical hernia belt \u2014 6\" compression band with pocketed navel pad",
+  "category": "Health & Household \u203a Hip & Waist Supports",
+  "summary": "Sister SKU to #3 (inguinal belt) \u2014 same factory, same buyers. ~8K units/mo; BLITZU and ORTONYX hold $25.95\u201329.95 with flat prices all year. Common complaints: navel pad shifts off the hernia and the band rolls at the edges.",
   "amazon": {
     "search_url": "https://www.amazon.com/s?k=umbilical+hernia+belt",
     "amazon_sells": false,
@@ -90,7 +90,7 @@
     ]
   },
   "history": {
-    "bsr_summary": "Keepa Pro, ORTONYX B07BW531MG: Health & Household #24,590 now / #25,945 90d / #24,073 365d — flat; Hip & Waist Supports #21/#20/#18; Buy Box $27.75 most of the quarter, now $25.95.",
+    "bsr_summary": "Keepa Pro, ORTONYX B07BW531MG: Health & Household #24,590 now / #25,945 90d / #24,073 365d \u2014 flat; Hip & Waist Supports #21/#20/#18; Buy Box $27.75 most of the quarter, now $25.95.",
     "new_listings_share": 0.3
   },
   "restrictions": {
@@ -101,7 +101,7 @@
     "halal_ok": true,
     "hazmat": false,
     "patent_risk": "low",
-    "notes": "Class I exempt support belt; 'support' wording only. Some medical-support listings may ask for approval — check in Seller Central (same as #3)."
+    "notes": "Class I exempt support belt; 'support' wording only. Some medical-support listings may ask for approval \u2014 check in Seller Central (same as #3)."
   },
   "complaints": [
     {
@@ -166,7 +166,7 @@
       "moq": 500,
       "trade_assurance": true,
       "country": "CN",
-      "notes": "Hernia belt / abdominal binder $5.65 / $5.35 / $4.55. Also Hebei Jiewo Medical (11y, $3.30–4.00) makes the same band — the factory for #3"
+      "notes": "Hernia belt / abdominal binder $5.65 / $5.35 / $4.55. Also Hebei Jiewo Medical (11y, $3.30\u20134.00) makes the same band \u2014 the factory for #3"
     }
   ],
   "costs": {
@@ -174,10 +174,18 @@
     "price_basis": "proven_listing",
     "price_proof_asin": "B07BW531MG",
     "fba_fee": 5.06,
-    "fba_fee_source": "Keepa Pick&Pack fee of ORTONYX (190 g, 24.8×17.3×4.8 cm)",
+    "fba_fee_source": "Keepa Pick&Pack fee of ORTONYX (190 g, 24.8\u00d717.3\u00d74.8 cm)",
     "freight_per_unit": 0.3,
     "packaging_per_unit": 0.5
   },
   "mid_competitor_daily_units": 15,
-  "assumptions": "Price basis $25.95 = ORTONYX (flat all year, $27.75 most of the quarter); BLITZU holds $28.95. Watch: BraceUP/Velpeau sell at $16.99. Margin is thinner than #3, so best ordered together with #3 from Hebei Jiewo (shared PO, shared brand, cross-sell). FBA $5.06 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns."
+  "assumptions": "Price basis $25.95 = ORTONYX (flat all year, $27.75 most of the quarter); BLITZU holds $28.95. Watch: BraceUP/Velpeau sell at $16.99. Margin is thinner than #3, so best ordered together with #3 from Hebei Jiewo (shared PO, shared brand, cross-sell). FBA $5.06 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns.",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $16.99: net $2.23 (13%)"
+    ]
+  }
 }
