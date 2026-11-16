@@ -1,0 +1,315 @@
+{
+  "id": "magnetic-ratchet-screwdriver-set",
+  "concept": "magnetic ratchet screwdriver set",
+  "root_id": 228013,
+  "name": "Magnetic ratchet screwdriver set (\u224870-in-1) \u2014 locking ratchet, S2-steel bits, magnet that can't fall out, labelled case",
+  "category": "Tools & Home Improvement \u203a Screwdriver Sets",
+  "customer": "DIY homeowners and gift buyers (tool gifts for men); $33\u201335 tier",
+  "summary": "New brands win here fast: KELIN (Jan 2026) ~2,000/mo at $34.99, MrToNo (Sep 2025) ~2,000/mo at $33.99, STREBITO (May 2026, 142 reviews) and Rispower (Jun 2026, 105 reviews) ~1,000/mo each, SEDY ~1,800/mo. Complaints: ratchet slips or breaks, bits snap, magnets fall out \u2014 all fixable with better parts.",
+  "differentiation": "Built to fix the three top complaints: a 72-tooth ratchet with a lock switch (no slipping), S2-steel heat-treated bits instead of CR-V (fewer snapped bits), and a press-fit magnet sleeve that can't fall out \u2014 plus a case with printed bit labels.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=magnetic+ratchet+screwdriver+set",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Tools & Home Improvement",
+      "rank": 3801,
+      "source": "Amazon listing B0FT2R7KKJ",
+      "date": "2026-11-16"
+    },
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {
+        "asin": "B0FT2R7KKJ",
+        "parent_asin": "B0HN2JMK3G",
+        "url": "https://www.amazon.com/dp/B0FT2R7KKJ",
+        "brand": "MrToNo",
+        "price": 33.99,
+        "reviews": 1595,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2025-09",
+        "is_private_label": true,
+        "keepa": {
+          "now": 33.99,
+          "avg90": 33.95,
+          "avg180": 35.13,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0GHMGSZSW",
+        "parent_asin": "B0G6555H38",
+        "url": "https://www.amazon.com/dp/B0GHMGSZSW",
+        "brand": "KELIN",
+        "price": 34.99,
+        "reviews": 777,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2026-01",
+        "is_private_label": true,
+        "keepa": {
+          "now": 34.99,
+          "avg90": 32.66,
+          "avg180": 32.85,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0BMQNNK57",
+        "url": "https://www.amazon.com/dp/B0BMQNNK57",
+        "brand": "SEDY",
+        "price": 39.99,
+        "reviews": 872,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2022-11",
+        "is_private_label": true,
+        "keepa": {
+          "now": 39.99,
+          "avg90": 40.09,
+          "avg180": 42.25,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0F8HYRHYV",
+        "parent_asin": "B0FS7CHXLL",
+        "url": "https://www.amazon.com/dp/B0F8HYRHYV",
+        "brand": "VMAN",
+        "price": 29.74,
+        "reviews": 1135,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2025-05",
+        "is_private_label": true,
+        "keepa": {
+          "now": 29.74,
+          "avg90": 31.78,
+          "avg180": 32.8,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0GYWD2NYY",
+        "url": "https://www.amazon.com/dp/B0GYWD2NYY",
+        "brand": "STREBITO",
+        "price": 34.99,
+        "reviews": 142,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026-05",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0H4WKT1C4",
+        "url": "https://www.amazon.com/dp/B0H4WKT1C4",
+        "brand": "Rispower",
+        "price": 29.99,
+        "reviews": 105,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026-06",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0G47132S3",
+        "parent_asin": "B0H47WKVWC",
+        "url": "https://www.amazon.com/dp/B0G47132S3",
+        "brand": "Anylot",
+        "price": 32.39,
+        "reviews": 414,
+        "monthly_units": 500,
+        "units_scope": "asin",
+        "listed_since": "2026-01",
+        "is_private_label": true,
+        "keepa": {
+          "now": 32.39,
+          "avg90": 35.54,
+          "avg180": 36.03,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0GJZMYNMF",
+        "parent_asin": "B0HDNNDVRL",
+        "url": "https://www.amazon.com/dp/B0GJZMYNMF",
+        "brand": "ELEAD",
+        "price": 39.99,
+        "reviews": 2939,
+        "monthly_units": 600,
+        "units_scope": "asin",
+        "listed_since": "2026-03",
+        "is_private_label": true,
+        "keepa": {
+          "now": 39.99,
+          "avg90": 35.12,
+          "avg180": 33.62,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0FJD76CSL",
+        "parent_asin": "B0HBQ22HZD",
+        "url": "https://www.amazon.com/dp/B0FJD76CSL",
+        "brand": "SWANLAKE",
+        "price": 46.99,
+        "reviews": 167,
+        "monthly_units": 500,
+        "units_scope": "asin",
+        "listed_since": "2025-10",
+        "is_private_label": true,
+        "keepa": {
+          "now": 46.99,
+          "avg90": 45.47,
+          "avg180": 48.04,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0DN8ZX733",
+        "parent_asin": "B0DN9RLG4L",
+        "url": "https://www.amazon.com/dp/B0DN8ZX733",
+        "brand": "RLVKEAZ",
+        "price": 21.24,
+        "reviews": 89,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026-04",
+        "is_private_label": true,
+        "keepa": {
+          "now": 21.24,
+          "avg90": 23.93,
+          "avg180": 24.46,
+          "drops_per_month": 1
+        }
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa (16 Nov): MrToNo #3,805 now vs 365-day avg #11,956 (launched Sep 2025 \u2014 ramp + Q4 gifting); KELIN #3,200 vs #6,338. Tool sets peak Nov\u2013Dec and June (Father's Day).",
+    "new_listings_share": 0.2
+  },
+  "mid_competitor_daily_units": 33,
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive \u2014 eligibility PENDING"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "Hand tool \u2014 no regulated claims. Don't say 'industrial/VDE insulated' unless tested.",
+    "fda_class": "Not FDA-regulated. Prop 65 lead test on handle/case on samples.",
+    "ip_check": "Generic multi-bit ratchet design (many brands). USPTO design search on the handle shape before ordering \u2014 not done yet.",
+    "notes": "Preliminary desk check, not legal clearance."
+  },
+  "complaints": [
+    {
+      "issue": "Ratchet slips or breaks on first use",
+      "type": "defect",
+      "fixable": true,
+      "competitor_fixed": false,
+      "severity": 4,
+      "fix": "72-tooth ratchet with forward/reverse/lock switch; torque test",
+      "manufacturable": "yes \u2014 standard factory option, ask for 72T mechanism price",
+      "sample_test": "Apply ~10 N\u00b7m torque 50\u00d7 each direction; no slip",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FT2R7KKJ#customerReviews",
+        "https://www.amazon.com/dp/B0GHMGSZSW#customerReviews"
+      ]
+    },
+    {
+      "issue": "Bits snap / tips round off",
+      "type": "defect",
+      "fixable": true,
+      "competitor_fixed": false,
+      "severity": 3,
+      "fix": "S2 steel, heat-treated bits (HRC 58\u201362) instead of CR-V",
+      "manufacturable": "yes \u2014 S2 bits common; ask added cost",
+      "sample_test": "Hardness spec on quote; drive 20 screws into hardwood with PH2/T25",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0GHMGSZSW#customerReviews"
+      ]
+    },
+    {
+      "issue": "Magnets fall out",
+      "type": "defect",
+      "fixable": true,
+      "competitor_fixed": false,
+      "severity": 3,
+      "fix": "Press-fit magnet in steel sleeve (not glued)",
+      "manufacturable": "ask factory",
+      "sample_test": "Drop handle 1 m \u00d7 10; magnet stays",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FT2R7KKJ#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "\u224870 S2-steel bits incl. precision + security bits",
+    "72-tooth locking ratchet handle + flexible extension",
+    "Press-fit magnet sleeve",
+    "Case with printed bit labels"
+  ],
+  "manufacturers": [
+    {
+      "name": "Hangzhou Ya An Electronic Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601960163212.html",
+      "type": "Custom Manufacturer",
+      "years": 8,
+      "unit_price": 6.45,
+      "price_type": "advertised",
+      "moq": 100,
+      "trade_assurance": true,
+      "country": "CN",
+      "capability_evidence": "listing: 45-pc 1/4\" CR-V magnetic bit driver set \u2014 closest match, not verified",
+      "notes": "$5.85\u20136.45; ask for 70-pc ratchet version + S2 bits"
+    },
+    {
+      "name": "Jiangsu Universal Industrial Co., Ltd. (Wokin)",
+      "url": "https://www.alibaba.com/product-detail/_60838414418.html",
+      "type": "Custom Manufacturer",
+      "years": 9,
+      "unit_price": 5.11,
+      "price_type": "advertised",
+      "moq": 20,
+      "trade_assurance": true,
+      "country": "CN",
+      "capability_evidence": "listing: 38-pc bits & sockets set; also ratcheting screwdriver sets \u2014 not verified",
+      "notes": "$4.62\u20135.11"
+    }
+  ],
+  "costs": {
+    "sell_price": 33.95,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0FT2R7KKJ",
+    "fba_fee": 5.93,
+    "fba_fee_source": "Keepa pick&pack (KELIN 68-in-1, 581 g)",
+    "freight_per_unit": 0.9,
+    "packaging_per_unit": 0.5,
+    "package_cuft": 0.06
+  },
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": true,
+    "note": "Tools brand \u2014 separate from orthopedic"
+  },
+  "risks": [
+    "Strong Q4/Father's-Day gift seasonality \u2014 order to arrive by Feb\u2013Mar for June, not for this Christmas",
+    "Very active niche: 5+ brands launched in 2026 \u2014 expect price pressure toward $29.99",
+    "Advertised factory prices are for 45-pc sets; a 70-pc locking-ratchet S2 set may cost $1\u20132 more"
+  ],
+  "assumptions": "Factory price advertised, not quoted (+ upgrade cost unknown). Duty 40% China. Freight $1.50/kg \u00d7 0.6 kg.",
+  "evaluation": {
+    "verdict": "REQUEST SAMPLES",
+    "reason": "All checks pass \u00b7 9 new brands already selling 300+/mo \u00b7 worst stress case 16% margin",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "Competitor price move (not our price basis): ELEAD: Price now $39.99 is +19% vs 180-day average $33.62",
+      "If forced to the cheapest comparable price $21.24: net $0.80 (4%)"
+    ]
+  }
+}

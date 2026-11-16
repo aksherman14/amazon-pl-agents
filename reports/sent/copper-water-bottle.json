@@ -1,0 +1,352 @@
+{
+  "id": "copper-water-bottle",
+  "concept": "pure copper water bottle",
+  "root_id": 3375251,
+  "name": "Pure copper water bottle (1 L, hammered) \u2014 leak-proof lid, dent-resistant body, purity test card + cleaning kit",
+  "category": "Sports & Outdoors \u203a Sports Water Bottles",
+  "customer": "Wellness buyers who drink water stored in copper (Ayurvedic habit) and gift buyers; $50 premium tier",
+  "summary": "Premium copper bottles hold $49.95\u201354.95 with several brands: CLEO HOME ~1,000/mo, LIVINGNISH ~1,300/mo across 2 sizes (launched May 2025, 482 reviews), Kosdeg ~600, Otiem ~600, Rivera ~300 (134 reviews). Prices flat for 6 months. Buyers complain about leaking lids, dents, dark residue inside and doubts that it is real copper \u2014 all fixable.",
+  "differentiation": "Fixes the three top complaints at once: leak-proof screw cap with food-grade silicone seal, thicker 0.6 mm hammered body that resists dents, and a copper-purity test card in the box (plus brush + cleaning guide) to answer 'is it really copper'.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=pure+copper+water+bottle",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Sports & Outdoors",
+      "rank": 5465,
+      "source": "Amazon listing B0F812W3P8",
+      "date": "2026-11-16"
+    },
+    "page1_similar_listings": 18,
+    "top_listings": [
+      {
+        "asin": "B0F812W3P8",
+        "parent_asin": "B0FP35DG54",
+        "url": "https://www.amazon.com/dp/B0F812W3P8",
+        "brand": "LIVINGNISH",
+        "price": 49.95,
+        "reviews": 482,
+        "monthly_units": 900,
+        "units_scope": "asin (2nd size B0FPFCLTT5 adds ~400)",
+        "listed_since": "2025-05",
+        "is_private_label": true,
+        "keepa": {
+          "now": 49.95,
+          "avg90": 49.95,
+          "avg180": 49.52,
+          "drops_per_month": 0.2
+        }
+      },
+      {
+        "asin": "B0CHFBWRMX",
+        "url": "https://www.amazon.com/dp/B0CHFBWRMX",
+        "brand": "CLEO HOME (AVA DESIGNZ)",
+        "price": 49.99,
+        "reviews": 1364,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2023-09",
+        "is_private_label": true,
+        "keepa": {
+          "now": 49.99,
+          "avg90": 51.51,
+          "avg180": 52.2,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B079ZL8FS3",
+        "url": "https://www.amazon.com/dp/B079ZL8FS3",
+        "brand": "Kosdeg",
+        "price": 54.95,
+        "reviews": 3860,
+        "monthly_units": 600,
+        "units_scope": "asin",
+        "listed_since": "2018-02",
+        "is_private_label": true,
+        "keepa": {
+          "now": 54.95,
+          "avg90": 53.95,
+          "avg180": 54.45,
+          "drops_per_month": 0.3
+        }
+      },
+      {
+        "asin": "B07MNR63KG",
+        "parent_asin": "B0GJBY8J32",
+        "url": "https://www.amazon.com/dp/B07MNR63KG",
+        "brand": "Otiem",
+        "price": 49.99,
+        "reviews": 3048,
+        "monthly_units": 600,
+        "units_scope": "parent (2 children \u00d7 300)",
+        "is_private_label": true,
+        "keepa": {
+          "now": 49.99,
+          "avg90": 50.1,
+          "avg180": 50.14,
+          "drops_per_month": 0.2
+        }
+      },
+      {
+        "asin": "B0FHHM3LK2",
+        "url": "https://www.amazon.com/dp/B0FHHM3LK2",
+        "brand": "Rivera",
+        "price": 49.95,
+        "reviews": 134,
+        "monthly_units": 300,
+        "units_scope": "asin",
+        "is_private_label": true,
+        "keepa": {
+          "now": 49.95,
+          "avg90": 49.95,
+          "avg180": 49.61,
+          "drops_per_month": 0.2
+        }
+      },
+      {
+        "asin": "B0D91MVL5P",
+        "parent_asin": "B0HGMHP68P",
+        "url": "https://www.amazon.com/dp/B0D91MVL5P",
+        "brand": "BIFFELY",
+        "price": 24.83,
+        "reviews": 1527,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2024-08",
+        "is_private_label": true,
+        "keepa": {
+          "now": 24.83,
+          "avg90": 29.77,
+          "avg180": 29.25,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0GF3ZVZNN",
+        "parent_asin": "B0HNW697ZK",
+        "url": "https://www.amazon.com/dp/B0GF3ZVZNN",
+        "brand": "WILLOWCRAFT",
+        "price": 23.99,
+        "reviews": 109,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026-01",
+        "is_private_label": true,
+        "keepa": {
+          "now": 23.99,
+          "avg90": 22.15,
+          "avg180": 23.05,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0FHBMQKTW",
+        "parent_asin": "B0FQD2MBGV",
+        "url": "https://www.amazon.com/dp/B0FHBMQKTW",
+        "brand": "CuPure",
+        "price": 29.99,
+        "reviews": 244,
+        "monthly_units": 700,
+        "units_scope": "asin",
+        "listed_since": "2025-09",
+        "is_private_label": true,
+        "keepa": {
+          "now": 29.99,
+          "avg90": 30.44,
+          "avg180": 30.69,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0D6R1VXF5",
+        "parent_asin": "B0GD716BLP",
+        "url": "https://www.amazon.com/dp/B0D6R1VXF5",
+        "brand": "Bold & Divine",
+        "price": 29.91,
+        "reviews": 512,
+        "monthly_units": 800,
+        "units_scope": "asin",
+        "is_private_label": true,
+        "keepa": {
+          "now": 29.91,
+          "avg90": 29.83,
+          "avg180": 30.88,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0CFFBTTNJ",
+        "url": "https://www.amazon.com/dp/B0CFFBTTNJ",
+        "brand": "HOMEZY",
+        "price": 18.99,
+        "reviews": 770,
+        "monthly_units": 700,
+        "units_scope": "asin",
+        "is_private_label": true,
+        "comparable": false,
+        "keepa": {
+          "now": 18.99,
+          "avg90": 20.42,
+          "avg180": 20.93,
+          "drops_per_month": 1
+        }
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa (16 Nov): LIVINGNISH rank #5,474 now vs 365-day avg #6,497; CLEO #3,687 vs #6,326 (holiday lift, <2\u00d7); Kosdeg #6,531 vs #4,941. Buy Box prices flat \u00b13% over 180 days at $49.95\u201354.95.",
+    "new_listings_share": 0.4
+  },
+  "mid_competitor_daily_units": 20,
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive \u2014 eligibility PENDING"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "No health/Ayurvedic claims (detox, immunity, alkaline). Care note: water only, not for acidic drinks or dishwasher.",
+    "fda_class": "Not a medical device. Food-contact article: get lead/heavy-metal test (FDA food-contact + California Prop 65) on samples.",
+    "ip_check": "Generic hammered copper bottle sold by 10+ brands since 2018; no brand words used. USPTO design search not done yet \u2014 do before ordering.",
+    "notes": "Preliminary desk check, not legal clearance."
+  },
+  "complaints": [
+    {
+      "issue": "Lid and seal leak",
+      "type": "defect",
+      "fixable": true,
+      "competitor_fixed": false,
+      "severity": 4,
+      "fix": "Screw cap with food-grade silicone gasket; leak test every unit lot",
+      "manufacturable": "yes \u2014 standard copper-bottle cap options",
+      "sample_test": "Fill, invert 30 min, shake 30 s \u2014 zero drops",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0F812W3P8#customerReviews",
+        "https://www.amazon.com/dp/B0CHFBWRMX#customerReviews"
+      ]
+    },
+    {
+      "issue": "Doubts it is real copper / dark residue or 'rust' inside",
+      "type": "defect",
+      "fixable": true,
+      "competitor_fixed": false,
+      "severity": 3,
+      "fix": "Purity test card (XRF \u226599% Cu) in box + brush and lemon-salt cleaning guide",
+      "manufacturable": "yes \u2014 test report from factory, verify on samples",
+      "sample_test": "Magnet test (non-magnetic), XRF/lab purity on 2 samples, inspect inner seam",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0F812W3P8#customerReviews"
+      ]
+    },
+    {
+      "issue": "Dents easily",
+      "type": "defect",
+      "fixable": true,
+      "competitor_fixed": false,
+      "severity": 3,
+      "fix": "0.6 mm wall + hammered finish hides marks",
+      "manufacturable": "ask factory for gauge options and price",
+      "sample_test": "Weigh body, measure wall thickness, 1 m drop on carpet",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0CHFBWRMX#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "1 L (34 oz) 99.9% copper, 0.6 mm hammered body",
+    "Leak-proof screw cap with silicone seal",
+    "Purity test card + cleaning brush + care guide in gift box",
+    "Optional 2nd size 750 ml as a variation"
+  ],
+  "bundle": {
+    "included": true,
+    "items": [
+      {
+        "name": "Cleaning brush + care card",
+        "why": "answers the 'dark residue' complaint",
+        "unit_cost": 0.6,
+        "packaging": "fits in the gift box",
+        "inventory": "no extra SKU",
+        "policy": "none"
+      }
+    ],
+    "notes": "Later: 2-pack gift set or copper tumbler set \u2014 check demand first."
+  },
+  "manufacturers": [
+    {
+      "name": "Shri Krishna International",
+      "url": "https://www.alibaba.com/product-detail/_10000018132902.html",
+      "type": "Custom Manufacturer",
+      "years": 13,
+      "unit_price": 6.15,
+      "price_type": "advertised",
+      "moq": 25,
+      "trade_assurance": true,
+      "country": "IN",
+      "customization": "custom logo, leak-proof cap (per listing)",
+      "capability_evidence": "listing: 100% pure copper bottle, custom logo \u2014 not verified",
+      "notes": "$5.75\u20136.15 tiers"
+    },
+    {
+      "name": "United Creations",
+      "url": "https://www.alibaba.com/product-detail/_11000020975408.html",
+      "type": "Manufacturer",
+      "years": 6,
+      "unit_price": 6.0,
+      "price_type": "advertised",
+      "moq": 50,
+      "trade_assurance": true,
+      "country": "IN",
+      "capability_evidence": "listing: 1 L hammered copper bottle \u2014 not verified",
+      "notes": "$5.00\u20136.00 tiers"
+    },
+    {
+      "name": "Art India Collections",
+      "url": "https://www.alibaba.com/product-detail/_62013214888.html",
+      "type": "Manufacturer, Distributor/Wholesaler",
+      "years": 14,
+      "unit_price": 4.5,
+      "price_type": "advertised",
+      "moq": 48,
+      "trade_assurance": true,
+      "country": "IN",
+      "capability_evidence": "listing: 100% copper bottle \u2014 not verified",
+      "notes": "also a distributor \u2014 confirm they make it"
+    }
+  ],
+  "costs": {
+    "sell_price": 49.95,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0F812W3P8",
+    "fba_fee": 5.93,
+    "fba_fee_source": "Keepa pick&pack (LIVINGNISH, ~440 g, 31\u00d710\u00d710 cm)",
+    "freight_per_unit": 0.9,
+    "packaging_per_unit": 0.5,
+    "duty_rate": 0.53,
+    "package_cuft": 0.11
+  },
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": true,
+    "note": "Not orthopedic \u2014 wellness/kitchen brand; could fit a halal-lifestyle brand"
+  },
+  "risks": [
+    "Made in India (no China source for pure copper found): US tariffs on India are high and uncertain \u2014 duty modelled at 53%; confirm HTS 7418 rate before ordering",
+    "Amazon removes listings with health claims \u2014 copy must stay claim-free",
+    "Lower $19\u201330 tier exists (HOMEZY, WILLOWCRAFT, CuPure); premium must look premium"
+  ],
+  "assumptions": "Factory prices are advertised, not quoted. Duty 53% (India reciprocal tariff + 3% MFN, conservative). Freight $1.50/kg \u00d7 0.6 kg.",
+  "evaluation": {
+    "verdict": "REQUEST SAMPLES",
+    "reason": "All checks pass \u00b7 3 new brands already selling 300+/mo \u00b7 worst stress case 33% margin",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "Competitor price move (not our price basis): BIFFELY: Price now $24.83 is -15% vs 180-day average $29.25",
+      "If forced to the cheapest comparable price $23.05: net $1.68 (7%)"
+    ]
+  }
+}
