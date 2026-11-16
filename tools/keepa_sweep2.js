@@ -49,13 +49,14 @@ function __swCode() {
     const leaf = (d.categoryTree || []).slice(-1)[0] || {catId: d.rootCategory, name: "?"};
     return {a: d.asin, p: d.parentAsin || null, b: d.brand || "?", u: d.monthlySold, pr: (d.BUY_BOX_SHIPPING_current || 0) / 100,
             rv: d.COUNT_REVIEWS_current || 0, r: d.SALES_current, w: d.packageWeight, ls: d.listedSince ? kTime(d.listedSince).toISOString().slice(0, 7) : null,
-            lf: leaf.catId, ln: leaf.name, path: tree, t: (d.title || "").slice(0, 70), it: d.itemTypeKeyword || null};
+            lf: leaf.catId, ln: leaf.name, path: tree, t: (d.title || "").slice(0, 70), it: d.itemTypeKeyword || null,
+            s90: d.SALES_avg90 || null, s365: d.SALES_avg365 || null, fba: d.fbaFees?.pickAndPackFee ? d.fbaFees.pickAndPackFee / 100 : null};
   }
   function addNiche(s, c, rootName) {
     const n = s.niches[c.lf] || (s.niches[c.lf] = {lf: c.lf, ln: c.ln, root: rootName, path: c.path.split(" > ").slice(-3).join(" > "), items: []});
     const parentKey = c.p || c.a;
     if (n.items.some(x => (x.p || x.a) === parentKey)) return;   // parent counted once (avoid double counting)
-    n.items.push({a: c.a, p: c.p, b: c.b, u: c.u, pr: c.pr, rv: c.rv, ls: c.ls, t: c.t}); if (n.items.length > 40) { n.items.sort((x, y) => y.u - x.u); n.items.length = 40; }
+    n.items.push({a: c.a, p: c.p, b: c.b, u: c.u, pr: c.pr, rv: c.rv, ls: c.ls, t: c.t, r: c.r, s365: c.s365, fba: c.fba, w: c.w}); if (n.items.length > 40) { n.items.sort((x, y) => y.u - x.u); n.items.length = 40; }
   }
   async function collect(t, s) {
     location.hash = '#!finder/' + encodeURIComponent(JSON.stringify({f: filt(t), s: [{colId: "SALES_current", sort: "asc"}], t: "g", u: "METRIC"}));
@@ -115,10 +116,15 @@ function __swCode() {
       const newc = n.items.filter(x => x.ls && (now - new Date(x.ls + "-01")) / 2.63e9 <= 18 && x.u >= 300);
       const lowRev = n.items.filter(x => x.rv < 500).length;
       const tier = bm.length >= 2 ? "main" : bw.length >= 2 ? "secondary" : "single";
-      const pass = tier !== "single" && tu / tot <= 0.40 && lowRev >= 3 && new Set(newc.map(x => x.b)).size >= 2;
+      // seasonality: today's rank much better than the 365-day average = seasonal spike (e.g. Christmas decor in Nov)
+      const sp = n.items.filter(x => x.s365 && x.r).map(x => x.s365 / x.r).sort((a, b) => a - b);
+      const spike = sp.length ? sp[Math.floor(sp.length / 2)] : null;
+      const seasonal = (spike != null && spike > 2.5) || /ornament|christmas|garland|wreath|tree skirt|halloween|easter|stocking|advent/i.test(n.ln + " " + n.path);
+      const pass = tier !== "single" && tu / tot <= 0.40 && lowRev >= 3 && new Set(newc.map(x => x.b)).size >= 2 && !seasonal;
       out.push({lf: n.lf, ln: n.ln, path: n.path, root: n.root, tier, pass, brandsMain: bm.length, brandsWatch: bw.length,
                 topBrand: tb, topShare: +(tu / tot).toFixed(2), units: tot, listings: n.items.length, lowRev, newcomers: newc.length,
-                top: n.items.sort((a, b) => b.u - a.u).slice(0, 6).map(x => [x.a, x.b, x.u, x.pr, x.rv, x.ls])});
+                seasonal, spike: spike && +spike.toFixed(1),
+                top: n.items.sort((a, b) => b.u - a.u).slice(0, 6).map(x => [x.a, x.b, x.u, x.pr, x.rv, x.ls, x.fba, x.w])});
     }
     const rk = {main: 0, secondary: 1, single: 2};
     return out.sort((a, b) => (b.pass - a.pass) || (rk[a.tier] - rk[b.tier]) || (b.units - a.units));
