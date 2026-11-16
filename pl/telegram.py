@@ -111,7 +111,7 @@ def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
     L.append("\n<b>🛠 Complaints → improvement</b>")
     for c in ev["fixable_complaints"]:
         ev_links = " ".join(link(f"[{i + 1}]", u) for i, u in enumerate(c.get("evidence_urls", [])[:3]))
-        freq = f"{pct(c.get('share', 0))} of bad reviews" + (f", n={c['sample_size']}" if c.get("sample_size") else "")
+        freq = (f"{pct(c['share'])} of bad reviews" if c.get("share") else "frequency not counted — from Amazon review summary") + (f", n={c['sample_size']}" if c.get("sample_size") else "")
         L.append(f"• {e(c['issue'])} ({freq}) → <b>{e(c['fix'])}</b> {ev_links}")
         extra = [f"manufacturable: {e(c['manufacturable'])}" if c.get("manufacturable") else None,
                  f"+{money(c['added_cost'])} quoted" if c.get("added_cost") else "added cost: not quoted",
