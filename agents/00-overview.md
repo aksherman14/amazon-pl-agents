@@ -12,3 +12,26 @@ Use only the tabs Ali keeps in the Claude tab group: Amazon, Alibaba, Keepa. Nev
 - Brand families live in `pl/config.py` → `BRAND_FAMILIES`. Each Telegram report shows its family
   and the products already sent in it. Current family: **Orthopedic support** (braces, hernia belts,
   SI/lumbar/posture). When two candidates are equal, prefer the one that fits an existing family.
+
+## Agents 8–10, 14 + final verdict (Ali, 2026-11-15) — code in pl/analysis.py
+- **8 New-seller opportunity**: put `listed_since` ("YYYY-MM", Keepa "Listed since") on every top listing.
+  Newcomer = listed ≤18 months; "winning" = ≥300/mo. Need ≥2 winning newcomers, else WATCH.
+  Missing dates = unknown = WATCH (never passes silently).
+- **9 Advertising economics**: break-even ad cost per order, break-even ACoS, max CPC at 10% conversion.
+  Add `costs.cpc` + `costs.cvr` when known (Ads console / keyword tools); otherwise shown as unknown.
+- **10 Stress test**: price −15%, landed +20%, sales at half speed, and all three. Info, but if any single
+  scenario drops margin below 12% → WATCH.
+- **14 Evidence quality**: every key number gets source/date/status (verified / estimated / unknown).
+  Override with `evidence: {key: {source, date, status}}`. Unknowns other than ads, returns, sellability and
+  factory capability (impossible before the seller account / samples) force WATCH.
+- **Preliminary compliance (now)**: fill `compliance.claims_check` (wording: "support", no treatment claims),
+  `compliance.fda_class` (e.g. "Class I, 510(k)-exempt — FDA registration + listing needed"), and
+  `compliance.ip_check` (USPTO trademark + design-patent search result). Missing → WATCH.
+- **Definitions**: niche units = unique parent listings (`parent_asin`), last 30 days, badge estimates;
+  brand share = brand units / niche units, same window. Costs now include inbound placement ($0.30),
+  storage (cu ft × $1.20 × 2 mo; set `costs.package_cuft`), inspection $300 and samples $150 in cash.
+- **Concept dedupe**: set a short `concept` (e.g. "inguinal hernia belt"). Same concept + same category = repeat.
+  A WATCH item is re-sent only when it upgrades to REQUEST SAMPLES.
+- **Telegram**: every report opens with 🟢 REQUEST SAMPLES / 🟡 WATCH, the reason, and what's unverified;
+  then money, first order + cash, can a new brand win, ads, stress test, fixes, factories, competitors, evidence.
+  Both REQUEST SAMPLES and WATCH are sent; REJECT only appears in the end-of-scan summary.

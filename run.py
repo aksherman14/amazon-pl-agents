@@ -8,8 +8,9 @@ import json
 import sys
 from pathlib import Path
 from pl.gates import evaluate
+from pl.config import V_REQUEST, V_WATCH
 from pl.telegram import format_product, format_summary, send
-from pl.registry import load_sent, find_repeat
+from pl.registry import load_sent, find_repeat_rec
 
 ROOT = Path(__file__).parent
 QUEUE, SENT = ROOT / "reports/queue", ROOT / "reports/sent"
@@ -20,7 +21,7 @@ def main(dry: bool) -> int:
     if not files:
         print("Queue empty.")
         return 0
-    go, rejected = 0, []
+    go, watch, rejected = 0, 0, []
     sent = load_sent(SENT)
     for f in files:
         p = json.loads(f.read_text())
@@ -29,28 +30,33 @@ def main(dry: bool) -> int:
             if not dry:
                 f.unlink()
             continue
-        rep = find_repeat(p, sent)
-        if rep:  # already sent before: skip, never resend
-            rejected.append((p["name"], [f"REPEAT — {rep}"]))
-            print(f"REPEAT {p['name']}: {rep}")
-            if not dry:
-                f.unlink()
-            continue
         ev = evaluate(p)
-        p["evaluation"] = {k: ev[k] for k in ("verdict", "fails", "warnings")}
-        if ev["verdict"] == "GO":
-            go += 1
+        rec = None if p.get("resend") else find_repeat_rec(p, sent)
+        if rec:  # already sent: skip — unless a Watch item has now earned Request samples
+            prev = (rec[1].get("evaluation") or {}).get("verdict")
+            if prev == V_WATCH and ev["verdict"] == V_REQUEST:
+                p["upgraded_from"] = V_WATCH
+            else:
+                rejected.append((p["name"], [f"REPEAT — {rec[0]}"]))
+                print(f"REPEAT {p['name']}: {rec[0]}")
+                if not dry:
+                    f.unlink()
+                continue
+        p["evaluation"] = {k: ev[k] for k in ("verdict", "reason", "fails", "warnings")}
+        if ev["verdict"] in (V_REQUEST, V_WATCH):
+            go += ev["verdict"] == V_REQUEST
+            watch += ev["verdict"] == V_WATCH
             sent.append(p)
             for msg in format_product(p, ev, sent):
                 print(msg, "\n" + "-" * 40) if dry else send(msg)
         else:
             rejected.append((p["name"], ev["fails"]))
-            print(f"NO-GO {p['name']}: {ev['fails']}")
+            print(f"REJECT {p['name']}: {ev['fails']}")
         if not dry:
             SENT.mkdir(parents=True, exist_ok=True)
             (SENT / f.name).write_text(json.dumps(p, indent=2))
             f.unlink()
-    summary = format_summary(go, rejected)
+    summary = format_summary(go, watch, rejected)
     print(summary) if dry else send(summary)
     return 0
 

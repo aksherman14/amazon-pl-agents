@@ -3,6 +3,7 @@ from __future__ import annotations
 from . import config as C
 from .calc import landed_cost, unit_economics, first_order, cash_needed
 from .stability import check as stability_check, check_summary
+from . import analysis as A
 
 
 def is_trader(m: dict) -> bool:
@@ -43,11 +44,20 @@ def evaluate(p: dict) -> dict:
     easy = sum(1 for t in tops if (t.get("reviews") or 0) < C.TOP_SELLER_MAX_REVIEWS)
     if easy < C.MIN_EASY_COMPETITORS:
         fails.append(f"Only {easy} of top listings under {C.TOP_SELLER_MAX_REVIEWS} reviews")
-    units = sum(t.get("monthly_units") or 0 for t in tops)
+    # Niche units: unique parent listings only (variations counted once). Estimates (badges).
+    seen, uniq = set(), []
+    for t in tops:
+        key = t.get("parent_asin") or t.get("asin")
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(t)
+    tops_u = uniq
+    units = sum(t.get("monthly_units") or 0 for t in tops_u)
     if units < C.MIN_NICHE_MONTHLY_UNITS:
         fails.append(f"Niche demand {units}/mo below {C.MIN_NICHE_MONTHLY_UNITS}")
     brand_units: dict[str, int] = {}
-    for t in tops:
+    for t in tops_u:
         brand_units[t.get("brand", "?")] = brand_units.get(t.get("brand", "?"), 0) + (t.get("monthly_units") or 0)
     top_brand, top_share = None, 0.0
     if units:
@@ -123,12 +133,18 @@ def evaluate(p: dict) -> dict:
                              duty, costs.get("packaging_per_unit", 0))
         bundle_items = (p.get("bundle") or {}).get("items", [])
         landed = round(landed + sum(i.get("unit_cost") or 0 for i in bundle_items if (p.get("bundle") or {}).get("included", True)), 2)
+        cuft = costs.get("package_cuft") or C.DEFAULT_CUFT
+        months_held = 2  # avg inventory age at FBA for a 60-day order
+        storage = round(cuft * C.STORAGE_PER_CUFT_MONTH * months_held, 2)
+        inbound = costs.get("inbound_placement", C.INBOUND_PLACEMENT)
         econ = unit_economics(use_price, landed, costs["fba_fee"],
-                              costs.get("referral_fee", C.REFERRAL_FEE))
+                              costs.get("referral_fee", C.REFERRAL_FEE),
+                              storage_per_unit=storage, inbound_per_unit=inbound)
         econ["factory"] = best.get("name")
         econ["price_basis"] = basis_label
         if use_price != lowest:
-            low_e = unit_economics(lowest, landed, costs["fba_fee"], costs.get("referral_fee", C.REFERRAL_FEE))
+            low_e = unit_economics(lowest, landed, costs["fba_fee"], costs.get("referral_fee", C.REFERRAL_FEE),
+                                   storage_per_unit=storage, inbound_per_unit=inbound)
             econ["at_lowest"] = {"price": lowest, "net_profit": low_e["net_profit"], "net_margin": low_e["net_margin"]}
             warns.append(f"If forced to the cheapest comparable price ${lowest:.2f}: net ${low_e['net_profit']:.2f} ({low_e['net_margin']:.0%})")
         if econ["net_margin"] < C.MIN_NET_MARGIN:
@@ -140,16 +156,27 @@ def evaluate(p: dict) -> dict:
             warns.append(order["note"])
         monthly = (p.get("mid_competitor_daily_units") or 0) * 30
         extra_launch_ads = round(monthly * C.LAUNCH_MONTHS * use_price * (C.LAUNCH_TACOS - C.TACOS), 2)
-        cash = cash_needed(order["units"], landed, sell_price=use_price, launch_ads=extra_launch_ads)
+        cash = cash_needed(order["units"], landed, samples=C.SAMPLES_COST, sell_price=use_price,
+                           launch_ads=extra_launch_ads)
+        cash["inspection"] = C.INSPECTION_COST
+        cash["total"] = round(cash["total"] + C.INSPECTION_COST, 2)
         econ["launch_ads_extra"] = extra_launch_ads
         econ["net_at_launch_ads"] = round(econ["net_profit"] - use_price * (C.LAUNCH_TACOS - C.TACOS), 2)
     else:
         fails.append("Economics incomplete (need factory price + FBA fee from Revenue Calculator)")
 
-    return {
-        "verdict": "GO" if not fails else "NO-GO",
+    ev = {
+        "gates_pass": not fails,
         "fails": fails, "warnings": warns,
         "niche_monthly_units": units, "top_brand": top_brand, "top_brand_share": round(top_share, 2),
         "stability": stab, "economics": econ, "first_order": order, "cash": cash,
         "manufacturers_ok": mfrs, "fixable_complaints": fixable,
+        "lowest_comparable": lowest,
     }
+    nc = A.newcomers(p, units)
+    ad = A.ads(econ, costs) if econ else None
+    st = A.stress(econ, econ["landed_cost"], costs, order, p.get("mid_competitor_daily_units") or 0) if econ else None
+    evid = A.evidence(p, ev, nc, ad)
+    ev.update(newcomers=nc, ads=ad, stress=st, evidence=evid, **A.final(ev, nc, st, evid))
+    ev["unverified"] = [e["label"] for e in evid if e["status"] != A.VERIFIED]
+    return ev

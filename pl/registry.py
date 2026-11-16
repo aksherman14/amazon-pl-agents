@@ -29,16 +29,48 @@ def load_sent(folder: Path = SENT) -> list[dict]:
             continue
         if "notice" in p or str(p.get("id", "")).startswith("sample"):
             continue
-        if (p.get("evaluation") or {}).get("verdict") == "GO":
+        if (p.get("evaluation") or {}).get("verdict") in ("GO", "REQUEST SAMPLES", "WATCH"):
             out.append(p)
     return out
+
+
+_STOP = {"with", "and", "for", "the", "a", "of", "in", "+", "—", "-", "x", "premium", "new", "set", "kit"}
+
+
+def concept_tokens(p: dict) -> set[str]:
+    """Product concept = what it is, ignoring color/size/marketing words (part before the dash)."""
+    import re
+    if p.get("concept"):
+        base = p["concept"]
+    else:
+        base = re.split(r"\s[—–-]\s|\(", p.get("name", ""))[0]
+    return {w for w in re.findall(r"[a-z0-9]+", base.lower()) if w not in _STOP and len(w) > 1}
+
+
+def same_concept(p: dict, s: dict) -> bool:
+    a, b = concept_tokens(p), concept_tokens(s)
+    leaf = lambda x: (x.get("category") or "").split("›")[-1].strip().lower()
+    return bool(a and b) and len(a & b) / len(a | b) >= 0.6 and leaf(p) == leaf(s)
+
+
+def find_repeat_rec(p: dict, sent: list[dict]) -> tuple[str, dict] | None:
+    for s in sent:
+        r = _match(p, s)
+        if r:
+            return r, s
+    return None
 
 
 def find_repeat(p: dict, sent: list[dict]) -> str | None:
     if p.get("resend"):
         return None
+    r = find_repeat_rec(p, sent)
+    return r[0] if r else None
+
+
+def _match(p: dict, s: dict) -> str | None:
     a, proof = _asins(p), _proof(p)
-    for s in sent:
+    if True:
         if s.get("id") == p.get("id"):
             return f"same id as sent '{s['name']}'"
         if proof and proof == _proof(s):
@@ -46,6 +78,8 @@ def find_repeat(p: dict, sent: list[dict]) -> str | None:
         shared = a & _asins(s)
         if len(shared) >= 2:
             return f"shares {len(shared)} top listings with sent '{s['name']}'"
+        if same_concept(p, s):
+            return f"same product concept as sent '{s['name']}'"
     return None
 
 

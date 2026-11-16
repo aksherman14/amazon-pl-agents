@@ -7,6 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from .registry import brand_family, family_members
+from . import config as C
 
 LIMIT = 4000  # Telegram max is 4096
 
@@ -20,107 +21,150 @@ def link(label: str, url: str | None) -> str:
 
 
 def money(x) -> str:
-    return f"${x:,.2f}"
+    return f"${x:,.0f}" if abs(x) >= 1000 else f"${x:,.2f}"
+
+
+ICON = {"REQUEST SAMPLES": "🟢", "WATCH": "🟡", "REJECT": "🔴"}
+EV_ICON = {"verified": "✅", "estimated": "〰️", "unknown": "❓"}
+
+
+def pct(x) -> str:
+    return f"{x:.0%}"
 
 
 def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
     amz, econ, order, cash = p.get("amazon", {}), ev["economics"], ev["first_order"], ev["cash"]
-    st = ev["stability"]["metrics"]
+    nc, ad, st = ev.get("newcomers") or {}, ev.get("ads"), ev.get("stress")
     L = []
-    L.append(f"🟢 <b>{e(p['name'])}</b>  —  GO")
+    # ---- 1. Verdict first: what to do and why ----
+    up = " ⬆️ upgraded from Watch" if p.get("upgraded_from") else ""
+    L.append(f"{ICON.get(ev['verdict'], '⚪')} <b>{e(ev['verdict'])}</b>{up}")
+    L.append(f"<b>{e(p['name'])}</b>")
     L.append(f"<i>{e(p.get('category', ''))}</i>")
+    L.append(f"\n<b>Why:</b> {e(ev.get('reason', ''))}")
+    unk = [x["label"] for x in ev.get("evidence", []) if x["status"] == "unknown"]
+    if unk:
+        L.append(f"<b>Still unverified:</b> {e(', '.join(unk))}")
     if p.get("summary"):
-        L.append(e(p["summary"]))
+        L.append(f"\n{e(p['summary'])}")
 
-    L.append("\n<b>📊 Market</b>")
-    L.append(f"Niche: ~{ev['niche_monthly_units']:,} units/mo (top 10) · top brand {e(ev['top_brand'])} {ev['top_brand_share']:.0%}")
-    if amz.get("page1_similar_listings"):
-        L.append(f"Similar listings on page 1: {amz['page1_similar_listings']}")
-    if "sellers_now" in st:
-        L.append(f"Sellers: {st['sellers_now']} now vs {st['sellers_90d_ago']} 90d ago ({st['seller_growth_90d']:+.0%})")
-    L.append(f"Price now {money(st['price_now'])} · median 90d {money(st['price_median_90d'])} · 12-mo {money(st['price_median_365d'])} · max 30-day swing {st['price_max_30d_swing']:.0%}")
-    if "bsr_median_90d" in st:
-        L.append(f"BSR median 90d #{st['bsr_median_90d']:,} · spike ratio {st['bsr_spike_ratio']}x")
-    if amz.get("search_url"):
-        L.append(link("Amazon search", amz["search_url"]))
-    for t in amz.get("top_listings", [])[:5]:
-        L.append(f"• {link(t.get('brand') or t.get('asin'), t.get('url'))} — {money(t.get('price', 0))}, "
-                 f"{t.get('reviews', 0):,} rev, {t.get('rating', '?')}★, ~{t.get('monthly_units', 0):,}/mo")
+    # ---- 2. Money ----
+    if econ:
+        fees = econ["fba_fee"] + econ["referral_fee"] + econ.get("inbound", 0) + econ.get("storage", 0)
+        L.append(f"\n<b>💵 Per unit at {money(econ['sell_price'])}</b>")
+        L.append(f"Factory + freight + duty + pack: −{money(econ['landed_cost'])}")
+        L.append(f"Amazon fees: −{money(fees)} <i>(FBA {money(econ['fba_fee'])}, referral {money(econ['referral_fee'])}, "
+                 f"inbound {money(econ.get('inbound', 0))}, storage {money(econ.get('storage', 0))})</i>")
+        L.append(f"Ads {pct(C.TACOS)} + returns {pct(C.RETURNS_RESERVE)}: −{money(econ['ads'] + econ['returns_reserve'])}")
+        L.append(f"= <b>{money(econ['net_profit'])} net · {pct(econ['net_margin'])} margin · ROI {pct(econ['roi'])}</b>")
+        L.append(f"<i>Price basis: {e(econ['price_basis'])}</i>")
+        if econ.get("at_lowest"):
+            lo = econ["at_lowest"]
+            L.append(f"Cheapest lookalike {money(lo['price'])} → {money(lo['net_profit'])} ({pct(lo['net_margin'])})")
+    if order and cash:
+        lasts = f" · lasts ~{st['months_to_sell']} mo" if st and st.get("months_to_sell") else ""
+        L.append(f"\n<b>📦 First order:</b> {order['units']} units{lasts}")
+        L.append(f"<b>Cash needed: {money(cash['total'])}</b> <i>(stock {money(cash['stock'])}, samples {money(cash['samples'])}, "
+                 f"inspection {money(cash.get('inspection', 0))}, extra launch ads {money(cash['launch_ads'])})</i>")
 
-    L.append("\n<b>🛠 What to improve</b>")
+    # ---- 3. Can a new brand win? ----
+    L.append("\n<b>📈 Can a new brand win?</b>")
+    mark = "❓" if nc.get("status") == "unknown" else ("✅" if nc.get("ok") else "⚠️")
+    L.append(f"{mark} {e(nc.get('text', ''))}")
+    L.append(f"Niche ~{ev['niche_monthly_units']:,}/mo (estimate) · top brand {e(ev['top_brand'])} {pct(ev['top_brand_share'])}")
+    stm = (ev.get("stability") or {}).get("metrics") or {}
+    if stm.get("price_median_90d"):
+        L.append(f"Price 90d median {money(stm['price_median_90d'])} · biggest 30-day swing {pct(stm.get('price_max_30d_swing', 0))}")
+    if (p.get("history") or {}).get("bsr_summary"):
+        L.append(f"<i>{e(p['history']['bsr_summary'])}</i>")
+
+    # ---- 4. Ads ----
+    if ad:
+        L.append("\n<b>📣 Ads</b>")
+        L.append(f"Break-even: up to {money(ad['breakeven_cost_per_order'])} per ad order (ACoS {pct(ad['breakeven_acos'])}) "
+                 f"· max CPC ~{money(ad['max_cpc_at_10pct'])} at 10% conversion")
+        L.append(f"{EV_ICON[ad['status']]} {e(ad['text'])}")
+
+    # ---- 5. Stress test ----
+    if st:
+        L.append("\n<b>🧪 Stress test</b> (net margin if things go wrong)")
+        for k in ("price", "cost", "slow", "all"):
+            r = st["rows"][k]
+            flag = "🔴" if r["margin"] < 0.05 else "🟡" if r["margin"] < C.MIN_NET_MARGIN else "🟢"
+            L.append(f"{flag} {e(r['label'])}: {money(r['net'])} ({pct(r['margin'])})")
+
+    # ---- 6. Product ----
+    L.append("\n<b>🛠 What to fix</b>")
     for c in ev["fixable_complaints"]:
         ev_links = " ".join(link(f"[{i + 1}]", u) for i, u in enumerate(c.get("evidence_urls", [])[:3]))
-        L.append(f"• <b>{e(c['issue'])}</b> ({c.get('share', 0):.0%} of bad reviews, severity {c.get('severity', '?')}/5) → {e(c['fix'])} {ev_links}")
-    for s in p.get("improved_spec", []):
-        L.append(f"  ✓ {e(s)}")
-
+        L.append(f"• {e(c['issue'])} ({pct(c.get('share', 0))} of bad reviews) → <b>{e(c['fix'])}</b> {ev_links}")
+    for sp in p.get("improved_spec", []):
+        L.append(f"  ✓ {e(sp)}")
     b = p.get("bundle")
     if b and b.get("items"):
         L.append("\n<b>🔗 Bundle idea</b>")
         for it in b["items"]:
             L.append(f"• {link(it['name'], it.get('source_url'))} — {e(it.get('why', ''))}"
                      + (f", +{money(it['unit_cost'])}/unit" if it.get("unit_cost") else ""))
-        if b.get("notes"):
-            L.append(e(b["notes"]))
 
-    L.append("\n<b>🏭 Manufacturers</b>")
+    L.append("\n<b>🏭 Factories</b> <i>(listing prices, not quotes)</i>")
     for m in ev["manufacturers_ok"]:
         bits = [f"{money(m['unit_price'])}/u" if m.get("unit_price") else None,
                 f"MOQ {m['moq']}" if m.get("moq") else None,
-                f"{m['years']}y" if m.get("years") else None,
-                f"audit: {m['audited_by']}" if m.get("audited_by") else None,
-                f"{m['lead_days']}d lead" if m.get("lead_days") else None,
-                "TA ✓" if m.get("trade_assurance") else None]
-        L.append(f"• {link(m['name'], m.get('url'))} — " + ", ".join(x for x in bits if x)
-                 + (f" · {link('1688', m['url_1688'])}" if m.get("url_1688") else ""))
-        if m.get("notes"):
-            L.append(f"  {e(m['notes'])}")
+                f"{m['years']} yrs" if m.get("years") else None]
+        L.append(f"• {link(m['name'], m.get('url'))} — " + ", ".join(x for x in bits if x))
 
-    if econ:
-        L.append(f"\n<b>💰 Per unit</b> (price basis: {e(econ['price_basis'])}, factory: {e(econ['factory'])})")
-        L.append(f"Sell {money(econ['sell_price'])} − landed {money(econ['landed_cost'])} − FBA {money(econ['fba_fee'])} "
-                 f"− referral {money(econ['referral_fee'])} − ads {money(econ['ads'])} − returns {money(econ['returns_reserve'])}")
-        L.append(f"= <b>{money(econ['net_profit'])} net</b> · margin {econ['net_margin']:.0%} · ROI {econ['roi']:.0%} · breakeven {money(econ['breakeven_price'])}")
-        if "net_at_launch_ads" in econ:
-            L.append(f"Launch months (ads 15%): {money(econ['net_at_launch_ads'])}/unit · extra launch ad budget {money(econ['launch_ads_extra'])}")
-    if order and cash:
-        L.append("\n<b>📦 First order</b>")
-        L.append(f"{order['units']} units ({order['basis_daily_units']}/day × {order['days']}d + {order['buffer']:.0%} buffer)")
-        L.append(f"Cash: stock {money(cash['stock'])} + samples {money(cash['samples'])} + extra launch ads {money(cash['launch_ads'])} = <b>{money(cash['total'])}</b>")
+    L.append("\n<b>🛒 Competitors</b>")
+    if amz.get("search_url"):
+        L.append(link("Amazon search", amz["search_url"]))
+    for t in [t for t in amz.get("top_listings", []) if t.get("comparable", True)][:6]:
+        since = f", since {t['listed_since']}" if t.get("listed_since") else ""
+        L.append(f"• {link(t.get('brand') or t.get('asin'), t.get('url'))} {money(t.get('price', 0))} · "
+                 f"{t.get('reviews', 0):,} rev · ~{t.get('monthly_units', 0):,}/mo{since}")
 
-    if ev["warnings"]:
-        L.append("\n<b>⚠️ Watch</b>")
-        L += [f"• {e(w)}" for w in ev["warnings"]]
-    r = p.get("restrictions", {})
-    if r.get("can_list") is True:
-        L.append(f"\n✅ Sellable on your account (checked {e(r.get('checked_on', ''))})")
     fam = brand_family(p)
     if fam:
-        others = [n for n in family_members(fam["key"], sent or []) if n != p["name"]]
-        L.append(f"\n🏷 <b>{e(fam['label'])}</b> — fits with {len(others)} products already sent. {e(fam.get('pitch', ''))}")
-        L += [f"  • {e(n)}" for n in others[:8]]
-    a = p.get("assumptions")
-    if a:
-        L.append(f"\n<i>Assumptions: {e(a)}</i>")
+        others = [n for n in dict.fromkeys(family_members(fam["key"], sent or [])) if n != p["name"]]
+        L.append(f"\n🏷 <b>{e(fam['label'])}</b> — goes with {len(others)} earlier picks")
+
+    # ---- 7. Evidence ----
+    evid = ev.get("evidence", [])
+    if evid:
+        cnt = {k: sum(1 for x in evid if x["status"] == k) for k in EV_ICON}
+        L.append(f"\n<b>🔎 Evidence</b> ✅ {cnt['verified']} verified · 〰️ {cnt['estimated']} estimated · ❓ {cnt['unknown']} unknown")
+        for k in ("unknown", "estimated", "verified"):
+            items = [x for x in evid if x["status"] == k]
+            if items:
+                L.append(f"{EV_ICON[k]} {k.capitalize()}: " + ", ".join(e(x["label"]) for x in items))
+    warns = [w for w in ev["warnings"] if not w.startswith("If forced") and not w.startswith("Sellability")]
+    if warns:
+        L.append("\n<b>⚠️ Notes</b>")
+        L += [f"• {e(w)}" for w in warns[:4]]
     return _chunk("\n".join(L))
 
 
-def format_summary(go: int, rejected: list[tuple[str, list[str]]]) -> str:
-    L = [f"<b>Scan finished:</b> {go} GO · {len(rejected)} rejected"]
+def format_summary(go: int, watch: int, rejected: list[tuple[str, list[str]]]) -> str:
+    L = [f"<b>Scan finished:</b> 🟢 {go} request samples · 🟡 {watch} watch · 🔴 {len(rejected)} rejected"]
     for name, fails in rejected[:15]:
         L.append(f"✗ {e(name)} — {e(fails[0])}")
     return "\n".join(L)[:LIMIT]
 
 
 def _chunk(text: str) -> list[str]:
+    """Split on section breaks (blank lines) so a section never splits across messages."""
     out, cur = [], ""
-    for line in text.split("\n"):
-        if len(cur) + len(line) + 1 > LIMIT:
-            out.append(cur)
+    for sec in text.split("\n\n"):
+        piece = sec + "\n\n"
+        if len(cur) + len(piece) > LIMIT and cur:
+            out.append(cur.strip())
             cur = ""
-        cur += line + "\n"
+        while len(piece) > LIMIT:  # one huge section: hard split on lines
+            cut = piece.rfind("\n", 0, LIMIT)
+            out.append(piece[:cut])
+            piece = piece[cut + 1:]
+        cur += piece
     if cur.strip():
-        out.append(cur)
+        out.append(cur.strip())
     return out
 
 

@@ -13,11 +13,12 @@ def landed_cost(unit_price: float, freight_per_unit: float, duty_rate: float = 0
 
 def unit_economics(sell_price: float, landed: float, fba_fee: float,
                    referral_fee: float = C.REFERRAL_FEE, tacos: float = C.TACOS,
-                   returns: float = C.RETURNS_RESERVE, storage_per_unit: float = 0.0) -> dict:
+                   returns: float = C.RETURNS_RESERVE, storage_per_unit: float = 0.0,
+                   inbound_per_unit: float = 0.0) -> dict:
     referral = sell_price * referral_fee
     ads = sell_price * tacos
     ret = sell_price * returns
-    costs = landed + fba_fee + referral + ads + ret + storage_per_unit
+    costs = landed + fba_fee + referral + ads + ret + storage_per_unit + inbound_per_unit
     net = sell_price - costs
     return {
         "sell_price": round(sell_price, 2),
@@ -27,10 +28,11 @@ def unit_economics(sell_price: float, landed: float, fba_fee: float,
         "ads": round(ads, 2),
         "returns_reserve": round(ret, 2),
         "storage": round(storage_per_unit, 2),
+        "inbound": round(inbound_per_unit, 2),
         "net_profit": round(net, 2),
         "net_margin": round(net / sell_price, 3) if sell_price else 0.0,
         "roi": round(net / landed, 3) if landed else 0.0,
-        "breakeven_price": round((landed + fba_fee + storage_per_unit)
+        "breakeven_price": round((landed + fba_fee + storage_per_unit + inbound_per_unit)
                                  / (1 - referral_fee - tacos - returns), 2),
     }
 

@@ -51,3 +51,29 @@ BRAND_FAMILIES = {
         "pitch": "One brand for braces & belts: shared reviews, cross-sell, bundles, one factory cluster (Hebei).",
     },
 }
+
+# --- Definitions (Ali, 2026-11-15) ---
+# Niche = the same product form (same use + design class). Niche units/month = sum over UNIQUE parent
+# listings (variations counted once via parent_asin) for the last 30 days. Amazon "bought in past month"
+# badges and Keepa sales estimates are ESTIMATES. Brand share = one brand's units / niche units, same window.
+
+# --- Extra per-unit costs (estimates until Seller Central gives real numbers) ---
+INBOUND_PLACEMENT = 0.30         # $/unit, Amazon inbound placement fee (minimal-split option, std size)
+STORAGE_PER_CUFT_MONTH = 1.20    # $/cu ft/month blended (0.78 Jan–Sep, 2.40 Oct–Dec)
+DEFAULT_CUFT = 0.05              # used if package size unknown (marked estimated)
+INSPECTION_COST = 300.0          # pre-shipment inspection, added to cash
+SAMPLES_COST = 150.0
+
+# --- New-seller opportunity ---
+NEWCOMER_MONTHS = 18             # a listing launched within this many months is a "newcomer"
+NEWCOMER_MIN_UNITS = 300         # newcomer counts as winning if it sells this much per month
+MIN_WINNING_NEWCOMERS = 2        # need this many winning newcomers for "demand reaches new brands"
+
+# --- Stress test (information + Watch trigger) ---
+STRESS_PRICE_DROP = 0.15
+STRESS_COST_RISE = 0.20
+STRESS_SALES_FACTOR = 0.5        # sells at half the planned speed
+STRESS_MIN_MARGIN_SINGLE = 0.12  # if any single scenario falls below this → Watch
+
+# --- Final verdict labels ---
+V_REQUEST, V_WATCH, V_REJECT = "REQUEST SAMPLES", "WATCH", "REJECT"

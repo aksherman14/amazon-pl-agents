@@ -8,7 +8,7 @@ P = json.loads((Path(__file__).parent.parent / "schema.example.json").read_text(
 
 def test_sample_is_go():
     ev = evaluate(P)
-    assert ev["verdict"] == "GO", ev["fails"]
+    assert ev["gates_pass"], ev["fails"]
     assert len(ev["manufacturers_ok"]) == 2          # trader dropped
     assert ev["first_order"]["units"] == 1050 or ev["first_order"]["units"] == 1000
 
@@ -18,16 +18,16 @@ def test_price_pump_is_rejected():
     for i in range(len(pr) - 4, len(pr)):            # last ~20 days pumped +40%
         pr[i][1] = 42.0
     ev = evaluate(p)
-    assert ev["verdict"] == "NO-GO"
+    assert ev["verdict"] == "REJECT"
     assert any("swung" in f or "median" in f for f in ev["fails"])
 
 def test_restricted_is_rejected():  # explicit False blocks
     p = copy.deepcopy(P); p["restrictions"]["can_list"] = False
-    assert evaluate(p)["verdict"] == "NO-GO"
+    assert evaluate(p)["verdict"] == "REJECT"
 
 def test_one_manufacturer_is_rejected():
     p = copy.deepcopy(P); p["manufacturers"] = p["manufacturers"][:1]
-    assert evaluate(p)["verdict"] == "NO-GO"
+    assert evaluate(p)["verdict"] == "REJECT"
 
 def test_bsr_spike_flagged():
     bsr = [["2026-%02d-01" % m, 5000] for m in range(1, 11)] + [["2026-11-10", 900]]
@@ -48,10 +48,10 @@ def test_keepa_summary_path():
     for t in p["amazon"]["top_listings"]:
         t["keepa"] = {"now": 29.99, "avg90": 29.5, "avg180": 29.8, "drops_per_month": 0.7}
     ev = evaluate(p)
-    assert ev["verdict"] == "GO", ev["fails"]
+    assert ev["gates_pass"], ev["fails"]
     assert any("not checked" in w or "not done" in w for w in ev["warnings"])
     p["amazon"]["top_listings"][0]["keepa"]["now"] = 39.99   # pumped
-    assert evaluate(p)["verdict"] == "NO-GO"
+    assert evaluate(p)["verdict"] == "REJECT"
 
 def test_fba_estimate_uses_dim_weight():
     from pl.calc import fba_fee_estimate
@@ -70,3 +70,16 @@ def test_repeat_and_family():
     assert find_repeat(b, [a]) and not find_repeat(c, [a])
     assert find_repeat({**a, "resend": True}, [a]) is None
     assert brand_family(a)["key"] == "orthopedic-support" and brand_family(c) is None
+
+
+def test_final_verdicts():
+    import json, copy
+    from pl.gates import evaluate
+    p = json.loads(open("schema.example.json").read())
+    ev = evaluate(p)
+    assert ev["verdict"] in ("WATCH", "REQUEST SAMPLES")  # no launch dates → never silently passes
+    if not any(t.get("listed_since") for t in p["amazon"]["top_listings"]):
+        assert ev["verdict"] == "WATCH" and ev["newcomers"]["status"] == "unknown"
+    bad = copy.deepcopy(p); bad["compliance"]["halal_ok"] = False
+    assert evaluate(bad)["verdict"] == "REJECT"
+    assert ev["stress"]["rows"]["all"]["margin"] < ev["economics"]["net_margin"]
