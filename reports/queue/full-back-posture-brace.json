@@ -1,0 +1,525 @@
+{
+  "id": "full-back-posture-brace",
+  "name": "Full-back posture corrector with spine stays + lumbar belt",
+  "category": "Health & Household › Back Braces",
+  "summary": "Upper-tier form of the 52K/mo posture-corrector niche: full back brace with vertical stays and a lumbar belt. BraceTop holds $33.99 (#3 in Back Braces, ~5K/mo); Fit Geno, pluclike, Luckela and Vicorrect sell the same form at $28.99–35.99. Main complaints: sizing (XXL too small) and durability.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=posture+corrector+back+brace",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {
+        "asin": "B0C1BVQFT9",
+        "url": "https://www.amazon.com/dp/B0C1BVQFT9",
+        "brand": "BraceTop",
+        "price": 33.99,
+        "reviews": 4000,
+        "monthly_units": 4000,
+        "is_private_label": true,
+        "keepa": {
+          "now": 33.99,
+          "avg90": 33.99,
+          "avg180": 33.8,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B09ZQ2QSXS",
+        "url": "https://www.amazon.com/dp/B09ZQ2QSXS",
+        "brand": "Fit Geno",
+        "price": 34.99,
+        "reviews": 6800,
+        "monthly_units": 1000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0HF88Q9DC",
+        "url": "https://www.amazon.com/dp/B0HF88Q9DC",
+        "brand": "pluclike",
+        "price": 29.98,
+        "reviews": 462,
+        "monthly_units": 1000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0HMK1SG7G",
+        "url": "https://www.amazon.com/dp/B0HMK1SG7G",
+        "brand": "Vicorrect",
+        "price": 30.59,
+        "reviews": 82,
+        "monthly_units": 900,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0FB3HG5RB",
+        "url": "https://www.amazon.com/dp/B0FB3HG5RB",
+        "brand": "Luckela",
+        "price": 28.99,
+        "reviews": 532,
+        "monthly_units": 500,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0H5XBVCTJ",
+        "url": "https://www.amazon.com/dp/B0H5XBVCTJ",
+        "brand": "NLNYCT",
+        "price": 22.99,
+        "reviews": 261,
+        "monthly_units": 1600,
+        "is_private_label": true
+      },
+      {
+        "asin": "B07ZQPKTVV",
+        "url": "https://www.amazon.com/dp/B07ZQPKTVV",
+        "brand": "ComfyBrace",
+        "price": 26.97,
+        "reviews": 47100,
+        "monthly_units": 20000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B07VST9VYH",
+        "url": "https://www.amazon.com/dp/B07VST9VYH",
+        "brand": "Schiara",
+        "price": 18.99,
+        "reviews": 31700,
+        "monthly_units": 3000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B08VNHZMFK",
+        "url": "https://www.amazon.com/dp/B08VNHZMFK",
+        "brand": "Vicorrect (strap)",
+        "price": 19.99,
+        "reviews": 8600,
+        "monthly_units": 2000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HC3TKS7X",
+        "url": "https://www.amazon.com/dp/B0HC3TKS7X",
+        "brand": "sundpik",
+        "price": 21.99,
+        "reviews": 1,
+        "monthly_units": 2000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0H37W8FZZ",
+        "url": "https://www.amazon.com/dp/B0H37W8FZZ",
+        "brand": "Copper Fit",
+        "price": 79.99,
+        "reviews": 302,
+        "monthly_units": 3000,
+        "is_private_label": false,
+        "comparable": false
+      },
+      {
+        "asin": "B07MQJXYZL",
+        "url": "https://www.amazon.com/dp/B07MQJXYZL",
+        "brand": "Copper Compression",
+        "price": 24.95,
+        "reviews": 9500,
+        "monthly_units": 2000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B07SRW2D38",
+        "url": "https://www.amazon.com/dp/B07SRW2D38",
+        "brand": "Upright GO",
+        "price": 89.95,
+        "reviews": 6600,
+        "monthly_units": 1000,
+        "is_private_label": false,
+        "comparable": false
+      },
+      {
+        "asin": "B0HG1X2K95",
+        "url": "https://www.amazon.com/dp/B0HG1X2K95",
+        "brand": "Fit Geno",
+        "price": 39.99,
+        "reviews": 1200,
+        "monthly_units": 200,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HMK37RYZ",
+        "url": "https://www.amazon.com/dp/B0HMK37RYZ",
+        "brand": "Vicorrect",
+        "price": 30.59,
+        "reviews": 82,
+        "monthly_units": 300,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0GJ36Z9XP",
+        "url": "https://www.amazon.com/dp/B0GJ36Z9XP",
+        "brand": "babaka",
+        "price": 35.99,
+        "reviews": 982,
+        "monthly_units": 200,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HP1F4K2X",
+        "url": "https://www.amazon.com/dp/B0HP1F4K2X",
+        "brand": "(posture)",
+        "price": 24.99,
+        "reviews": 50,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HBWL4KFR",
+        "url": "https://www.amazon.com/dp/B0HBWL4KFR",
+        "brand": "(invisible)",
+        "price": 37.99,
+        "reviews": 30,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FB2RXFP3",
+        "url": "https://www.amazon.com/dp/B0FB2RXFP3",
+        "brand": "Luckela",
+        "price": 28.99,
+        "reviews": 532,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HQ6J64GY",
+        "url": "https://www.amazon.com/dp/B0HQ6J64GY",
+        "brand": "MAXCUTE",
+        "price": 19.96,
+        "reviews": 24,
+        "monthly_units": 400,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HMK65PR8",
+        "url": "https://www.amazon.com/dp/B0HMK65PR8",
+        "brand": "Vicorrect",
+        "price": 30.59,
+        "reviews": 82,
+        "monthly_units": 300,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FL7G8TKY",
+        "url": "https://www.amazon.com/dp/B0FL7G8TKY",
+        "brand": "WNIEYO",
+        "price": 21.54,
+        "reviews": 440,
+        "monthly_units": 400,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HBWH739S",
+        "url": "https://www.amazon.com/dp/B0HBWH739S",
+        "brand": "(invisible)",
+        "price": 37.99,
+        "reviews": 30,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HF647TX4",
+        "url": "https://www.amazon.com/dp/B0HF647TX4",
+        "brand": "Fit Geno",
+        "price": 34.99,
+        "reviews": 6800,
+        "monthly_units": 200,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0GYWBBD4Y",
+        "url": "https://www.amazon.com/dp/B0GYWBBD4Y",
+        "brand": "(posture)",
+        "price": 9.99,
+        "reviews": 363,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FDFCSJSK",
+        "url": "https://www.amazon.com/dp/B0FDFCSJSK",
+        "brand": "babaka",
+        "price": 35.99,
+        "reviews": 982,
+        "monthly_units": 200,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FT6X3SL9",
+        "url": "https://www.amazon.com/dp/B0FT6X3SL9",
+        "brand": "(posture)",
+        "price": 17.99,
+        "reviews": 99,
+        "monthly_units": 300,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0DRPWDTCS",
+        "url": "https://www.amazon.com/dp/B0DRPWDTCS",
+        "brand": "Fit Geno",
+        "price": 28.99,
+        "reviews": 1500,
+        "monthly_units": 300,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FVDP5CCX",
+        "url": "https://www.amazon.com/dp/B0FVDP5CCX",
+        "brand": "babaka",
+        "price": 35.99,
+        "reviews": 982,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FPLQJXJ2",
+        "url": "https://www.amazon.com/dp/B0FPLQJXJ2",
+        "brand": "(posture)",
+        "price": 15.99,
+        "reviews": 74,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0D2NVX7GW",
+        "url": "https://www.amazon.com/dp/B0D2NVX7GW",
+        "brand": "(back)",
+        "price": 19.98,
+        "reviews": 813,
+        "monthly_units": 300,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0F483S9DK",
+        "url": "https://www.amazon.com/dp/B0F483S9DK",
+        "brand": "(posture)",
+        "price": 14.99,
+        "reviews": 48,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0FT7M8VTL",
+        "url": "https://www.amazon.com/dp/B0FT7M8VTL",
+        "brand": "(posture)",
+        "price": 16.99,
+        "reviews": 324,
+        "monthly_units": 500,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B093TKB3B9",
+        "url": "https://www.amazon.com/dp/B093TKB3B9",
+        "brand": "(upper)",
+        "price": 19.95,
+        "reviews": 506,
+        "monthly_units": 200,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HMJMZCHM",
+        "url": "https://www.amazon.com/dp/B0HMJMZCHM",
+        "brand": "GROKIE",
+        "price": 9.97,
+        "reviews": 4,
+        "monthly_units": 500,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0GL28ZXHZ",
+        "url": "https://www.amazon.com/dp/B0GL28ZXHZ",
+        "brand": "vkn",
+        "price": 23.6,
+        "reviews": 94,
+        "monthly_units": 400,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B07L41CV8B",
+        "url": "https://www.amazon.com/dp/B07L41CV8B",
+        "brand": "(posture)",
+        "price": 19.99,
+        "reviews": 42400,
+        "monthly_units": 300,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HDQ9QSRW",
+        "url": "https://www.amazon.com/dp/B0HDQ9QSRW",
+        "brand": "(posture)",
+        "price": 19.99,
+        "reviews": 42,
+        "monthly_units": 100,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0HF6B21QX",
+        "url": "https://www.amazon.com/dp/B0HF6B21QX",
+        "brand": "Fit Geno",
+        "price": 35.99,
+        "reviews": 6800,
+        "monthly_units": 400,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0C1BX43T8",
+        "url": "https://www.amazon.com/dp/B0C1BX43T8",
+        "brand": "BraceTop",
+        "price": 33.99,
+        "reviews": 4000,
+        "monthly_units": 1000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B07M7RQCQ5",
+        "url": "https://www.amazon.com/dp/B07M7RQCQ5",
+        "brand": "Copper Compression",
+        "price": 24.95,
+        "reviews": 9500,
+        "monthly_units": 1000,
+        "is_private_label": true,
+        "comparable": false
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa Pro, BraceTop B0C1BVQFT9: Health & Household #3,599 now / #3,890 90d / #4,957 365d (improving); Back Braces #3/#3/#5; Buy Box $33.99.",
+    "new_listings_share": 0.4
+  },
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "notes": "Generic full-back posture brace (Class I exempt). Avoid factory models marked 'New Patented'. 'Support' wording only."
+  },
+  "complaints": [
+    {
+      "issue": "Sizing runs small (XXL too small)",
+      "share": 0.08,
+      "severity": 4,
+      "fixable": true,
+      "fix": "Size by chest + waist chart, add 3XL, extender strap in box",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0C1BVQFT9#customerReviews",
+        "https://www.amazon.com/dp/B09ZQ2QSXS#customerReviews"
+      ]
+    },
+    {
+      "issue": "Durability mixed — straps/velcro wear",
+      "share": 0.06,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Wider industrial velcro, bar-tacked strap ends, aluminum stays in sewn pockets",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0C1BVQFT9#customerReviews"
+      ]
+    },
+    {
+      "issue": "Underarm straps dig in",
+      "share": 0.05,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Gel-padded shoulder straps",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B07VST9VYH#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "Full back panel with 2 flexible aluminum stays",
+    "Gel-padded shoulder straps",
+    "Lumbar belt with double pull",
+    "S–3XL by chest/waist chart + extender"
+  ],
+  "bundle": {
+    "items": [
+      {
+        "name": "Strap extender",
+        "why": "fixes the #1 sizing complaint",
+        "unit_cost": 0.2
+      }
+    ],
+    "notes": "Included — cost added.",
+    "included": true
+  },
+  "manufacturers": [
+    {
+      "name": "Tianjin Zhongjianguokang Nano Technology Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601562925295.html",
+      "type": "Custom Manufacturer",
+      "years": 17,
+      "unit_price": 4.5,
+      "moq": 500,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "'Upgraded' elastic back/posture brace $4.32 / $4.12 / $3.92; $4.50 = mid tier + est. $0.40 for gel shoulder pads. Avoid their 'New Patented' models."
+    },
+    {
+      "name": "Hebei Osky Medical Instrument Limited",
+      "url": "https://www.alibaba.com/product-detail/_1601523627214.html",
+      "type": "Custom Manufacturer",
+      "years": 11,
+      "unit_price": 4.5,
+      "moq": 300,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Posture braces $2.91–3.61 (strap type); full-back version by RFQ, est. ~$4.50"
+    }
+  ],
+  "costs": {
+    "sell_price": 33.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0C1BVQFT9",
+    "fba_fee": 6.37,
+    "fba_fee_source": "Keepa Pick&Pack fee of BraceTop (380 g, 34.9×20.3×6.0 cm)",
+    "freight_per_unit": 0.57,
+    "packaging_per_unit": 0.5
+  },
+  "mid_competitor_daily_units": 30,
+  "assumptions": "Price basis $33.99 = BraceTop's flat Buy Box; Fit Geno $34.99, pluclike $29.98. Watch: NLNYCT sells the same form at $22.99 (~1.6K/mo). Niche = all posture-corrector results (52K/mo); ComfyBrace's strap type is ~39% of it but a different form. FBA $6.37 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns."
+}
