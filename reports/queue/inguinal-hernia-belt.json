@@ -1,0 +1,242 @@
+{
+  "id": "inguinal-hernia-belt",
+  "name": "Inguinal hernia belt — 2 removable compression pads, padded leg straps, industrial hook-and-loop",
+  "category": "Health & Household › Hip & Waist Supports",
+  "summary": "14K units/mo, very fragmented (no brand >15%), prices tightly clustered $22.99–34.95. 4 newcomers under 300 reviews already sell 500–1,000/mo. Every top listing gets the same complaints: velcro wears out within months and the leg straps shift.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=inguinal+hernia+belt",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {
+        "asin": "B0HK7H8LZH",
+        "url": "https://www.amazon.com/dp/B0HK7H8LZH",
+        "brand": "HOTRYEE",
+        "price": 29.99,
+        "reviews": 46,
+        "monthly_units": 1000,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0BDJG7HTH",
+        "url": "https://www.amazon.com/dp/B0BDJG7HTH",
+        "brand": "BLITZU (umbilical)",
+        "price": 28.95,
+        "reviews": 3400,
+        "monthly_units": 1000,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0C4FVZCYS",
+        "url": "https://www.amazon.com/dp/B0C4FVZCYS",
+        "brand": "Everyday Medical",
+        "price": 34.95,
+        "reviews": 7700,
+        "monthly_units": 900,
+        "is_private_label": true
+      },
+      {
+        "asin": "B09WSYTFB9",
+        "url": "https://www.amazon.com/dp/B09WSYTFB9",
+        "brand": "BLITZU",
+        "price": 26.95,
+        "reviews": 690,
+        "monthly_units": 900,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0DXSXMBKY",
+        "url": "https://www.amazon.com/dp/B0DXSXMBKY",
+        "brand": "Abdomencare",
+        "price": 27.85,
+        "reviews": 1600,
+        "monthly_units": 700,
+        "is_private_label": true
+      },
+      {
+        "asin": "B07BW531MG",
+        "url": "https://www.amazon.com/dp/B07BW531MG",
+        "brand": "ORTONYX (umbilical)",
+        "price": 25.95,
+        "reviews": 8000,
+        "monthly_units": 700,
+        "is_private_label": true,
+        "comparable": false
+      },
+      {
+        "asin": "B0H1BRZVD3",
+        "url": "https://www.amazon.com/dp/B0H1BRZVD3",
+        "brand": "(newcomer A)",
+        "price": 22.99,
+        "reviews": 168,
+        "monthly_units": 700,
+        "is_private_label": true
+      },
+      {
+        "asin": "B09LH4HP3Z",
+        "url": "https://www.amazon.com/dp/B09LH4HP3Z",
+        "brand": "Tenbon",
+        "price": 26.59,
+        "reviews": 2300,
+        "monthly_units": 600,
+        "is_private_label": true,
+        "keepa": {
+          "now": 26.59,
+          "avg90": 27.6,
+          "avg180": 28.4,
+          "drops_per_month": 1.0
+        }
+      },
+      {
+        "asin": "B0F1Y69RFB",
+        "url": "https://www.amazon.com/dp/B0F1Y69RFB",
+        "brand": "(newcomer B)",
+        "price": 22.99,
+        "reviews": 269,
+        "monthly_units": 500,
+        "is_private_label": true
+      },
+      {
+        "asin": "B07TT3C3SQ",
+        "url": "https://www.amazon.com/dp/B07TT3C3SQ",
+        "brand": "(Tenbon-style)",
+        "price": 28.49,
+        "reviews": 6400,
+        "monthly_units": 500,
+        "is_private_label": true
+      },
+      {
+        "asin": "B07ZH1VBSL",
+        "url": "https://www.amazon.com/dp/B07ZH1VBSL",
+        "brand": "(private label)",
+        "price": 24.21,
+        "reviews": 4100,
+        "monthly_units": 400,
+        "is_private_label": true
+      },
+      {
+        "asin": "B08BC5L2VK",
+        "url": "https://www.amazon.com/dp/B08BC5L2VK",
+        "brand": "(private label)",
+        "price": 23.69,
+        "reviews": 1700,
+        "monthly_units": 300,
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa Pro, Tenbon B09LH4HP3Z: Health & Household #21,520 now / #22,434 90d / #20,639 365d (flat all year); Hip & Waist Supports #15/#15/#12. Buy Box moves $25.29–29.99, no spikes. Category is non-seasonal.",
+    "new_listings_share": 0.3
+  },
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "notes": "Hernia support belt = FDA Class I (exempt) truss; listing must say 'support', no treatment claims. Some medical-device subcategories can ask for approval — confirm in Seller Central before ordering."
+  },
+  "complaints": [
+    {
+      "issue": "Velcro wears out / comes undone after a few months",
+      "share": 0.1,
+      "severity": 4,
+      "fixable": true,
+      "fix": "Industrial-grade hook-and-loop, 2× wider closure area, bar-tack stitching",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B09LH4HP3Z#customerReviews",
+        "https://www.amazon.com/dp/B07TT3C3SQ#customerReviews"
+      ]
+    },
+    {
+      "issue": "Leg straps shift / dig in, pad doesn't stay on the hernia",
+      "share": 0.08,
+      "severity": 4,
+      "fixable": true,
+      "fix": "Soft-padded leg straps with silicone grip line; pad sits in a pocket so it can't slide",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B07TT3C3SQ#customerReviews",
+        "https://www.amazon.com/dp/B09WSYTFB9#customerReviews"
+      ]
+    },
+    {
+      "issue": "Sizing — runs too large / mixed fit",
+      "share": 0.06,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Two sizes (S–L, XL–3XL) with hip measurement chart on main image",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0C4FVZCYS#customerReviews",
+        "https://www.amazon.com/dp/B0HK7H8LZH#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "Industrial hook-and-loop, double-width closure",
+    "Pocketed removable compression pads (left/right/both)",
+    "Padded leg straps with silicone grip",
+    "2 sizes + spare pad in box"
+  ],
+  "bundle": {
+    "items": [
+      {
+        "name": "Spare compression pad pair",
+        "why": "pads flatten over time; buyers ask for replacements",
+        "unit_cost": 0.3
+      }
+    ],
+    "notes": "Included — cost added below.",
+    "included": true
+  },
+  "manufacturers": [
+    {
+      "name": "Hebei Jiewo Medical Instrument Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1600920506504.html",
+      "type": "Manufacturer",
+      "years": 11,
+      "unit_price": 3.0,
+      "moq": 500,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Inguinal hernia belt with two removable pads $3.50 / $2.50 / $2.30; $3.00 = 500+ tier + est. $0.50 for industrial velcro & padded straps (confirm by RFQ)"
+    },
+    {
+      "name": "Wuxi Jstar Sports Products Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601078829277.html",
+      "type": "Manufacturer",
+      "years": 10,
+      "unit_price": 4.07,
+      "moq": 300,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Groin hernia support with compression pads $3.95 / $3.57 / $3.43; +$0.50 upgrade"
+    },
+    {
+      "name": "Dongguan Jiawei Sporting Goods Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601996857665.html",
+      "type": "Manufacturer",
+      "years": 9,
+      "unit_price": 4.05,
+      "moq": 300,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Custom adult inguinal hernia belt $3.75 / $3.55 / $2.95; +$0.50 upgrade. Also Hebei Zeyong Technology (7y) $2.30–2.50"
+    }
+  ],
+  "costs": {
+    "sell_price": 22.99,
+    "fba_fee": 4.2,
+    "fba_fee_source": "2026 table, large standard 8–12 oz + 3.5% fuel (competitors 3.5–8.4 oz)",
+    "freight_per_unit": 0.3,
+    "packaging_per_unit": 0.5
+  },
+  "mid_competitor_daily_units": 23,
+  "assumptions": "Price basis $22.99 = cheapest comparable sellers (2 newcomers at $22.99 doing 500–700/mo); most of the niche sits at $26–29, so there is room to price up after reviews. 40% China duty; $0.30 sea freight; FBA $4.20; ads 8% (15% launch shown separately); 3% returns. Factory price includes est. upgrade — confirm by RFQ + samples."
+}
