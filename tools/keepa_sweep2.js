@@ -120,10 +120,14 @@ function __swCode() {
       const sp = n.items.filter(x => x.s365 && x.r).map(x => x.s365 / x.r).sort((a, b) => a - b);
       const spike = sp.length ? sp[Math.floor(sp.length / 2)] : null;
       const seasonal = (spike != null && spike > 2.5) || /ornament|christmas|garland|wreath|tree skirt|halloween|easter|stocking|advent/i.test(n.ln + " " + n.path);
-      const pass = tier !== "single" && tu / tot <= 0.40 && lowRev >= 3 && new Set(newc.map(x => x.b)).size >= 2 && !seasonal;
+      // FBA fee share of price (Keepa pick&pack): bulky/heavy items fail the 30% margin — keep ≤ 22%
+      const fs = n.items.filter(x => x.fba && x.pr).map(x => x.fba / x.pr).sort((a, b) => a - b);
+      const fbaShare = fs.length ? fs[Math.floor(fs.length / 2)] : null;
+      const pass = tier !== "single" && tu / tot <= 0.40 && lowRev >= 3 && new Set(newc.map(x => x.b)).size >= 2 && !seasonal
+                   && fbaShare != null && fbaShare <= 0.22;
       out.push({lf: n.lf, ln: n.ln, path: n.path, root: n.root, tier, pass, brandsMain: bm.length, brandsWatch: bw.length,
                 topBrand: tb, topShare: +(tu / tot).toFixed(2), units: tot, listings: n.items.length, lowRev, newcomers: newc.length,
-                seasonal, spike: spike && +spike.toFixed(1),
+                seasonal, spike: spike && +spike.toFixed(1), fbaShare: fbaShare && +fbaShare.toFixed(2),
                 top: n.items.sort((a, b) => b.u - a.u).slice(0, 6).map(x => [x.a, x.b, x.u, x.pr, x.rv, x.ls, x.fba, x.w])});
     }
     const rk = {main: 0, secondary: 1, single: 2};
