@@ -42,6 +42,8 @@ function __swCode() {
     const brand = (d.brand || "").toLowerCase().trim();
     const rej = r => { s.rej[r] = (s.rej[r] || 0) + 1; return null };
     if (EXCL.test(d.title + " " + tree)) return rej("excluded category/haram");
+    // ingestibles / OTC drugs: food-like, gelatin risk, gated + testing → out of the private-label track
+    if (/Vitamins, Minerals & Supplements|Sports Nutrition|Medications & Treatments|Oral Care|Baby Foods|Diet & Sports Nutrition/.test(tree)) return rej("ingestible/OTC");
     if (BIG.has(brand)) return rej("big brand");
     if (d.availabilityAmazon != null && d.availabilityAmazon >= 0) return rej("Amazon Retail sells");
     if (d.hazardousMaterials && d.hazardousMaterials.length) return rej("hazmat");
