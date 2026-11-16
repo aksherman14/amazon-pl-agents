@@ -1,8 +1,8 @@
 {
   "id": "full-back-posture-brace",
   "name": "Full-back posture corrector with spine stays + lumbar belt",
-  "category": "Health & Household › Back Braces",
-  "summary": "Upper-tier form of the 52K/mo posture-corrector niche: full back brace with vertical stays and a lumbar belt. BraceTop holds $33.99 (#3 in Back Braces, ~5K/mo); Fit Geno, pluclike, Luckela and Vicorrect sell the same form at $28.99–35.99. Main complaints: sizing (XXL too small) and durability.",
+  "category": "Health & Household \u203a Back Braces",
+  "summary": "Upper-tier form of the 52K/mo posture-corrector niche: full back brace with vertical stays and a lumbar belt. BraceTop holds $33.99 (#3 in Back Braces, ~5K/mo); Fit Geno, pluclike, Luckela and Vicorrect sell the same form at $28.99\u201335.99. Main complaints: sizing (XXL too small) and durability.",
   "amazon": {
     "search_url": "https://www.amazon.com/s?k=posture+corrector+back+brace",
     "amazon_sells": false,
@@ -448,7 +448,7 @@
       ]
     },
     {
-      "issue": "Durability mixed — straps/velcro wear",
+      "issue": "Durability mixed \u2014 straps/velcro wear",
       "share": 0.06,
       "severity": 3,
       "fixable": true,
@@ -474,7 +474,7 @@
     "Full back panel with 2 flexible aluminum stays",
     "Gel-padded shoulder straps",
     "Lumbar belt with double pull",
-    "S–3XL by chest/waist chart + extender"
+    "S\u20133XL by chest/waist chart + extender"
   ],
   "bundle": {
     "items": [
@@ -484,7 +484,7 @@
         "unit_cost": 0.2
       }
     ],
-    "notes": "Included — cost added.",
+    "notes": "Included \u2014 cost added.",
     "included": true
   },
   "manufacturers": [
@@ -508,7 +508,7 @@
       "moq": 300,
       "trade_assurance": true,
       "country": "CN",
-      "notes": "Posture braces $2.91–3.61 (strap type); full-back version by RFQ, est. ~$4.50"
+      "notes": "Posture braces $2.91\u20133.61 (strap type); full-back version by RFQ, est. ~$4.50"
     }
   ],
   "costs": {
@@ -516,10 +516,18 @@
     "price_basis": "proven_listing",
     "price_proof_asin": "B0C1BVQFT9",
     "fba_fee": 6.37,
-    "fba_fee_source": "Keepa Pick&Pack fee of BraceTop (380 g, 34.9×20.3×6.0 cm)",
+    "fba_fee_source": "Keepa Pick&Pack fee of BraceTop (380 g, 34.9\u00d720.3\u00d76.0 cm)",
     "freight_per_unit": 0.57,
     "packaging_per_unit": 0.5
   },
   "mid_competitor_daily_units": 30,
-  "assumptions": "Price basis $33.99 = BraceTop's flat Buy Box; Fit Geno $34.99, pluclike $29.98. Watch: NLNYCT sells the same form at $22.99 (~1.6K/mo). Niche = all posture-corrector results (52K/mo); ComfyBrace's strap type is ~39% of it but a different form. FBA $6.37 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns."
+  "assumptions": "Price basis $33.99 = BraceTop's flat Buy Box; Fit Geno $34.99, pluclike $29.98. Watch: NLNYCT sells the same form at $22.99 (~1.6K/mo). Niche = all posture-corrector results (52K/mo); ComfyBrace's strap type is ~39% of it but a different form. FBA $6.37 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns.",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $22.99: net $3.07 (13%)"
+    ]
+  }
 }
