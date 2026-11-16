@@ -79,7 +79,8 @@ def evaluate_wholesale(p: dict) -> dict:
     ref = 0.08 if is_food and price <= 15 else C.REFERRAL_FEE  # grocery: 8% at $15 or less
     mb = max_buy_price(price, fba, ref) if price and fba else None
     econ = None
-    buy = (p.get("supplier") or {}).get("unit_price")
+    buy = (p.get("supplier") or {}).get("unit_price") or min(
+        [x["unit_price"] for x in p.get("suppliers", []) if x.get("unit_price")], default=None)
     if mb and buy:
         net = round(mb["after_fees"] - buy, 2)
         econ = {"buy": buy, "net": net, "margin": round(net / price, 3), "roi": round(net / buy, 3)}
@@ -87,7 +88,7 @@ def evaluate_wholesale(p: dict) -> dict:
             fails.append(f"At ${buy:.2f} cost: {econ['margin']:.0%} margin / {econ['roi']:.0%} ROI")
     elif not mb:
         watch.append("FBA fee or Buy Box price missing")
-    if not (p.get("supplier") or {}).get("name"):
+    if not ((p.get("supplier") or {}).get("name") or p.get("suppliers")):
         notes.append("Distributor not found yet — check brand's 'wholesale / become a retailer' page")
     verdict = C.V_REJECT if fails else (C.V_WATCH if watch else C.V_CONTACT)
     return {"verdict": verdict, "is_food": bool(is_food), "fails": fails, "watch": watch, "notes": notes,

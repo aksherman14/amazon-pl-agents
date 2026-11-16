@@ -264,9 +264,14 @@ def format_wholesale(p: dict, ev: dict) -> list[str]:
     L.append("\n<b>🔑 Can you sell it?</b>")
     L.append(f"Brand: {e(acc.get('brand') or 'not checked')} · Category: {e(acc.get('category') or 'not checked')}"
              + (f" (checked {e(acc['checked_on'])})" if acc.get("checked_on") else ""))
-    L.append("\n<b>🏢 Where to buy</b>")
-    if sup.get("name"):
-        L.append(f"• {link(sup['name'], sup.get('url'))}" + (f" — {e(sup['notes'])}" if sup.get("notes") else ""))
+    L.append("\n<b>🏢 Where to buy</b> <i>(authorised sources only — you contact them)</i>")
+    for s_ in (p.get("suppliers") or ([sup] if sup.get("name") else [])):
+        bits = [e(s_.get("type", "")), "authorised ✅" if s_.get("authorised") is True else "authorised ❓",
+                f"MOQ {e(s_['moq'])}" if s_.get("moq") else None,
+                f"needs {e(s_['requirements'])}" if s_.get("requirements") else None]
+        L.append(f"• {link(s_['name'], s_.get('url'))} — " + " · ".join(x for x in bits if x))
+        if s_.get("ask") or s_.get("notes"):
+            L.append(f"  <i>Ask: {e(s_.get('ask') or s_.get('notes'))}</i>")
     for n in ev["notes"]:
         L.append(f"• {e(n)}")
     if p.get("why"):
