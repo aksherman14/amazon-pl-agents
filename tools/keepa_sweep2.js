@@ -74,7 +74,7 @@ function __swCode() {
         for (let i = p * 1000; i < Math.min(total, (p + 1) * 1000); i += 20) {
           api.ensureIndexVisible(i, 'top');
           for (let k = 0; k < 40 && !api.getDisplayedRowAtIndex(i)?.data; k++) await sleep(100);  // wait for the block
-          grab();
+          grab(); await sleep(150);   // pace requests — fast scrolling makes Keepa drop the connection
         }
       }
     }
@@ -135,7 +135,7 @@ function __swCode() {
     return out.sort((a, b) => (b.pass - a.pass) || (rk[a.tier] - rk[b.tier]) || (b.units - a.units));
   }
   window.sw = {
-    start(maxMin = 50) { if ((load() || {}).running && window.__swRunning) return "already running"; window.__swStop = false; window.__swRunning = true; run(maxMin).finally(() => window.__swRunning = false); return "started"; },
+    start(maxMin = 50) { if (window.__swRunning) return "already running"; window.__swStop = false; window.__swRunning = true; run(maxMin).finally(() => window.__swRunning = false); return "started"; },
     stop() { window.__swStop = true; return "stopping after current segment"; },
     reset() { save(fresh()); return "reset"; },
     async restore() { const j = await idbGet(LS); window.__swState = j ? JSON.parse(j) : null; return window.__swState ? `restored i=${window.__swState.i}` : "no saved state"; },
