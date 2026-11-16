@@ -262,6 +262,7 @@ def format_wholesale(p: dict, ev: dict) -> list[str]:
         x = ev["econ"]
         L.append(f"At quoted {money(x['buy'])}: {money(x['net'])} net · {x['margin']:.0%} margin · ROI {x['roi']:.0%}")
     L.append("\n<b>🔑 Can you sell it?</b>")
+    L.append(f"Approval likelihood: <b>{e(ev.get('likelihood', 'unknown'))}</b>")
     L.append(f"Brand: {e(acc.get('brand') or 'not checked')} · Category: {e(acc.get('category') or 'not checked')}"
              + (f" (checked {e(acc['checked_on'])})" if acc.get("checked_on") else ""))
     L.append("\n<b>🏢 Where to buy</b> <i>(authorised sources only — you contact them)</i>")

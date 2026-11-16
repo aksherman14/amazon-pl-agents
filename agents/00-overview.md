@@ -56,3 +56,9 @@ Use only the tabs Ali keeps in the Claude tab group: Amazon, Alibaba, Keepa. Nev
   Unknown stays unknown — never invent quotes, certificates or verification.
 - Profit shows before/after ads, formulas, low/base/high OUR sales (assumptions), reorder day + cash.
   Costs not quoted → report says ESTIMATE. Eligibility stays PENDING until Seller Central checks it.
+
+
+## Change control (Ali, 2026-11-15)
+No change to code, thresholds, rules, prompts or schedules without Ali's explicit approval in chat.
+The auditor (agents/20_auditor.md, tools/audit.py) proposes; Ali approves by number. Run it at the end of every session.
+Wholesale: always check the brand's own website first (agent 18); rank leads by approval likelihood (agent 19).

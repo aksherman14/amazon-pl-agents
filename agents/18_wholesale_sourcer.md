@@ -1,6 +1,6 @@
 # 18 — Wholesale sourcer: where Ali can buy the brand
 For every wholesale lead, find AUTHORISED sources (an invoice from them is what unlocks gated brands):
-1. Brand's own site: "wholesale", "become a retailer/dealer/stockist", "where to buy", "distributors" pages,
+1. **Always check the brand's own website first** (WebFetch / in-page fetch, read-only): "wholesale", "become a retailer/dealer/stockist", "where to buy", "distributors" pages,
    contact form or wholesale email. Note MOQ / opening order if published.
 2. Authorised distributors the brand names, or that list the brand in their catalogs
    (food: e.g. KeHE, UNFI and regional specialty distributors; other categories: category distributors).

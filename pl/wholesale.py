@@ -70,6 +70,12 @@ def evaluate_wholesale(p: dict) -> dict:
         watch.append("Needs approval (invoice from an authorised distributor usually unlocks it)")
     elif acc.get("brand") != "ungated":
         watch.append("Brand access not checked yet (Seller Central)")
+    lk = acc.get("approval_likelihood")
+    if acc.get("brand") != "ungated" and lk in ("high", "medium"):
+        watch[:] = [w for w in watch if not w.startswith("Brand access not checked")]
+        notes.append(f"Approval likelihood {lk}: " + (acc.get("requirements") or "invoice from authorised distributor"))
+    elif lk == "low":
+        fails.append("Approval unlikely (brand-direct only / brand-approved sellers)")
     if L.get("ip_complaints"):
         fails.append("Brand files IP complaints against resellers")
     if L.get("brand_sells_direct_only"):
@@ -91,5 +97,5 @@ def evaluate_wholesale(p: dict) -> dict:
     if not ((p.get("supplier") or {}).get("name") or p.get("suppliers")):
         notes.append("Distributor not found yet — check brand's 'wholesale / become a retailer' page")
     verdict = C.V_REJECT if fails else (C.V_WATCH if watch else C.V_CONTACT)
-    return {"verdict": verdict, "is_food": bool(is_food), "fails": fails, "watch": watch, "notes": notes,
+    return {"verdict": verdict, "is_food": bool(is_food), "likelihood": lk or ("open" if acc.get("brand") == "ungated" else "unknown"), "fails": fails, "watch": watch, "notes": notes,
             "per_seller": per_seller, "max_buy": mb, "econ": econ}
