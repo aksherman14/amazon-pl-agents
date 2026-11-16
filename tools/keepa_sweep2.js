@@ -33,7 +33,7 @@ function __swCode() {
   function filt(t) {
     return {rootCategory: {filterType: "autocomplete", type: "equals", filter: String(t.root)},
       SALES_current: {filterType: "number", type: "inRange", filter: t.lo, filterTo: t.hi},
-      monthlySold: {filterType: "number", type: "greaterThanOrEqual", filter: 500},
+      monthlySold: {filterType: "number", type: "greaterThanOrEqual", filter: t.ms ?? 500},
       BUY_BOX_SHIPPING_current: {filterType: "number", type: "inRange", filter: t.plo ?? 20, filterTo: t.phi ?? 60},
       packageWeight: {filterType: "number", type: "inRange", filter: 1, filterTo: 900}};
   }
@@ -86,6 +86,8 @@ function __swCode() {
     if (!window.__swState) { const j = await idbGet(LS); window.__swState = j ? JSON.parse(j) : null; }
     const s = load() || fresh(); s.running = true; s.needReload = false; s.stopAt = Date.now() + maxMin * 60000; save(s);
     while (s.i < s.queue.length && Date.now() < s.stopAt && !window.__swStop) {
+      const qn = +((document.body.innerText.match(/Quota\s*(\d+)%/) || [])[1] || 100);
+      if (qn <= (s.quotaFloor ?? 12)) { s.limits.push(`paused: Keepa quota ${qn}% ≤ floor`); s.pausedQuota = true; break; }   // Ali: never exhaust Keepa
       const t = s.queue[s.i]; const key = `${t.root}:${t.lo}-${t.hi}` + (t.plo != null ? `:$${t.plo}-${t.phi}` : "");
       try {
         const {total, rows} = await collect(t, s);
