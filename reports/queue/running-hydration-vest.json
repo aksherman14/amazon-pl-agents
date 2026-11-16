@@ -1,0 +1,232 @@
+{
+ "id": "running-hydration-vest",
+ "concept": "running hydration vest",
+ "root_id": 3375251,
+ "share_anyway": true,
+ "name": "Running hydration vest (5 L) with 2 soft flasks \u2014 no-bounce chest straps, chafe-free edges, size range",
+ "category": "Sports & Outdoors \u203a Hydration Packs",
+ "customer": "Trail/road runners and hikers; $35\u201343 tier",
+ "summary": "SWIFTVEST leads (~6,500/mo across colours, $34.19). Newer Zelvot (Feb 2025) holds $38.99\u201342.99 at ~2,500/mo and Criuage (Mar 2025) $38.89 at ~1,000/mo. Light (340\u2013360 g), FBA ~$5. Complaints: bounce, chafing at ribs/shoulders, sizing, strap/zipper failures.",
+ "differentiation": "Two-strap chest system + stretch side panels to stop bounce, bound (taped) edges against chafing, 3 sizes with a size chart, YKK zippers and bar-tacked straps.",
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=running+hydration+vest",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Sports & Outdoors",
+   "rank": 1274,
+   "source": "Amazon B0DYJBYHTF",
+   "date": "2026-11-16"
+  },
+  "top_listings": [
+   {
+    "asin": "B0DYJBYHTF",
+    "parent_asin": "B0F4K4DTJ8",
+    "url": "https://www.amazon.com/dp/B0DYJBYHTF",
+    "brand": "Zelvot",
+    "price": 38.99,
+    "reviews": 777,
+    "monthly_units": 1500,
+    "units_scope": "parent (2 children)",
+    "listed_since": "2025-02",
+    "is_private_label": true,
+    "keepa": {
+     "now": 38.99,
+     "avg90": 37.46,
+     "avg180": 37.96,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0CGPYLG6H",
+    "parent_asin": "B0CM2C72J1",
+    "url": "https://www.amazon.com/dp/B0CGPYLG6H",
+    "brand": "SWIFTVEST",
+    "price": 34.19,
+    "reviews": 1605,
+    "monthly_units": 6500,
+    "units_scope": "parent (4 colours)",
+    "listed_since": "2023-09",
+    "is_private_label": true,
+    "keepa": {
+     "now": 34.19,
+     "avg90": 37.4,
+     "avg180": 37.39,
+     "drops_per_month": 1
+    }
+   },
+   {
+    "asin": "B0DXKYXYDQ",
+    "parent_asin": "B0DXKYH952",
+    "url": "https://www.amazon.com/dp/B0DXKYXYDQ",
+    "brand": "Zelvot (10L)",
+    "price": 42.99,
+    "reviews": 1062,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025-02",
+    "is_private_label": true,
+    "keepa": {
+     "now": 42.99,
+     "avg90": 40.99,
+     "avg180": 41.65,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0F313TTNH",
+    "parent_asin": "B0DCG6HHM2",
+    "url": "https://www.amazon.com/dp/B0F313TTNH",
+    "brand": "Criuage",
+    "price": 38.89,
+    "reviews": 1300,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025-03",
+    "is_private_label": true,
+    "keepa": {
+     "now": 38.89,
+     "avg90": 37.95,
+     "avg180": 38.18,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B09B22DZ9W",
+    "parent_asin": "B0HBMTLJQV",
+    "url": "https://www.amazon.com/dp/B09B22DZ9W",
+    "brand": "IX INOXTO",
+    "price": 23.99,
+    "reviews": 2657,
+    "monthly_units": 1200,
+    "units_scope": "parent",
+    "listed_since": "2021-07",
+    "is_private_label": true,
+    "comparable": false,
+    "keepa": {
+     "now": 23.99,
+     "avg90": 23.99,
+     "avg180": 23.99,
+     "drops_per_month": 0
+    }
+   },
+   {
+    "asin": "B0GFCB46QH",
+    "url": "https://www.amazon.com/dp/B0GFCB46QH",
+    "brand": "MOKURA",
+    "price": 31.34,
+    "reviews": 352,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026-01",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa: Zelvot #1,274 vs 365-day avg #1,068; SWIFTVEST #471 vs #1,291 (Q4 lift); Criuage #2,693 vs #3,025. Prices flat \u00b15%.",
+  "new_listings_share": 0.1
+ },
+ "mid_competitor_daily_units": 33,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "No claims issues.",
+  "fda_class": "Not regulated. Flasks are food-contact: BPA-free TPU test report from factory.",
+  "ip_check": "Generic vest design; avoid copying SWIFTVEST/Salomon layouts. USPTO search not done."
+ },
+ "complaints": [
+  {
+   "issue": "Bounces when running",
+   "type": "defect",
+   "fixable": true,
+   "severity": 4,
+   "fix": "Dual adjustable chest straps + stretch side panels",
+   "manufacturable": "yes \u2014 standard on premium vests",
+   "sample_test": "5 km run with full flasks",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0F313TTNH#customerReviews"
+   ]
+  },
+  {
+   "issue": "Chafes at rib cage/shoulders; runs small",
+   "type": "defect",
+   "fixable": true,
+   "severity": 3,
+   "fix": "Bound edges, 3 sizes + size chart",
+   "manufacturable": "yes",
+   "sample_test": "Wear test 60 min",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DYJBYHTF#customerReviews"
+   ]
+  },
+  {
+   "issue": "Strap or zipper breaks",
+   "type": "defect",
+   "fixable": true,
+   "severity": 3,
+   "fix": "YKK zippers, bar-tack stitching",
+   "manufacturable": "ask cost",
+   "sample_test": "Zip 200\u00d7, pull strap 15 kg",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DYJBYHTF#customerReviews"
+   ]
+  }
+ ],
+ "improved_spec": [
+  "5 L vest + 2\u00d7 500 ml soft flasks",
+  "Dual chest straps, stretch panels",
+  "3 sizes",
+  "YKK zippers"
+ ],
+ "manufacturers": [
+  {
+   "name": "Xiamen Daysun Industrial Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601576075535.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 18,
+   "unit_price": 6.25,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "capability_evidence": "listing: running hydration vest 5 L"
+  },
+  {
+   "name": "Shenzhen Kingho Industrial Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601049477302.html",
+   "type": "Manufacturer (BSCI, per listing)",
+   "years": 5,
+   "unit_price": 7.5,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "capability_evidence": "listing: custom lightweight hydration vest, BSCI factory"
+  }
+ ],
+ "costs": {
+  "sell_price": 37.46,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0DYJBYHTF",
+  "fba_fee": 5.06,
+  "fba_fee_source": "Keepa pick&pack (Zelvot 360 g)",
+  "freight_per_unit": 0.6,
+  "packaging_per_unit": 0.5,
+  "package_cuft": 0.08
+ },
+ "brand_fit": {
+  "same_customer": false,
+  "same_use": false,
+  "separate_brand": true,
+  "note": "Sports/outdoor"
+ },
+ "risks": [
+  "SWIFTVEST holds ~45% of this niche (rule: 40%)",
+  "Only 1 seller in the $35\u201343 tier under 500 reviews (MOKURA, 352) \u2014 review barrier",
+  "Flasks add $1\u20131.5 if not included in factory price"
+ ],
+ "assumptions": "Factory price advertised (vest only \u2014 flasks may cost extra). Duty 40%. Freight $1.50/kg \u00d7 0.4 kg."
+}
