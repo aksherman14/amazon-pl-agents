@@ -1,8 +1,8 @@
 {
   "id": "inguinal-hernia-belt",
-  "name": "Inguinal hernia belt — 2 removable compression pads, padded leg straps, industrial hook-and-loop",
-  "category": "Health & Household › Hip & Waist Supports",
-  "summary": "14K units/mo, very fragmented (no brand >15%), prices tightly clustered $22.99–34.95. 4 newcomers under 300 reviews already sell 500–1,000/mo. Every top listing gets the same complaints: velcro wears out within months and the leg straps shift.",
+  "name": "Inguinal hernia belt \u2014 2 removable compression pads, padded leg straps, industrial hook-and-loop",
+  "category": "Health & Household \u203a Hip & Waist Supports",
+  "summary": "14K units/mo, very fragmented (no brand >15%), prices tightly clustered $22.99\u201334.95. 4 newcomers under 300 reviews already sell 500\u20131,000/mo. Every top listing gets the same complaints: velcro wears out within months and the leg straps shift.",
   "amazon": {
     "search_url": "https://www.amazon.com/s?k=inguinal+hernia+belt",
     "amazon_sells": false,
@@ -127,7 +127,7 @@
     ]
   },
   "history": {
-    "bsr_summary": "Keepa Pro, Tenbon B09LH4HP3Z: Health & Household #21,520 now / #22,434 90d / #20,639 365d (flat all year); Hip & Waist Supports #15/#15/#12. Buy Box moves $25.29–29.99, no spikes. Category is non-seasonal.",
+    "bsr_summary": "Keepa Pro, Tenbon B09LH4HP3Z: Health & Household #21,520 now / #22,434 90d / #20,639 365d (flat all year); Hip & Waist Supports #15/#15/#12. Buy Box moves $25.29\u201329.99, no spikes. Category is non-seasonal.",
     "new_listings_share": 0.3
   },
   "restrictions": {
@@ -138,7 +138,7 @@
     "halal_ok": true,
     "hazmat": false,
     "patent_risk": "low",
-    "notes": "Hernia support belt = FDA Class I (exempt) truss; listing must say 'support', no treatment claims. Some medical-device subcategories can ask for approval — confirm in Seller Central before ordering."
+    "notes": "Hernia support belt = FDA Class I (exempt) truss; listing must say 'support', no treatment claims. Some medical-device subcategories can ask for approval \u2014 confirm in Seller Central before ordering."
   },
   "complaints": [
     {
@@ -146,7 +146,7 @@
       "share": 0.1,
       "severity": 4,
       "fixable": true,
-      "fix": "Industrial-grade hook-and-loop, 2× wider closure area, bar-tack stitching",
+      "fix": "Industrial-grade hook-and-loop, 2\u00d7 wider closure area, bar-tack stitching",
       "competitor_fixed": false,
       "evidence_urls": [
         "https://www.amazon.com/dp/B09LH4HP3Z#customerReviews",
@@ -166,11 +166,11 @@
       ]
     },
     {
-      "issue": "Sizing — runs too large / mixed fit",
+      "issue": "Sizing \u2014 runs too large / mixed fit",
       "share": 0.06,
       "severity": 3,
       "fixable": true,
-      "fix": "Two sizes (S–L, XL–3XL) with hip measurement chart on main image",
+      "fix": "Two sizes (S\u2013L, XL\u20133XL) with hip measurement chart on main image",
       "competitor_fixed": false,
       "evidence_urls": [
         "https://www.amazon.com/dp/B0C4FVZCYS#customerReviews",
@@ -192,7 +192,7 @@
         "unit_cost": 0.3
       }
     ],
-    "notes": "Included — cost added below.",
+    "notes": "Included \u2014 cost added below.",
     "included": true
   },
   "manufacturers": [
@@ -227,16 +227,23 @@
       "moq": 300,
       "trade_assurance": true,
       "country": "CN",
-      "notes": "Custom adult inguinal hernia belt $3.75 / $3.55 / $2.95; +$0.50 upgrade. Also Hebei Zeyong Technology (7y) $2.30–2.50"
+      "notes": "Custom adult inguinal hernia belt $3.75 / $3.55 / $2.95; +$0.50 upgrade. Also Hebei Zeyong Technology (7y) $2.30\u20132.50"
     }
   ],
   "costs": {
     "sell_price": 22.99,
     "fba_fee": 4.2,
-    "fba_fee_source": "2026 table, large standard 8–12 oz + 3.5% fuel (competitors 3.5–8.4 oz)",
+    "fba_fee_source": "2026 table, large standard 8\u201312 oz + 3.5% fuel (competitors 3.5\u20138.4 oz)",
     "freight_per_unit": 0.3,
     "packaging_per_unit": 0.5
   },
   "mid_competitor_daily_units": 23,
-  "assumptions": "Price basis $22.99 = cheapest comparable sellers (2 newcomers at $22.99 doing 500–700/mo); most of the niche sits at $26–29, so there is room to price up after reviews. 40% China duty; $0.30 sea freight; FBA $4.20; ads 8% (15% launch shown separately); 3% returns. Factory price includes est. upgrade — confirm by RFQ + samples."
+  "assumptions": "Price basis $22.99 = cheapest comparable sellers (2 newcomers at $22.99 doing 500\u2013700/mo); most of the niche sits at $26\u201329, so there is room to price up after reviews. 40% China duty; $0.30 sea freight; FBA $4.20; ads 8% (15% launch shown separately); 3% returns. Factory price includes est. upgrade \u2014 confirm by RFQ + samples.",
+  "evaluation": {
+    "verdict": "GO",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering"
+    ]
+  }
 }
