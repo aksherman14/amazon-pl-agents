@@ -1,0 +1,937 @@
+{
+ "categories": {
+  "1055398": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 1055398,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Home & Kitchen",
+   "parent": null,
+   "root": 1055398,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "1064954": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 1064954,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Office Products",
+   "parent": null,
+   "root": 1064954,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "11091801": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 11091801,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Musical Instruments",
+   "parent": null,
+   "root": 11091801,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "15684181": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 15684181,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Automotive",
+   "parent": null,
+   "root": 15684181,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "16310091": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 16310091,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Industrial & Scientific",
+   "parent": null,
+   "root": 16310091,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "165793011": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 165793011,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Toys & Games",
+   "parent": null,
+   "root": 165793011,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "165796011": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 165796011,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Baby",
+   "parent": null,
+   "root": 165796011,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "172282": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 172282,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Electronics",
+   "parent": null,
+   "root": 172282,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "228013": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 228013,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Tools & Home Improvement",
+   "parent": null,
+   "root": 228013,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "2617941011": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 2617941011,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Arts, Crafts & Sewing",
+   "parent": null,
+   "root": 2617941011,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "2619533011": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 2619533011,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Pet Supplies",
+   "parent": null,
+   "root": 2619533011,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "2972638011": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 2972638011,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Patio, Lawn & Garden",
+   "parent": null,
+   "root": 2972638011,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "3375251": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 3375251,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Sports & Outdoors",
+   "parent": null,
+   "root": 3375251,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "3760901": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 3760901,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Health & Household",
+   "parent": null,
+   "root": 3760901,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  },
+  "3760911": {
+   "asins_checked": 0,
+   "asins_discovered": 0,
+   "errors": [],
+   "id": 3760911,
+   "last_checkpoint": null,
+   "limitations": [],
+   "name": "Beauty & Personal Care",
+   "parent": null,
+   "root": 3760911,
+   "sales_discovery": {
+    "asins": 0,
+    "note": "rank > 10,000 but est. sales \u2265 watch threshold",
+    "page": 0,
+    "status": "not started"
+   },
+   "segments": {
+    "1-100": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "1001-2500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "101-500": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "2501-5000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "5001-10000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    },
+    "501-1000": {
+     "asins": 0,
+     "errors": [],
+     "page": 0,
+     "pages_total": null,
+     "status": "not started"
+    }
+   },
+   "status": "not started"
+  }
+ },
+ "created": "2026-11-16T03:51Z",
+ "runs": [],
+ "version": 1
+}
