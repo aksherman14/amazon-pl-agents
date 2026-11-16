@@ -55,7 +55,8 @@ function __swCode() {
   function addNiche(s, c, rootName) {
     const n = s.niches[c.lf] || (s.niches[c.lf] = {lf: c.lf, ln: c.ln, root: rootName, path: c.path.split(" > ").slice(-3).join(" > "), items: []});
     const parentKey = c.p || c.a;
-    if (n.items.some(x => (x.p || x.a) === parentKey)) return;   // parent counted once (avoid double counting)
+    const ex = n.items.find(x => (x.p || x.a) === parentKey);
+    if (ex) { if (ex.fba == null) Object.assign(ex, {r: c.r, s365: c.s365, fba: c.fba, w: c.w}); return; }   // parent counted once (avoid double counting)
     n.items.push({a: c.a, p: c.p, b: c.b, u: c.u, pr: c.pr, rv: c.rv, ls: c.ls, t: c.t, r: c.r, s365: c.s365, fba: c.fba, w: c.w}); if (n.items.length > 40) { n.items.sort((x, y) => y.u - x.u); n.items.length = 40; }
   }
   async function collect(t, s) {
