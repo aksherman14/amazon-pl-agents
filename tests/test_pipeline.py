@@ -148,3 +148,14 @@ def test_wholesale_only_actionable_sent():
     assert worth_sending(evaluate_wholesale(p), p)[0]                # likely approval + authorised source
     p["access"] = {"approval_likelihood": "medium"}
     assert not worth_sending(evaluate_wholesale(p), p)[0]
+
+
+def test_stability_scope_proof_only():
+    import json, copy
+    from pl.gates import evaluate
+    p = json.load(open("research/reports/copper-water-bottle.json"))
+    ev = evaluate(p)
+    assert not any("BIFFELY" in f for f in ev["fails"]) and any("BIFFELY" in w for w in ev["warnings"])
+    q = copy.deepcopy(p)
+    q["amazon"]["top_listings"][0]["keepa"] = {"now": 49.95, "avg90": 49.95, "avg180": 39.0, "drops_per_month": 0.2}
+    assert any("LIVINGNISH" in f for f in evaluate(q)["fails"])

@@ -62,3 +62,5 @@ Use only the tabs Ali keeps in the Claude tab group: Amazon, Alibaba, Keepa. Nev
 No change to code, thresholds, rules, prompts or schedules without Ali's explicit approval in chat.
 The auditor (agents/20_auditor.md, tools/audit.py) proposes; Ali approves by number. Run it at the end of every session.
 Wholesale: always check the brand's own website first (agent 18); rank leads by approval likelihood (agent 19).
+
+- (Ali approved 2026-11-16) Price-stability fails a product only when the price-basis (proof) listing moves; other competitors' moves are warnings.

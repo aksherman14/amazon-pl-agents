@@ -84,11 +84,17 @@ def evaluate(p: dict) -> dict:
     if h.get("price"):
         stab = stability_check(h["price"], h.get("bsr"), h.get("sellers"), h.get("monthly_units"))
     else:  # Keepa free tier: per-competitor price stats
-        stab = {"metrics": {}, "flags": [], "stable": True}
+        stab = {"metrics": {}, "flags": [], "stable": True, "other_flags": []}
+        proof_asin = costs.get("price_proof_asin") if costs.get("price_basis") == "proven_listing" else None
         for t in tops:
             if t.get("keepa"):
                 s = check_summary(t["keepa"])
-                stab["flags"] += [f"{t.get('brand')}: {f}" for f in s["flags"]]
+                # Ali 2026-11-16: only the listing our price is based on can fail the product;
+                # other competitors' price moves are warnings.
+                if proof_asin and t.get("asin") != proof_asin:
+                    stab["other_flags"] += [f"{t.get('brand')}: {f}" for f in s["flags"]]
+                else:
+                    stab["flags"] += [f"{t.get('brand')}: {f}" for f in s["flags"]]
                 if t is tops[0] or not stab["metrics"]:
                     stab["metrics"] = s["metrics"]
         if not any(t.get("keepa") for t in tops):
@@ -101,6 +107,7 @@ def evaluate(p: dict) -> dict:
         fails.append(f"{h['new_listings_share']:.0%} of top listings launched in last 6 months — crowding fast")
     for f in stab["flags"]:
         (warns if f.startswith("Seasonal") else fails).append(f)
+    warns += [f"Competitor price move (not our price basis): {f}" for f in stab.get("other_flags", [])]
     # Price basis = LOWEST price among comparable sellers doing >=300/mo (Ali's rule),
     # and never above their 180-day averages.
     comps = [t for t in tops if t.get("comparable", True) and (t.get("monthly_units") or 0) >= 300 and t.get("price")]
