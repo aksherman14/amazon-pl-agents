@@ -1,0 +1,239 @@
+{
+  "id": "beeswax-bread-bags",
+  "concept": "beeswax bread bag",
+  "root_id": 1055398,
+  "share_anyway": true,
+  "name": "Beeswax bread bags, 2-pack XL with zipper \u2014 for sourdough loaves",
+  "category": "Home & Kitchen \u203a Food Storage \u203a Reusable Bags",
+  "customer": "Home sourdough bakers (2025\u201326 trend), eco-minded kitchens; gift buyers",
+  "summary": "A 2025\u201326 trend: 10+ brands launched in the last 18 months, most at 600\u20131,000/mo with 50\u2013600 reviews at $22\u201327 (honiitaa, ZTGHFMY, fufeisi, BYTTME, Augine, AONGAN). But AZLTC sells ~8,000/mo at $16.89 \u2014 a cheap tier pulling prices down. Light (300\u2013430 g), FBA $4.6\u20135.1.",
+  "differentiation": "XL size that fits a 1 kg boule, reinforced zipper, organic cotton + food-grade beeswax/jojoba coating, and a bread-keeping guide \u2014 reviews praise size and freshness, so compete on premium finish and gift box.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=beeswax+bread+bag",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Kitchen & Dining",
+      "rank": 7628,
+      "source": "Amazon B0FHH693Z4",
+      "date": "2026-11-16"
+    },
+    "top_listings": [
+      {
+        "asin": "B0FHH693Z4",
+        "parent_asin": "B0GLNLBLPP",
+        "url": "https://www.amazon.com/dp/B0FHH693Z4",
+        "brand": "honiitaa",
+        "price": 25.99,
+        "reviews": 389,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2025-07",
+        "is_private_label": true,
+        "keepa": {
+          "now": 25.99,
+          "avg90": 27.39,
+          "avg180": 27.94,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0H2DRH1JH",
+        "url": "https://www.amazon.com/dp/B0H2DRH1JH",
+        "brand": "ZTGHFMY",
+        "price": 24.99,
+        "reviews": 68,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026-05",
+        "is_private_label": true,
+        "keepa": {
+          "now": 24.99,
+          "avg90": 24.57,
+          "avg180": 24.68,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0F7X458QQ",
+        "parent_asin": "B0H5WLYTDB",
+        "url": "https://www.amazon.com/dp/B0F7X458QQ",
+        "brand": "fufeisi",
+        "price": 23.99,
+        "reviews": 594,
+        "monthly_units": 800,
+        "units_scope": "asin",
+        "listed_since": "2025-06",
+        "is_private_label": true,
+        "keepa": {
+          "now": 23.99,
+          "avg90": 23.83,
+          "avg180": 25.31,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0FSFLVTJR",
+        "parent_asin": "B0FY5PJVC2",
+        "url": "https://www.amazon.com/dp/B0FSFLVTJR",
+        "brand": "BYTTME",
+        "price": 23.99,
+        "reviews": 254,
+        "monthly_units": 700,
+        "units_scope": "asin",
+        "listed_since": "2025-09",
+        "is_private_label": true,
+        "keepa": {
+          "now": 23.99,
+          "avg90": 23.8,
+          "avg180": 24.23,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0HF37TWTY",
+        "parent_asin": "B0HNTFBMSZ",
+        "url": "https://www.amazon.com/dp/B0HF37TWTY",
+        "brand": "Augine",
+        "price": 25.99,
+        "reviews": 95,
+        "monthly_units": 700,
+        "units_scope": "asin",
+        "listed_since": "2026-09",
+        "is_private_label": true,
+        "keepa": {
+          "now": 25.99,
+          "avg90": 24.1,
+          "avg180": 24.1,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0H6WQNLQT",
+        "parent_asin": "B0HDJ45Z9Y",
+        "url": "https://www.amazon.com/dp/B0H6WQNLQT",
+        "brand": "AONGAN",
+        "price": 22.99,
+        "reviews": 246,
+        "monthly_units": 600,
+        "units_scope": "asin",
+        "listed_since": "2026-06",
+        "is_private_label": true,
+        "keepa": {
+          "now": 22.99,
+          "avg90": 23.37,
+          "avg180": 23.31,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0F1CQLJS5",
+        "parent_asin": "B0GTZ5QP23",
+        "url": "https://www.amazon.com/dp/B0F1CQLJS5",
+        "brand": "AZLTC",
+        "price": 16.89,
+        "reviews": 1428,
+        "monthly_units": 8000,
+        "units_scope": "parent",
+        "listed_since": "2025-05",
+        "is_private_label": true,
+        "comparable": false,
+        "keepa": {
+          "now": 16.89,
+          "avg90": 15.83,
+          "avg180": 15.98,
+          "drops_per_month": 1
+        }
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa: most listings launched 2025\u201326 and still ramping (ranks 1.1\u201314\u00d7 better than their 365-day average) \u2014 trend + Q4 baking season.",
+    "new_listings_share": 0.3
+  },
+  "mid_competitor_daily_units": 25,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "Avoid 'antibacterial' claims (pesticide rules).",
+    "fda_class": "Food-contact: food-grade beeswax/jojoba; get test report.",
+    "ip_check": "Generic; Bee's Wrap is a brand \u2014 don't use the name. USPTO search not done."
+  },
+  "complaints": [
+    {
+      "issue": "No strong recurring complaint \u2014 buyers want bigger size and better zipper",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "XL size + reinforced zipper + gift box",
+      "manufacturable": "yes",
+      "sample_test": "Fits 1 kg boule; zipper 200 cycles",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FHH693Z4#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Henan Tangxia Technology Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601746095563.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 9,
+      "unit_price": 5.82,
+      "price_type": "advertised",
+      "moq": 500,
+      "country": "CN",
+      "notes": "$2.77\u20132.91 per bag \u2192 2-pack \u2248 $5.6\u20135.8"
+    },
+    {
+      "name": "Dongguan Heyi Packing Industrial Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601466312478.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 8,
+      "unit_price": 8.6,
+      "price_type": "advertised",
+      "moq": 500,
+      "country": "CN",
+      "notes": "$4.0\u20134.3 per bag"
+    }
+  ],
+  "costs": {
+    "sell_price": 25.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0FHH693Z4",
+    "fba_fee": 4.64,
+    "fba_fee_source": "Keepa pick&pack (honiitaa 320 g)",
+    "freight_per_unit": 0.5,
+    "packaging_per_unit": 0.5,
+    "package_cuft": 0.05
+  },
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": true,
+    "note": "Kitchen/eco"
+  },
+  "risks": [
+    "AZLTC sells ~8,000/mo at $16.89 \u2014 strong pull toward a cheap tier",
+    "Trend product; most demand is from 2025\u201326 launches",
+    "Margin depends on a quote under ~$2/bag"
+  ],
+  "assumptions": "Factory price advertised. Duty 40%. Freight $1.50/kg \u00d7 0.35 kg.",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "AZLTC holds 62% of niche sales",
+    "fails": [
+      "AZLTC holds 62% of niche sales",
+      "Net margin 19% < 30%",
+      "ROI 55% < 80%"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $22.99: net $2.80 (12%)"
+    ]
+  }
+}
