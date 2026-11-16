@@ -1,0 +1,31 @@
+{
+ "id": "hooded-travel-pillow", "concept": "hooded travel neck pillow", "root_id": 1055398, "share_anyway": true,
+ "name": "Hooded memory-foam travel neck pillow — light-blocking hood, adjustable chin strap, roll-up case",
+ "category": "Home & Kitchen › Travel Pillows",
+ "customer": "Frequent flyers and long-haul travellers; $39–40 tier",
+ "summary": "A 'hooded' sub-niche at $39–40: ComfyNap (Nov 2025, 309 reviews) ~1,000/mo, LOEXAIR Hooded Pro (Dec 2025, 383 reviews) ~700/mo, FlyHugz ~600/mo. Buyers like the hood blocking cabin light; complaints are weak support and a hood that is too big.",
+ "differentiation": "Adjustable hood drawstring (fixes 'hood too big'), firmer contoured memory foam with a chin strap for support, compression roll-up case.",
+ "amazon": {"search_url": "https://www.amazon.com/s?k=hooded+travel+pillow", "amazon_sells": false, "amazon_retail": false,
+  "main_rank": {"category": "Home & Kitchen", "rank": 16562, "source": "Amazon B0G5QQ64K1", "date": "2026-11-16"},
+  "top_listings": [
+   {"asin": "B0FZLV4SHQ", "url": "https://www.amazon.com/dp/B0FZLV4SHQ", "brand": "ComfyNap", "price": 39.97, "reviews": 309, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2025-11", "is_private_label": true},
+   {"asin": "B0G5QQ64K1", "url": "https://www.amazon.com/dp/B0G5QQ64K1", "brand": "LOEXAIR", "price": 39.99, "reviews": 383, "monthly_units": 700, "units_scope": "asin", "listed_since": "2025-12", "is_private_label": true},
+   {"asin": "B0D9PG1497", "url": "https://www.amazon.com/dp/B0D9PG1497", "brand": "FlyHugz", "price": 39.0, "reviews": 3161, "monthly_units": 600, "units_scope": "asin", "listed_since": "2024-07", "is_private_label": true}
+  ]},
+ "history": {"bsr_summary": "Keepa price history for this sub-niche not pulled (quota floor) — prices observed at $39–40 on Amazon today.", "new_listings_share": 0.3},
+ "mid_competitor_daily_units": 25,
+ "restrictions": {"can_list": null},
+ "compliance": {"halal_ok": true, "hazmat": false, "patent_risk": "low", "claims_check": "No 'orthopedic/medical' claims.", "fda_class": "Not regulated. Foam: CertiPUR-US or OEKO-TEX report.", "ip_check": "Hooded pillow design — check design patents (AirSlyng/Trtl are protected; this is different). Not done."},
+ "complaints": [
+  {"issue": "Not supportive enough for sleep", "type": "defect", "fixable": true, "severity": 3, "fix": "Firmer contoured foam + chin strap", "manufacturable": "yes", "sample_test": "2-hour seated sleep test", "evidence_urls": ["https://www.amazon.com/dp/B0FZLV4SHQ#customerReviews"]},
+  {"issue": "Hood too large", "type": "defect", "fixable": true, "severity": 2, "fix": "Drawstring-adjustable hood", "manufacturable": "yes", "sample_test": "Fit on 3 head sizes", "evidence_urls": ["https://www.amazon.com/dp/B0G5QQ64K1#customerReviews"]}
+ ],
+ "manufacturers": [
+  {"name": "Nantong Bulawo Home Textile Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601365045943.html", "type": "Manufacturer (per listing, unverified)", "years": 8, "unit_price": 7.0, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "custom memory foam travel pillows $2.6–8.0; hood version ≈ $7"},
+  {"name": "Hangzhou Surewal Technology Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601615615698.html", "type": "Manufacturer (per listing, unverified)", "years": 5, "unit_price": 4.76, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "travel neck pillow $3.61–4.76 (+hood cost unknown)"}
+ ],
+ "costs": {"sell_price": 39.97, "price_basis": "proven_listing", "price_proof_asin": "B0FZLV4SHQ", "fba_fee": 6.72, "fba_fee_source": "Keepa pick&pack (ComfyNap 771 g)", "freight_per_unit": 1.16, "packaging_per_unit": 0.5, "package_cuft": 0.25},
+ "brand_fit": {"same_customer": false, "same_use": false, "separate_brand": true, "note": "Travel brand"},
+ "risks": ["Only one hooded brand at ~1,000/mo — secondary tier", "Bulky (0.25 cu ft) — storage fees", "No Keepa price/rank history pulled for this sub-niche today"],
+ "assumptions": "Factory price advertised; hood version estimated $7. Duty 40%. Freight $1.50/kg × 0.77 kg."
+}
