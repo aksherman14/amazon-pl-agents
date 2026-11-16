@@ -31,3 +31,18 @@ coverage map records it as a limitation. Never claim full Amazon coverage.
 tier (need ≥2). For each, search Amazon for the competing set, then run agents 2–14 and pl/gates.py.
 
 No daily quota. Do not lower standards to produce messages.
+
+
+## v2 procedure (live since 2026-11-16) — use this, not the v1 loop above
+The browser tool returns only ~1 KB per call, so Stage A runs INSIDE Ali's Keepa tab:
+1. Keepa tab: paste `tools/keepa_sweep2.paste.js` with javascript_tool (Keepa's CSP blocks eval, so the code
+   must be pasted each time the tab reloads). It restores state from IndexedDB "swdb" and resumes.
+2. Poll `sw.status()` every ~10–15 min. If the page shows "Request failed - no connection (dropped)" or
+   `needReload` is true: `window.__swStop=true; location.reload()`, wait ~10 s, paste again.
+3. Results: `sw.niches(offset, n, onlyPass)` (≤1 KB per call — page through). Pass = ≥2 brands at 1,000+/mo
+   (or 500+ secondary), top brand ≤40%, ≥3 listings <500 reviews, ≥2 newcomer brands (≤18 mo, 300+/mo),
+   not seasonal, median FBA fee ≤22% of price. Supplements/OTC/oral care, alcohol/haram, big brands,
+   Amazon Retail and hazmat are screened out.
+4. Stage B on passing niches: Amazon tab (`eval(localStorage.pl_helpers)`, srch/det), Alibaba tab
+   (`eval(localStorage.ali2)`, aliIds/aliDet ≥2.5 s apart), then pl/gates.py → reports/queue.
+Measured limits: ~0.3–4.6 rows/s (Keepa throttles), drops every 15–60 min, quota ≈0.4%/100 rows (+5%/h).
