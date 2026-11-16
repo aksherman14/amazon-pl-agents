@@ -1,0 +1,183 @@
+{
+  "id": "umbilical-hernia-belt",
+  "name": "Umbilical hernia belt — 6\" compression band with pocketed navel pad",
+  "category": "Health & Household › Hip & Waist Supports",
+  "summary": "Sister SKU to #3 (inguinal belt) — same factory, same buyers. ~8K units/mo; BLITZU and ORTONYX hold $25.95–29.95 with flat prices all year. Common complaints: navel pad shifts off the hernia and the band rolls at the edges.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=umbilical+hernia+belt",
+    "amazon_sells": false,
+    "page1_similar_listings": 20,
+    "top_listings": [
+      {
+        "asin": "B0BDJG7HTH",
+        "url": "https://www.amazon.com/dp/B0BDJG7HTH",
+        "brand": "BLITZU",
+        "price": 28.95,
+        "reviews": 3400,
+        "monthly_units": 2700,
+        "is_private_label": true
+      },
+      {
+        "asin": "B07BW531MG",
+        "url": "https://www.amazon.com/dp/B07BW531MG",
+        "brand": "ORTONYX",
+        "price": 25.95,
+        "reviews": 8000,
+        "monthly_units": 1700,
+        "is_private_label": true,
+        "keepa": {
+          "now": 25.95,
+          "avg90": 27.4,
+          "avg180": 27.6,
+          "drops_per_month": 0.3
+        }
+      },
+      {
+        "asin": "B0DNF9PQJF",
+        "url": "https://www.amazon.com/dp/B0DNF9PQJF",
+        "brand": "(newcomer A)",
+        "price": 25.26,
+        "reviews": 495,
+        "monthly_units": 500,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0GCXZ33MJ",
+        "url": "https://www.amazon.com/dp/B0GCXZ33MJ",
+        "brand": "Abdomencare",
+        "price": 25.95,
+        "reviews": 287,
+        "monthly_units": 300,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0BCCW3KL3",
+        "url": "https://www.amazon.com/dp/B0BCCW3KL3",
+        "brand": "(private label)",
+        "price": 25.95,
+        "reviews": 1500,
+        "monthly_units": 200,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0GTYYKMZ1",
+        "url": "https://www.amazon.com/dp/B0GTYYKMZ1",
+        "brand": "BraceUP",
+        "price": 16.99,
+        "reviews": 102,
+        "monthly_units": 800,
+        "is_private_label": true
+      },
+      {
+        "asin": "B0CMQFSDLH",
+        "url": "https://www.amazon.com/dp/B0CMQFSDLH",
+        "brand": "Velpeau",
+        "price": 16.99,
+        "reviews": 334,
+        "monthly_units": 200,
+        "is_private_label": true
+      },
+      {
+        "asin": "B07RPJ7JYZ",
+        "url": "https://www.amazon.com/dp/B07RPJ7JYZ",
+        "brand": "(baby belt)",
+        "price": 13.97,
+        "reviews": 2700,
+        "monthly_units": 500,
+        "is_private_label": true,
+        "comparable": false
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa Pro, ORTONYX B07BW531MG: Health & Household #24,590 now / #25,945 90d / #24,073 365d — flat; Hip & Waist Supports #21/#20/#18; Buy Box $27.75 most of the quarter, now $25.95.",
+    "new_listings_share": 0.3
+  },
+  "restrictions": {
+    "can_list": null,
+    "note": "Seller Central inactive"
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "notes": "Class I exempt support belt; 'support' wording only. Some medical-support listings may ask for approval — check in Seller Central (same as #3)."
+  },
+  "complaints": [
+    {
+      "issue": "Navel pad slides off the hernia",
+      "share": 0.09,
+      "severity": 4,
+      "fixable": true,
+      "fix": "Pad sits in a sewn pocket with silicone grip back",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B07BW531MG#customerReviews",
+        "https://www.amazon.com/dp/B0BDJG7HTH#customerReviews"
+      ]
+    },
+    {
+      "issue": "Band rolls/folds at the top edge",
+      "share": 0.06,
+      "severity": 3,
+      "fixable": true,
+      "fix": "Vertical flexible stays + silicone edge strip",
+      "competitor_fixed": false,
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B07BW531MG#customerReviews"
+      ]
+    }
+  ],
+  "improved_spec": [
+    "6\" breathable compression band",
+    "Pocketed navel pad with silicone grip (2 pad sizes in box)",
+    "Anti-roll stays + silicone top edge",
+    "Sold next to the inguinal belt (#3) under one brand"
+  ],
+  "bundle": {
+    "items": [
+      {
+        "name": "Inguinal hernia belt (#3)",
+        "why": "same buyer group; cross-sell + shared factory order",
+        "unit_cost": 3.5
+      }
+    ],
+    "notes": "Can run alongside #3 under one brand. Base numbers are this belt alone.",
+    "included": false
+  },
+  "manufacturers": [
+    {
+      "name": "Hebei Osky Medical Instrument Limited",
+      "url": "https://www.alibaba.com/product-detail/_1601296856991.html",
+      "type": "Custom Manufacturer",
+      "years": 11,
+      "unit_price": 3.2,
+      "moq": 500,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Elastic umbilical belt with detachable navel pad $2.80 / $2.70 / $2.50; $3.20 = mid tier + est. $0.50 for pocketed silicone pad"
+    },
+    {
+      "name": "Dongguan Jiawei Sporting Goods Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601860244056.html",
+      "type": "Custom Manufacturer",
+      "years": 9,
+      "unit_price": 4.55,
+      "moq": 500,
+      "trade_assurance": true,
+      "country": "CN",
+      "notes": "Hernia belt / abdominal binder $5.65 / $5.35 / $4.55. Also Hebei Jiewo Medical (11y, $3.30–4.00) makes the same band — the factory for #3"
+    }
+  ],
+  "costs": {
+    "sell_price": 25.95,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B07BW531MG",
+    "fba_fee": 5.06,
+    "fba_fee_source": "Keepa Pick&Pack fee of ORTONYX (190 g, 24.8×17.3×4.8 cm)",
+    "freight_per_unit": 0.3,
+    "packaging_per_unit": 0.5
+  },
+  "mid_competitor_daily_units": 15,
+  "assumptions": "Price basis $25.95 = ORTONYX (flat all year, $27.75 most of the quarter); BLITZU holds $28.95. Watch: BraceUP/Velpeau sell at $16.99. Margin is thinner than #3, so best ordered together with #3 from Hebei Jiewo (shared PO, shared brand, cross-sell). FBA $5.06 (Keepa); 40% duty; ads 8% (15% launch separate); 3% returns."
+}
