@@ -7,7 +7,8 @@ from .stability import check as stability_check, check_summary
 
 def is_trader(m: dict) -> bool:
     name = (m.get("name") or "").lower()
-    return (m.get("type", "").lower() != "manufacturer"
+    t = m.get("type", "").lower()
+    return ("manufacturer" not in t or any(w in t for w in ("trading", "multispecialty", "check"))
             or any(w in name for w in C.TRADER_NAME_WORDS))
 
 
