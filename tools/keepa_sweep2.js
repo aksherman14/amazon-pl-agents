@@ -3,7 +3,7 @@
 // Keepa does the heavy filtering server-side; this engine scrolls the grid, screens every survivor,
 // groups them into niches (leaf category) and keeps state in localStorage so runs resume.
 // Start: sw.start(maxMinutes)   Poll: sw.status()   Results: sw.niches(offset, n)
-(() => {
+function __swCode() {
   const ROOTS = [[1055398,"Home & Kitchen"],[3760901,"Health & Household"],[3375251,"Sports & Outdoors"],
     [228013,"Tools & Home Improvement"],[2619533011,"Pet Supplies"],[3760911,"Beauty & Personal Care"],
     [15684181,"Automotive"],[1064954,"Office Products"],[2617941011,"Arts, Crafts & Sewing"],
@@ -16,8 +16,12 @@
   const BIG = new Set(["3m","amazon basics","amazonbasics","mueller","copper fit","dr. scholl's","futuro","ace","oxo","rubbermaid","cuisinart","kitchenaid","anker","apple","samsung","philips","braun","nike","adidas","under armour","lego","hasbro","mattel","l'oreal paris","loreal","neutrogena","cerave","olay","dove","gillette","colgate","crest","oral-b","purina","kong","black+decker","dewalt","milwaukee","stanley","bosch","makita","ryobi","craftsman","scotch","post-it","sharpie","bic","crayola","elmer's","hp","logitech","sony","lg","ninja","keurig","yeti","hydro flask","contigo","zojirushi","vitamix","dyson","shark","bissell","owala","simple modern","lodge","pyrex","ziploc","glad","clorox","lysol","bounty","charmin","tide","gain","method","mrs. meyer's","burt's bees","nivea","aveeno","vaseline","the ordinary","la roche-posay","revlon","maybelline","e.l.f.","schick","philips norelco","waterpik","fitbit","garmin","jbl","bose","beats","cricut","melissa & doug","fisher-price","pampers","huggies","graco","chicco","dr. brown's","philips avent","greenies","blue buffalo","weber","traeger","coleman","igloo","stanley 1913","energizer","duracell","amazon"]);
   const kTime = m => new Date((m + 21564000) * 60000);
   const LS = "sw2";
-  const load = () => { try { return JSON.parse(localStorage[LS]) } catch (e) { return null } };
-  const save = s => { localStorage[LS] = JSON.stringify(s) };
+  // keepa.com clears localStorage on reload → state lives in IndexedDB "swdb" (mirrored in window.__swState).
+  const idb = () => new Promise((ok, no) => { const r = indexedDB.open("swdb", 1); r.onupgradeneeded = () => r.result.createObjectStore("kv"); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const idbGet = async k => { const db = await idb(); return new Promise(ok => { const q = db.transaction("kv").objectStore("kv").get(k); q.onsuccess = () => ok(q.result); q.onerror = () => ok(null); }); };
+  const idbPut = async (k, v) => { const db = await idb(); return new Promise(ok => { const t = db.transaction("kv", "readwrite"); t.objectStore("kv").put(v, k); t.oncomplete = () => ok(true); t.onerror = () => { window.__swSaveErr = String(t.error); ok(false); }; }); };
+  const load = () => window.__swState || null;
+  const save = s => { window.__swState = s; idbPut(LS, JSON.stringify(s)); };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const grid = () => { const g = document.querySelector('.ag-root-wrapper')?.__agComponent; return g && (g.gridOptions?.api || g.gridApi || g.api) };
 
@@ -51,7 +55,7 @@
     const n = s.niches[c.lf] || (s.niches[c.lf] = {lf: c.lf, ln: c.ln, root: rootName, path: c.path.split(" > ").slice(-3).join(" > "), items: []});
     const parentKey = c.p || c.a;
     if (n.items.some(x => (x.p || x.a) === parentKey)) return;   // parent counted once (avoid double counting)
-    n.items.push({a: c.a, p: c.p, b: c.b, u: c.u, pr: c.pr, rv: c.rv, ls: c.ls, t: c.t});
+    n.items.push({a: c.a, p: c.p, b: c.b, u: c.u, pr: c.pr, rv: c.rv, ls: c.ls, t: c.t}); if (n.items.length > 40) { n.items.sort((x, y) => y.u - x.u); n.items.length = 40; }
   }
   async function collect(t, s) {
     location.hash = '#!finder/' + encodeURIComponent(JSON.stringify({f: filt(t), s: [{colId: "SALES_current", sort: "asc"}], t: "g", u: "METRIC"}));
@@ -75,7 +79,8 @@
     return {total, rows: [...got.values()]};
   }
   async function run(maxMin) {
-    const s = load() || fresh(); s.running = true; s.stopAt = Date.now() + maxMin * 60000; save(s);
+    if (!window.__swState) { const j = await idbGet(LS); window.__swState = j ? JSON.parse(j) : null; }
+    const s = load() || fresh(); s.running = true; s.needReload = false; s.stopAt = Date.now() + maxMin * 60000; save(s);
     while (s.i < s.queue.length && Date.now() < s.stopAt && !window.__swStop) {
       const t = s.queue[s.i]; const key = `${t.root}:${t.lo}-${t.hi}` + (t.plo != null ? `:$${t.plo}-${t.phi}` : "");
       try {
@@ -84,6 +89,10 @@
           for (const [a, b] of [[20, 25], [25, 30], [30, 40], [40, 60]]) s.queue.splice(s.i + 1, 0, {...t, plo: a, phi: b});
           s.limits.push(`${key}: Keepa shows max 10,000 rows → split by price`);
           s.seg[key] = {total, got: 0, split: true}; s.i++; save(s); continue;
+        }
+        if (/Request failed - no connection/.test(document.body.innerText) || rows.length < total * 0.97) {
+          s.needReload = true; s.log.push(`${key} partial ${rows.length}/${total} — Keepa connection dropped; reload tab and resume`);
+          save(s); break;   // segment NOT marked done → retried after reload
         }
         let c = 0;
         for (const d of rows) { s.cnt.rows++; const x = screen(d, s); if (!x) continue; c++; s.cnt.cand++; x.u >= 1000 ? s.cnt.main++ : s.cnt.watch++; addNiche(s, x, t.name); }
@@ -117,10 +126,15 @@
     start(maxMin = 50) { if ((load() || {}).running && window.__swRunning) return "already running"; window.__swStop = false; window.__swRunning = true; run(maxMin).finally(() => window.__swRunning = false); return "started"; },
     stop() { window.__swStop = true; return "stopping after current segment"; },
     reset() { save(fresh()); return "reset"; },
-    status() { const s = load(); if (!s) return "no state"; return JSON.stringify({i: s.i, of: s.queue.length, cur: s.queue[s.i] && `${s.queue[s.i].name} ${s.queue[s.i].lo}-${s.queue[s.i].hi}`, running: !!window.__swRunning, cnt: s.cnt, niches: Object.keys(s.niches).length, rej: s.rej, limits: s.limits.length, errs: s.log.length}); },
+    async restore() { const j = await idbGet(LS); window.__swState = j ? JSON.parse(j) : null; return window.__swState ? `restored i=${window.__swState.i}` : "no saved state"; },
+    status() { const s = load(); if (!s) return "no state"; const q = (document.body.innerText.match(/Quota\s*(\d+%)/) || [])[1]; return JSON.stringify({quota: q, needReload: !!s.needReload, i: s.i, of: s.queue.length, cur: s.queue[s.i] && `${s.queue[s.i].name} ${s.queue[s.i].lo}-${s.queue[s.i].hi}`, running: !!window.__swRunning, cnt: s.cnt, niches: Object.keys(s.niches).length, rej: s.rej, limits: s.limits.length, errs: s.log.length}); },
     niches(off = 0, n = 3, onlyPass = true) { const s = load(); const all = scoreNiches(s).filter(x => !onlyPass || x.pass); return JSON.stringify({count: all.length, items: all.slice(off, off + n)}); },
     segs() { const s = load(); return s.seg; },
     raw: load,
   };
   return "sw ready";
-})();
+}
+__swCode();
+(async () => { const db = await new Promise(ok => { const r = indexedDB.open("swdb", 1); r.onupgradeneeded = () => r.result.createObjectStore("kv"); r.onsuccess = () => ok(r.result); });
+  const t = db.transaction("kv", "readwrite"); t.objectStore("kv").put('(' + __swCode.toString() + ')()', "code"); })();
+// After a reload: (async()=>{const db=await new Promise(o=>{const r=indexedDB.open("swdb",1);r.onsuccess=()=>o(r.result)});const q=db.transaction("kv").objectStore("kv").get("code");q.onsuccess=()=>(0,eval)(q.result)})()
