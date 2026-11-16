@@ -98,3 +98,16 @@ def test_wholesale():
     assert evaluate_wholesale(p)["verdict"] == "REJECT"
     p["listing"]["fba_sellers"] = 6; p["access"] = {}
     assert evaluate_wholesale(p)["verdict"] == "WATCH"
+
+
+def test_wholesale_food():
+    from pl.wholesale import evaluate_wholesale
+    base = {"track": "wholesale", "brand": "B", "listing": {"buybox_avg90": 24.99, "fba_fee": 5, "monthly_units": 900,
+            "fba_sellers": 5, "amazon_buybox_share": 0, "price_swing_90d": 0.05},
+            "access": {"brand": "ungated", "category": "ungated"}}
+    ok = {**base, "name": "Raw honey 2 lb", "category": "Grocery & Gourmet Food › Honey",
+          "compliance": {"halal_ok": True, "shelf_life_days": 700}}
+    assert evaluate_wholesale(ok)["verdict"] == "CONTACT SUPPLIER"
+    assert evaluate_wholesale({**ok, "name": "Gummy bears (gelatin)"})["verdict"] == "REJECT"
+    assert evaluate_wholesale({**base, "name": "Sparkling water 24pk", "category": "Grocery › Beverages"})["verdict"] == "REJECT"
+    assert evaluate_wholesale({**ok, "compliance": {}})["verdict"] == "WATCH"

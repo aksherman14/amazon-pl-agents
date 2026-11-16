@@ -11,3 +11,13 @@ Find, on the Amazon/Keepa tabs (no new tabs):
   mid-size US brands with distributor networks.
 Report JSON: `"track": "wholesale"`, `brand`, `listing{asin,url,buybox_avg90,fba_fee,monthly_units,fba_sellers,
 amazon_buybox_share,price_swing_90d}`, `access{brand,category,checked_on}`, `supplier{name,url,unit_price,notes}`, `why`.
+
+## Food (Ali, 2026-11-15)
+Food IS allowed on the wholesale track (big opportunity); drinks are NOT (heavy), clothing NOT.
+- Halal: no pork/gelatin/alcohol/lard/vanilla extract etc. Set `compliance.halal_ok` (ingredients checked or
+  halal certificate) and `compliance.ingredients`. Unconfirmed → WATCH.
+- `compliance.shelf_life_days` (FBA needs ≥90 days left on arrival); `compliance.meltable` (FBA Oct 16–Apr 14 only).
+- Grocery is usually gated: approval needs a distributor invoice; note it, don't reject.
+- Good targets: honey, dates, spices, nuts/dried fruit, baking mixes, sauces, tea leaves, halal snacks — shelf-stable, light.
+- Telegram: food leads come as "🍯 WHOLESALE FOOD LEAD", other leads "🏪 WHOLESALE LEAD", each framed by bars,
+  plus their own "🏪 Wholesale scan" summary message, separate from the private-label summary.

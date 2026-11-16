@@ -91,5 +91,11 @@ WS_MIN_ROI = 0.30
 WS_PREP_INBOUND = 0.50          # $/unit prep + inbound placement
 WS_FREIGHT_US = 0.40            # $/unit distributor → FBA (US ground), estimate
 WS_RETURNS = 0.03
-WS_EXCLUDE_CATEGORIES = ("grocery", "food", "beverage", "clothing", "apparel", "wine", "beer", "spirits")
+# Food allowed for wholesale (Ali, 2026-11-15) — drinks excluded (heavy), clothing excluded.
+WS_EXCLUDE_CATEGORIES = ("beverage", "drink", "water", "juice", "soda", "coffee drinks", "clothing", "apparel",
+                         "wine", "beer", "spirits", "alcohol")
+WS_FOOD_WORDS = ("grocery", "gourmet", "food", "snack", "candy", "spice", "seasoning", "pantry", "baking", "honey",
+                 "nuts", "dried fruit", "sauce", "condiment", "tea", "coffee beans")
+WS_HARAM_WORDS = ("pork", "bacon", "ham", "lard", "gelatin", "wine", "rum", "liqueur", "beer", "alcohol", "vanilla extract")
+WS_FOOD_MIN_SHELF_DAYS = 90     # FBA needs ≥90 days of shelf life at arrival
 V_CONTACT = "CONTACT SUPPLIER"

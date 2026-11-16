@@ -1,4 +1,4 @@
-"""Agents 15–17: wholesale / brand-resale track.
+"""Agents 15–17 (food allowed — halal-checked; drinks and clothing excluded): wholesale / brand-resale track.
 15 Brand scout  — finds branded listings already shared by several resellers (proof the brand allows resale).
 16 Brand access — can Ali list this brand/category without approval? (Seller Central "Add a product"; until
                   the account is active this stays unknown.)
@@ -21,9 +21,25 @@ def evaluate_wholesale(p: dict) -> dict:
     L = p.get("listing", {})
     cat = (p.get("category") or "").lower()
     if any(w in cat for w in C.WS_EXCLUDE_CATEGORIES):
-        fails.append("Excluded category (food/drink/clothing)")
-    if (p.get("compliance") or {}).get("halal_ok") is False:
+        fails.append("Excluded category (drinks/clothing)")
+    comp = p.get("compliance") or {}
+    if comp.get("halal_ok") is False:
         fails.append("Not halal")
+    is_food = p.get("is_food") or any(w in cat for w in C.WS_FOOD_WORDS)
+    if is_food:
+        text = f"{p.get('name', '')} {comp.get('ingredients', '')}".lower()
+        bad = [w for w in C.WS_HARAM_WORDS if w in text]
+        if bad:
+            fails.append(f"Haram/doubtful ingredient: {', '.join(bad)}")
+        if comp.get("halal_ok") is not True:
+            watch.append("Halal not confirmed — check ingredients / halal certificate")
+        if comp.get("shelf_life_days") is None:
+            watch.append("Shelf life unknown (FBA needs 90+ days left on arrival)")
+        elif comp["shelf_life_days"] < C.WS_FOOD_MIN_SHELF_DAYS:
+            fails.append(f"Shelf life {comp['shelf_life_days']} days < 90 needed for FBA")
+        if comp.get("meltable"):
+            notes.append("Meltable: FBA accepts it only Oct 16 – Apr 14")
+        notes.append("Grocery usually needs category approval — distributor invoice + expiry-dated stock")
     sellers = L.get("fba_sellers")
     units = L.get("monthly_units") or 0
     if sellers is None:
@@ -60,7 +76,8 @@ def evaluate_wholesale(p: dict) -> dict:
         fails.append("Brand sells only direct / MAP-enforced, no distributors")
 
     price, fba = L.get("buybox_avg90") or L.get("price") or 0, L.get("fba_fee")
-    mb = max_buy_price(price, fba) if price and fba else None
+    ref = 0.08 if is_food and price <= 15 else C.REFERRAL_FEE  # grocery: 8% at $15 or less
+    mb = max_buy_price(price, fba, ref) if price and fba else None
     econ = None
     buy = (p.get("supplier") or {}).get("unit_price")
     if mb and buy:
@@ -73,5 +90,5 @@ def evaluate_wholesale(p: dict) -> dict:
     if not (p.get("supplier") or {}).get("name"):
         notes.append("Distributor not found yet — check brand's 'wholesale / become a retailer' page")
     verdict = C.V_REJECT if fails else (C.V_WATCH if watch else C.V_CONTACT)
-    return {"verdict": verdict, "fails": fails, "watch": watch, "notes": notes,
+    return {"verdict": verdict, "is_food": bool(is_food), "fails": fails, "watch": watch, "notes": notes,
             "per_seller": per_seller, "max_buy": mb, "econ": econ}

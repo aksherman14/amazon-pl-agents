@@ -193,7 +193,9 @@ def _fail(msg: str):
 def format_wholesale(p: dict, ev: dict) -> list[str]:
     icon = {C.V_CONTACT: "🔵", C.V_WATCH: "🟡"}.get(ev["verdict"], "🔴")
     Ls, acc, sup = p.get("listing", {}), p.get("access", {}), p.get("supplier") or {}
-    L = [f"{icon} <b>WHOLESALE · {e(ev['verdict'])}</b>",
+    kind = "🍯 WHOLESALE FOOD LEAD" if ev.get("is_food") else "🏪 WHOLESALE LEAD"
+    L = ["━━━━━━━━━━━━━━━━━━", f"<b>{kind}</b> — resell an existing brand", "━━━━━━━━━━━━━━━━━━",
+         f"{icon} <b>{e(ev['verdict'])}</b>",
          f"<b>{e(p.get('brand', ''))} — {e(p['name'])}</b>", f"<i>{e(p.get('category', ''))}</i>"]
     if ev["watch"]:
         L.append(f"\n<b>Check first:</b> {e('; '.join(ev['watch']))}")
@@ -222,4 +224,12 @@ def format_wholesale(p: dict, ev: dict) -> list[str]:
         L.append(f"• {e(n)}")
     if p.get("why"):
         L.append(f"\n{e(p['why'])}")
+    L.append("━━━━━━━━━━━━━━━━━━")
     return _chunk("\n".join(L))
+
+
+def format_wholesale_summary(leads: list[tuple[str, str]], rejected: list[tuple[str, list[str]]]) -> str:
+    L = ["<b>🏪 Wholesale scan:</b> " + f"{len(leads)} leads · {len(rejected)} rejected"]
+    L += [f"{'🔵' if v == C.V_CONTACT else '🟡'} {e(n)}" for n, v in leads]
+    L += [f"✗ {e(n)} — {e(f[0])}" for n, f in rejected[:10]]
+    return "\n".join(L)[:LIMIT]
