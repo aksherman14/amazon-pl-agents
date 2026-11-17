@@ -1,0 +1,31 @@
+{
+ "id": "led-motion-security-light", "concept": "LED motion sensor security flood light hardwired", "root_id": 228013, "share_anyway": true,
+ "name": "LED motion-sensor security light — 3 adjustable heads, hardwired, dusk-to-dawn, ETL listed",
+ "category": "Tools & Home Improvement › Lighting › Outdoor › Flood & Security Lights",
+ "customer": "Homeowners lighting driveways, yards and garage doors",
+ "summary": "Big year-round niche: CLAONER ~8,500/mo at $24.99, LUTEC ~4,000/mo at $44–49, LYWALT ~3,500/mo at $26–35, WdtPro (launched May 2025) ~2,000/mo at $29.89, Onforu ~2,000/mo at $39.99, ShineSeed (launched May 2026) ~1,000/mo at $36.99 with only 250 reviews. GE is in it too.",
+ "differentiation": "Sealed housing (Onforu reviews: water gets inside, stops working), longer warranty, easy-mount box plate included (ShineSeed buyers praise this).",
+ "amazon": {"search_url": "https://www.amazon.com/s?k=led+security+light+motion+sensor+outdoor", "amazon_sells": false, "amazon_retail": false,
+  "main_rank": {"category": "Tools & Home Improvement", "rank": 804, "source": "Keepa B0DZT4HWM1", "date": "2026-11-17"},
+  "top_listings": [
+   {"asin": "B0DSH2VMKM", "parent_asin": "B0F29B5BBK", "url": "https://www.amazon.com/dp/B0DSH2VMKM", "brand": "CLAONER", "price": 24.99, "reviews": 3683, "monthly_units": 5500, "units_scope": "parent", "listed_since": "2025-01", "is_private_label": true, "keepa": {"now": 24.99, "avg90": 24.29, "avg180": 25.05, "drops_per_month": 1}},
+   {"asin": "B0CFV2RYC1", "parent_asin": "B0HQ64J667", "url": "https://www.amazon.com/dp/B0CFV2RYC1", "brand": "LYWALT", "price": 34.98, "reviews": 7403, "monthly_units": 3500, "units_scope": "parent", "listed_since": "2023-08", "is_private_label": true, "keepa": {"now": 34.98, "avg90": 32.0, "avg180": 31.21, "drops_per_month": 1}},
+   {"asin": "B0DZT4HWM1", "parent_asin": "", "url": "https://www.amazon.com/dp/B0DZT4HWM1", "brand": "WdtPro", "price": 29.89, "reviews": 1510, "monthly_units": 2000, "units_scope": "asin", "listed_since": "2025-05", "is_private_label": true, "keepa": {"now": 29.89, "avg90": 29.31, "avg180": 28.74, "drops_per_month": 0.5}},
+   {"asin": "B0BBV7GFPL", "parent_asin": "B0BQ21J522", "url": "https://www.amazon.com/dp/B0BBV7GFPL", "brand": "LUTEC", "price": 45.35, "reviews": 2130, "monthly_units": 4000, "units_scope": "two parents", "listed_since": "2022-09", "is_private_label": true, "keepa": {"now": 45.35, "avg90": 41.24, "avg180": 41.69, "drops_per_month": 1}},
+   {"asin": "B07S6LGQC9", "parent_asin": "", "url": "https://www.amazon.com/dp/B07S6LGQC9", "brand": "Onforu", "price": 39.99, "reviews": 5800, "monthly_units": 2000, "units_scope": "asin", "listed_since": "2019-05", "is_private_label": true, "keepa": {"now": 39.99, "avg90": 34.99, "avg180": 35.5, "drops_per_month": 1}},
+   {"asin": "B0GSFKCKXK", "parent_asin": "", "url": "https://www.amazon.com/dp/B0GSFKCKXK", "brand": "ShineSeed", "price": 36.99, "reviews": 250, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2026-05", "is_private_label": true, "keepa": {"now": 36.99, "avg90": 36.99, "avg180": 36.99, "drops_per_month": 0}}
+  ]},
+ "history": {"bsr_summary": "Keepa: WdtPro #804 vs 365-day #7,431 (rising fast); CLAONER #920 vs #1,442; LYWALT #1,569 vs #1,558 — year-round, slight Q4 lift (dark evenings).", "new_listings_share": 0.3},
+ "mid_competitor_daily_units": 70,
+ "restrictions": {"can_list": null},
+ "compliance": {"halal_ok": true, "hazmat": false, "patent_risk": "low", "claims_check": "None.", "fda_class": "Not FDA. Hardwired 120V: ETL/UL listing + FCC Part 15 required; IP65 rating.", "ip_check": "Generic 3-head design; check LUTEC/ShineSeed design patents. Not done."},
+ "complaints": [{"issue": "Water gets inside housing, light stops working (Onforu)", "type": "defect", "fixable": true, "severity": 3, "fix": "Sealed IP65 housing + gasket, 3-year warranty", "manufacturable": "yes — spec IP65, ask for test report", "sample_test": "Hose-down test 10 min, then run 48 h", "evidence_urls": ["https://www.amazon.com/dp/B07S6LGQC9#customerReviews"]}],
+ "manufacturers": [
+  {"name": "Yuyao Hangjia Electronics Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1600993103121.html", "type": "Manufacturer (per listing, unverified)", "years": 20, "unit_price": 11.2, "price_type": "advertised", "moq": 500, "country": "CN", "notes": "motion sensor outdoor lights $9.50–11.20; many security/solar lines"},
+  {"name": "Zhongshan Xiuben Lighting Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_60604141003.html", "type": "Manufacturer (per listing, unverified)", "years": 14, "unit_price": null, "price_type": "unknown", "moq": null, "country": "CN", "notes": "50 W motion-sensor outdoor light; listed price looks like a carton price — ask"}
+ ],
+ "costs": {"sell_price": 29.31, "price_basis": "proven_listing", "price_proof_asin": "B0DZT4HWM1", "fba_fee": 6.83, "fba_fee_source": "Keepa pick&pack WdtPro (1,089 g)", "unit_cost": 11.2, "freight_per_unit": 1.7, "packaging_per_unit": 0.5, "package_cuft": 0.15},
+ "brand_fit": {"same_customer": false, "same_use": false, "separate_brand": true, "note": "Home/outdoor brand"},
+ "risks": ["ETL/UL listing costs time and money (hardwired 120V)", "Strong incumbents with 2,000–7,000 reviews; only ShineSeed under 500", "CLAONER at $24.99 sets a low price floor"],
+ "assumptions": "Sell at $29.31 (WdtPro avg90). Factory $11.20 advertised (needs ETL version quote). Duty 40%. Freight ~$1.70/unit (1.1 kg)."
+}

@@ -1,0 +1,177 @@
+{
+ "id": "acacia-utensil-holder",
+ "concept": "acacia wood rotating utensil holder crock",
+ "root_id": 1055398,
+ "share_anyway": true,
+ "name": "Acacia wood utensil holder \u2014 360\u00b0 rotating, divided, removable drip tray",
+ "category": "Home & Kitchen \u203a Kitchen Utensils \u203a Utensil Crocks",
+ "customer": "Home cooks wanting a tidy, good-looking counter",
+ "summary": "Utensil crocks: gorsent acacia rotating holder ~2,000/mo at $20.99 (1,357 reviews); carrotez ~1,000/mo at $23.99 (764); Renawe wood holder ~1,000/mo at $19.88 with 406 reviews; LE TAUCI ceramic set ~1,000/mo; new sellers with few reviews (Upliftjoys 28 at $34.98, Generic 9, pinata 181) still reach 500\u2013800/mo. Top brand ~31% share.",
+ "differentiation": "Divided compartments + removable drip tray (wood stays dry, no mould) \u2014 gorsent buyers praise smooth spin and sturdiness; keep those, add the tray.",
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=acacia+wood+utensil+holder+rotating",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Kitchen & Dining",
+   "rank": 2176,
+   "source": "Amazon B0D8GN8FSJ",
+   "date": "2026-11-17"
+  },
+  "top_listings": [
+   {
+    "asin": "B0D8GN8FSJ",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0D8GN8FSJ",
+    "brand": "gorsent",
+    "price": 20.99,
+    "reviews": 1357,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2024-06",
+    "is_private_label": true,
+    "keepa": {
+     "now": 20.99,
+     "avg90": 20.99,
+     "avg180": 20.99,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0DQXSYDMM",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DQXSYDMM",
+    "brand": "carrotez",
+    "price": 23.99,
+    "reviews": 764,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2024-12",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0DY7WR82P",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DY7WR82P",
+    "brand": "Renawe",
+    "price": 19.88,
+    "reviews": 406,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025-03",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0C7LNY55Z",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0C7LNY55Z",
+    "brand": "LIBODOUR",
+    "price": 22.55,
+    "reviews": 2063,
+    "monthly_units": 600,
+    "units_scope": "asin",
+    "listed_since": "2023-08",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HDDB5TSS",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HDDB5TSS",
+    "brand": "Upliftjoys",
+    "price": 34.98,
+    "reviews": 28,
+    "monthly_units": 600,
+    "units_scope": "asin",
+    "listed_since": "2026-08",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FJFDKJ6R",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FJFDKJ6R",
+    "brand": "pinata",
+    "price": 24.99,
+    "reviews": 181,
+    "monthly_units": 500,
+    "units_scope": "asin",
+    "listed_since": "2025-08",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "No Keepa price history pulled (saving quota); Amazon rank gorsent #2,176 Kitchen. Year-round, gift lift in Q4.",
+  "new_listings_share": 0.4
+ },
+ "mid_competitor_daily_units": 33,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Food-contact not required (holds utensils); food-safe finish anyway.",
+  "ip_check": "Generic; not checked."
+ },
+ "complaints": [],
+ "manufacturers": [
+  {
+   "name": "Best Goal (Shanghai) Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601873446191.html",
+   "type": "Manufacturer / Trading Company (page shows both)",
+   "years": 12,
+   "unit_price": 4.88,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "acacia wood utensil holder $4.81\u20134.88"
+  },
+  {
+   "name": "Funan Willow Wood Cloud-Trade Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601770983032.html",
+   "type": "Manufacturer (per listing, unverified; only 1 year)",
+   "years": 1,
+   "unit_price": 4.5,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "acacia wood utensil holder $3.90\u20134.50"
+  },
+  {
+   "name": "Changsha Qingyulan Homeware Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1600275943402.html",
+   "type": "Custom Manufacturer (per listing, unverified)",
+   "years": 9,
+   "unit_price": 2.95,
+   "price_type": "advertised",
+   "moq": 500,
+   "country": "CN",
+   "notes": "acacia kitchen utensil holder $2.90\u20132.95 (probably smaller, no rotation)"
+  }
+ ],
+ "costs": {
+  "sell_price": 20.99,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0D8GN8FSJ",
+  "fba_fee": 6.1,
+  "fba_fee_source": "ESTIMATE (870 g large standard)",
+  "unit_cost": 4.88,
+  "freight_per_unit": 1.3,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.12
+ },
+ "brand_fit": {
+  "same_customer": true,
+  "same_use": true,
+  "separate_brand": false,
+  "note": "Kitchen \u2014 fits with teak utensil set (#17) and copper bottle (#10)"
+ },
+ "risks": [
+  "Price ceiling ~$21\u201324; carrotez/LIBODOUR hold $22\u201324",
+  "Wood can crack/mould \u2014 QC needed",
+  "FBA fee is an estimate"
+ ],
+ "assumptions": "Sell at $20.99 (gorsent). Margin uses Changsha's $2.95 (simple holder); a rotating holder at Best Goal's $4.88 gives net $0.31 (2%). Duty 40%. Freight ~$1.30/unit. FBA fee estimated."
+}
