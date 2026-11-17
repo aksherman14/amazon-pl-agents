@@ -1,0 +1,32 @@
+{
+ "id": "rotating-book-stand", "concept": "360 rotating book stand reading holder storage", "root_id": 1064954, "share_anyway": true,
+ "name": "360° rotating book stand — adjustable angle + height, page clips, storage drawer (books, Quran, tablets)",
+ "category": "Office Products › Desk Accessories › Book Stands",
+ "customer": "Students, readers, people reading Quran/scripture at a desk; neck-strain relief",
+ "summary": "A 2025 wave of rotating book stands is selling with few reviews: ~2,000/mo at $27.99 (1,000 reviews); Viozon ~1,000/mo at $39.89 (386); a stand with light ~900/mo at $29.99 (291); another ~600/mo at $29.99 (447); one with storage ~600/mo at $27.99 (213). Old bamboo stand (29.6k reviews) sells only ~900/mo at $18.99.",
+ "differentiation": "Buyers praise adjustability and neck relief; add a stable weighted base, strong page clips and a version marketed for Quran/large books (Islamic-heritage audience fits AFIA).",
+ "amazon": {"search_url": "https://www.amazon.com/s?k=book+stand+for+reading+360+rotating", "amazon_sells": false, "amazon_retail": false,
+  "main_rank": {"category": "Office Products", "rank": 5658, "source": "Amazon B0FRMZBBZK", "date": "2026-11-17"},
+  "top_listings": [
+   {"asin": "B0F9FH97RP", "parent_asin": "", "url": "https://www.amazon.com/dp/B0F9FH97RP", "brand": "(360° stand)", "price": 27.99, "reviews": 1000, "monthly_units": 2000, "units_scope": "asin", "listed_since": "2025", "is_private_label": true, "keepa": {"now": 27.99, "avg90": 27.99, "avg180": 27.99, "drops_per_month": 0.5}},
+   {"asin": "B0FRMZBBZK", "parent_asin": "", "url": "https://www.amazon.com/dp/B0FRMZBBZK", "brand": "Viozon", "price": 39.89, "reviews": 386, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B0FRS2WF22", "parent_asin": "", "url": "https://www.amazon.com/dp/B0FRS2WF22", "brand": "(with light)", "price": 29.99, "reviews": 291, "monthly_units": 900, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B07459P7BF", "parent_asin": "", "url": "https://www.amazon.com/dp/B07459P7BF", "brand": "(bamboo)", "price": 18.99, "reviews": 29600, "monthly_units": 900, "units_scope": "asin", "listed_since": "2017", "is_private_label": true},
+   {"asin": "B0F6NRC37L", "parent_asin": "", "url": "https://www.amazon.com/dp/B0F6NRC37L", "brand": "BESIGN", "price": 23.99, "reviews": 668, "monthly_units": 800, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B0F1TWPYR3", "parent_asin": "", "url": "https://www.amazon.com/dp/B0F1TWPYR3", "brand": "(360° stand B)", "price": 29.99, "reviews": 447, "monthly_units": 600, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B0GRZY4M6S", "parent_asin": "", "url": "https://www.amazon.com/dp/B0GRZY4M6S", "brand": "(storage stand)", "price": 27.99, "reviews": 213, "monthly_units": 600, "units_scope": "asin", "listed_since": "2026", "is_private_label": true}
+  ]},
+ "history": {"bsr_summary": "No Keepa history (Keepa busy). Viozon #5,658 Office. Back-to-school + Ramadan lifts likely.", "new_listings_share": 0.6},
+ "mid_competitor_daily_units": 30,
+ "restrictions": {"can_list": null},
+ "compliance": {"halal_ok": true, "hazmat": false, "patent_risk": "low", "claims_check": "Avoid medical claims ('prevents neck pain').", "fda_class": "Not FDA", "ip_check": "Check 360° rotating stand designs. Not done."},
+ "complaints": [],
+ "manufacturers": [
+  {"name": "Ningbo Jielisi Stationery Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601606404543.html", "type": "Manufacturer (per listing, unverified)", "years": 7, "unit_price": 6.75, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "ergonomic 360° book stand $6.41–6.75; wooden adjustable $3.00–3.24"},
+  {"name": "Putian Wantai Hardware Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601959308778.html", "type": "Manufacturer (per listing, unverified; 2 yrs)", "years": 2, "unit_price": 4.65, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "folding ergonomic stand $4.42–4.65"}
+ ],
+ "costs": {"sell_price": 27.99, "price_basis": "proven_listing", "price_proof_asin": "B0F9FH97RP", "fba_fee": 7.4, "fba_fee_source": "ESTIMATE (1.5 kg large standard)", "freight_per_unit": 2.2, "packaging_per_unit": 0.4, "package_cuft": 0.2},
+ "brand_fit": {"same_customer": false, "same_use": false, "separate_brand": false, "note": "Could sell under AFIA / Islamic-heritage brand as a Quran stand"},
+ "risks": ["Heavy (1.5 kg) → high FBA + freight", "Only 1 factory with 3+ years", "Many 2025 copies — price may slide"],
+ "assumptions": "Sell at $27.99 (best seller). Viozon proves $39.89. Factory $6.75 (Jielisi 360°). Duty 40%. FBA estimated."
+}
