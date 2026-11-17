@@ -1,0 +1,184 @@
+{
+ "id": "contoured-silk-sleep-mask",
+ "concept": "contoured 3D silk sleep mask side sleeper",
+ "root_id": 3760901,
+ "share_anyway": true,
+ "name": "Contoured 3D sleep mask \u2014 mulberry silk both sides, side-sleeper flat strap, adjustable, lash-safe",
+ "category": "Health & Household \u203a Sleep & Snoring \u203a Sleep Masks",
+ "customer": "Side sleepers and people with lash extensions",
+ "summary": "Flat silk masks are a $9 commodity (MZOO ~40,000/mo, 101k reviews), but the contoured/premium tier sells at $24\u201330: LitBear side-sleeper ~3,000/mo at $29.99 (2,200 reviews); Kitsch ~3,000/mo at $23.99 with 451 reviews; ZIMASILK ~600/mo at $26.99. Very light (~80 g) \u2014 FBA ~$3.30.",
+ "differentiation": "Kitsch buyers: runs big on small heads, slips off, inside feels scratchy \u2014 silk on both sides, adjustable thin strap, two sizes.",
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=contoured+silk+sleep+mask+side+sleeper",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Health & Household",
+   "rank": 2129,
+   "source": "Amazon B0FFHGFBZL",
+   "date": "2026-11-17"
+  },
+  "top_listings": [
+   {
+    "asin": "B07KC5DWCC",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B07KC5DWCC",
+    "brand": "MZOO",
+    "price": 15.99,
+    "reviews": 101800,
+    "monthly_units": 40000,
+    "units_scope": "asin",
+    "listed_since": "2018",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0BN559GVG",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0BN559GVG",
+    "brand": "LitBear",
+    "price": 29.99,
+    "reviews": 2200,
+    "monthly_units": 3000,
+    "units_scope": "asin",
+    "listed_since": "2022",
+    "is_private_label": true,
+    "keepa": {
+     "now": 29.99,
+     "avg90": 29.99,
+     "avg180": 29.99,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0FFHGFBZL",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FFHGFBZL",
+    "brand": "Kitsch",
+    "price": 23.99,
+    "reviews": 451,
+    "monthly_units": 3000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true,
+    "keepa": {
+     "now": 23.99,
+     "avg90": 23.99,
+     "avg180": 23.99,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0BWQRXFGJ",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0BWQRXFGJ",
+    "brand": "ZIMASILK",
+    "price": 26.99,
+    "reviews": 1100,
+    "monthly_units": 600,
+    "units_scope": "asin",
+    "listed_since": "2023",
+    "is_private_label": true
+   },
+   {
+    "asin": "B00S5Q826U",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B00S5Q826U",
+    "brand": "ALASKA BEAR",
+    "price": 19.99,
+    "reviews": 5100,
+    "monthly_units": 700,
+    "units_scope": "asin",
+    "listed_since": "2015",
+    "is_private_label": true
+   },
+   {
+    "asin": "B074TBYWGS",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B074TBYWGS",
+    "brand": "LULUSILK",
+    "price": 9.99,
+    "reviews": 12300,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2017",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "No Keepa history (Keepa busy with the scan). Kitsch #2,129 Health & Household. Year-round; gift lift Q4.",
+  "new_listings_share": 0.2
+ },
+ "mid_competitor_daily_units": 100,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "No medical/sleep-aid claims.",
+  "fda_class": "Not FDA (no claims)",
+  "ip_check": "Check LitBear contour design. Not done."
+ },
+ "complaints": [
+  {
+   "issue": "Runs big on small heads, slips off, inside feels scratchy (Kitsch)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Silk both sides + adjustable thin strap, S/M and L sizes",
+   "manufacturable": "yes \u2014 pattern + material spec",
+   "sample_test": "Wear test on 3 head sizes overnight",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0FFHGFBZL#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Suzhou Stitch Textile Technology Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601110490267.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 11,
+   "unit_price": 5.9,
+   "price_type": "advertised",
+   "moq": 100,
+   "country": "CN",
+   "notes": "22 momme mulberry silk eye mask $5.83\u20135.90; custom logo $5.99\u20136.99"
+  },
+  {
+   "name": "VisionRest Technology Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601602919794.html",
+   "type": "Manufacturer (per listing, unverified; 2 yrs)",
+   "years": 2,
+   "unit_price": 2.49,
+   "price_type": "advertised",
+   "moq": 100,
+   "country": "CN",
+   "notes": "3D contoured masks $2.35\u20132.49 (cotton/foam, not silk)"
+  }
+ ],
+ "costs": {
+  "sell_price": 23.99,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0FFHGFBZL",
+  "fba_fee": 3.3,
+  "fba_fee_source": "ESTIMATE (80 g small standard)",
+  "freight_per_unit": 0.15,
+  "packaging_per_unit": 0.5,
+  "package_cuft": 0.01
+ },
+ "brand_fit": {
+  "same_customer": false,
+  "same_use": false,
+  "separate_brand": true,
+  "note": "Sleep/travel \u2014 pairs with hooded travel pillow (#16)"
+ },
+ "risks": [
+  "MZOO dominates the cheap tier (top-brand share far over 40%)",
+  "Only 1 factory with 3+ years (Suzhou Stitch)",
+  "Silk + contour combo needs a custom sample"
+ ],
+ "assumptions": "Sell at $23.99 (Kitsch) \u2192 22%. At LitBear's proven $29.99 the same mask makes $9.66 (32%). Factory $5.90 (Suzhou Stitch silk). Duty 40%. FBA estimated."
+}
