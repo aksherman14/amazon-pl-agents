@@ -1,0 +1,21 @@
+name: Test existing-brands chat
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    environment: Main_env
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          python - <<'PY'
+          import os
+          from pl.telegram import send
+          r = send("✅ Test — existing-brand leads chat is connected.\nReal leads start once your Amazon seller account is live.",
+                   token=os.environ["TELEGRAM_EX_BRANDS_BOT_TOKEN"].strip(), chat_id=os.environ["TELEGRAM_EX_BRANDS_CHAT_ID"].strip())
+          print("ok", bool(r))
+          PY
+        env:
+          TELEGRAM_EX_BRANDS_BOT_TOKEN: ${{ secrets.TELEGRAM_EX_BRANDS_BOT_TOKEN }}
+          TELEGRAM_EX_BRANDS_CHAT_ID: ${{ secrets.TELEGRAM_EX_BRANDS_CHAT_ID }}
