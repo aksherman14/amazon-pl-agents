@@ -1,0 +1,189 @@
+{
+  "id": "seat-back-organizer",
+  "concept": "car seat back organizer all in one premium",
+  "root_id": 15684181,
+  "share_anyway": true,
+  "name": "All-in-one car seat-back organizer \u2014 structured pockets, tablet sleeve, tissue + bottle holders, kick-mat",
+  "category": "Automotive \u203a Interior Accessories \u203a Consoles & Organizers \u203a Seat Back Organizers",
+  "customer": "Parents with kids in the back seat; rideshare drivers",
+  "summary": "Pitozer launched a premium 'all-in-one' seat-back organizer at $39.98 and already sells ~1,400/mo across 2 colours with only 136 reviews (#795 in Automotive). Older players are cheaper: Helteko ~1,000/mo at $25.99 (12.7k reviews), a 10-pocket model ~2,000/mo at $19.99, a tray 2-pack ~900/mo at $31.34; Carhartt sits at $54.99.",
+  "differentiation": "Copy what Pitozer buyers praise (sorted pockets, sturdy zips, doesn't eat leg room) and add a clear touch-screen tablet sleeve + waterproof kick-mat backing.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=car+seat+back+organizer",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Automotive",
+      "rank": 795,
+      "source": "Amazon B0GSYBSBDD",
+      "date": "2026-11-17"
+    },
+    "top_listings": [
+      {
+        "asin": "B0GSYBSBDD",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0GSYBSBDD",
+        "brand": "Pitozer",
+        "price": 39.98,
+        "reviews": 136,
+        "monthly_units": 1400,
+        "units_scope": "2 colours",
+        "listed_since": "2026",
+        "is_private_label": true,
+        "keepa": {
+          "now": 39.98,
+          "avg90": 39.98,
+          "avg180": 39.98,
+          "drops_per_month": 0
+        }
+      },
+      {
+        "asin": "B07RNZV64Y",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B07RNZV64Y",
+        "brand": "Helteko",
+        "price": 25.99,
+        "reviews": 12700,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2019",
+        "is_private_label": true
+      },
+      {
+        "asin": "B07NY9H3GP",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B07NY9H3GP",
+        "brand": "(10-pocket)",
+        "price": 19.99,
+        "reviews": 8700,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2019",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0D2KY9YC2",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0D2KY9YC2",
+        "brand": "(tray 2-pack)",
+        "price": 31.34,
+        "reviews": 1800,
+        "monthly_units": 900,
+        "units_scope": "asin",
+        "listed_since": "2024",
+        "is_private_label": true
+      },
+      {
+        "asin": "B08XZPZJH4",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B08XZPZJH4",
+        "brand": "Carhartt",
+        "price": 54.99,
+        "reviews": 2800,
+        "monthly_units": 500,
+        "units_scope": "asin",
+        "listed_since": "2021",
+        "is_private_label": false
+      },
+      {
+        "asin": "B0HCKKP9ZB",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0HCKKP9ZB",
+        "brand": "(tactical)",
+        "price": 24.99,
+        "reviews": 10,
+        "monthly_units": 400,
+        "units_scope": "asin",
+        "listed_since": "2026",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "No Keepa history (Keepa busy). Pitozer #795 Automotive \u2014 strong for a 2026 launch. Year-round; road-trip lift in summer/holidays.",
+    "new_listings_share": 0.3
+  },
+  "mid_competitor_daily_units": 40,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "None.",
+    "fda_class": "Not FDA",
+    "ip_check": "Check Pitozer design. Not done."
+  },
+  "complaints": [],
+  "manufacturers": [
+    {
+      "name": "Shenzhen Yu Fu Hua Handbag Products Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601933279678.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 10,
+      "unit_price": 5.27,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "structured hanging organizer $4.29\u20135.27"
+    },
+    {
+      "name": "Xiamen Daysun Industrial Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1600327362365.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 18,
+      "unit_price": 1.9,
+      "price_type": "advertised",
+      "moq": 500,
+      "country": "CN",
+      "notes": "backseat organizer 2-pack $1.49\u20131.90 (basic)"
+    },
+    {
+      "name": "Qeepei Auto (Ningbo) Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1600613852082.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 5,
+      "unit_price": 1.9,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "OEM backseat organizer $1.55\u20131.90; PU-leather versions $2.50\u20133.50"
+    }
+  ],
+  "costs": {
+    "sell_price": 39.98,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0GSYBSBDD",
+    "fba_fee": 5.5,
+    "fba_fee_source": "ESTIMATE (600 g large standard)",
+    "freight_per_unit": 0.9,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.1
+  },
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": true,
+    "note": "Car accessories"
+  },
+  "risks": [
+    "Only Pitozer proves ~$40 \u2014 rest of market is $20\u201331",
+    "No complaint angle found yet on Pitozer (reviews are positive)",
+    "FBA fee estimated"
+  ],
+  "assumptions": "Sell at $39.98 (Pitozer). Margin shown uses the cheapest factory ($1.90 basic). A premium build at ~$7: net $12.45 (31%) at $39.98, or $6.05 (19%) at $31.34. Duty 40%. FBA estimated.",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 2 of top listings under 500 reviews",
+    "fails": [
+      "Only 2 of top listings under 500 reviews",
+      "No fixable complaint left unsolved by competitors \u2014 no improvement angle"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $19.99: net $4.79 (24%)"
+    ]
+  },
+  "ref": "#24"
+}
