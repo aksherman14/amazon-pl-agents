@@ -252,5 +252,6 @@
     "warnings": [
       "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering"
     ]
-  }
+  },
+  "ref": "#2"
 }

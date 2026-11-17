@@ -190,7 +190,7 @@ def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
             items = [x for x in evid.values() if x["status"] == k]
             if items:
                 L.append(f"{EV_ICON[k]} {k.capitalize()}: " + ", ".join(e(x["label"]) for x in items))
-    return _frame(_chunk("\n".join(L)), p["name"], ICON.get(ev["verdict"], "⚪"))
+    return _frame(_chunk("\n".join(L)), p["name"], ICON.get(ev["verdict"], "⚪"), p.get("ref", ""))
 
 
 def format_summary(go: int, watch: int, rejected: list[tuple[str, list[str]]]) -> str:
@@ -203,22 +203,23 @@ def format_summary(go: int, watch: int, rejected: list[tuple[str, list[str]]]) -
 SEP = "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
 
 
-def _frame(parts: list[str], name: str, icon: str) -> list[str]:
+def _frame(parts: list[str], name: str, icon: str, ref: str = "") -> list[str]:
     """Clear separator around every product so messages never look mixed together.
     Each part carries the product name + part number; the last part ends with an END line."""
     n, short = len(parts), e(name[:60])
+    tag = f"<b>{e(ref)}</b> " if ref else ""
     out = []
     for i, body in enumerate(parts, 1):
-        head = f"{SEP}\n{icon} <b>{short}</b>" + (f" · part {i}/{n}" if n > 1 else "") + f"\n{SEP}\n"
+        head = f"{SEP}\n{tag}{icon} <b>{short}</b>" + (f" · part {i}/{n}" if n > 1 else "") + f"\n{SEP}\n"
         if i > 1:
             body = head + body
         elif n > 1:
             body = body.replace("\n", f" · part 1/{n}\n", 1)
-            body = SEP + "\n" + body
+            body = SEP + "\n" + tag + body
         else:
-            body = SEP + "\n" + body
+            body = SEP + "\n" + tag + body
         if i == n:
-            body += f"\n{SEP}\n🔚 <b>END</b> · {short}\n{SEP}"
+            body += f"\n{SEP}\n🔚 <b>END {e(ref)}</b> · {short}\n{SEP}"
         out.append(body)
     return out
 
@@ -320,7 +321,7 @@ def format_wholesale(p: dict, ev: dict) -> list[str]:
     if p.get("why"):
         L.append(f"\n{e(p['why'])}")
     L.append("━━━━━━━━━━━━━━━━━━")
-    return _frame(_chunk("\n".join(L)), p["name"], "🏪")
+    return _frame(_chunk("\n".join(L)), p["name"], "🏪", p.get("ref", ""))
 
 
 def format_wholesale_summary(leads: list[tuple[str, str]], rejected: list[tuple[str, list[str]]]) -> str:

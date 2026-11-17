@@ -28,6 +28,15 @@ def main(dry: bool) -> int:
     sent = load_sent(SENT)
     db = ProductDB()
     UPD = ROOT / "reports/updates"
+    CNT = ROOT / "reports/counter.json"
+    counter = json.loads(CNT.read_text()) if CNT.exists() else {"P": 0, "W": 0}
+
+    def next_ref(kind: str) -> str:  # running number Ali can reference: #20, W1 ...
+        counter[kind] = counter.get(kind, 0) + 1
+        if not dry:
+            CNT.write_text(json.dumps(counter))
+        return f"#{counter[kind]}" if kind == "P" else f"W{counter[kind]}"
+
     for f in files:
         p = json.loads(f.read_text())
         if "notice" in p:  # plain message, e.g. a correction
@@ -41,6 +50,7 @@ def main(dry: bool) -> int:
             ok, why = worth_sending(ev, p)
             p["evaluation"]["sent_to_channel"] = ok
             if ok:
+                p["ref"] = p.get("ref") or next_ref("W")
                 ws_leads.append((f"{p.get('brand', '')} {p['name']}", ev["verdict"]))
                 for msg in format_wholesale(p, ev):
                     print(msg, "\n" + "-" * 40) if dry else send_wholesale(msg)
@@ -73,6 +83,7 @@ def main(dry: bool) -> int:
         if ev["verdict"] in (V_REQUEST, V_WATCH) or p.get("share_anyway"):   # Ali 16 Nov: share near misses, he decides
             go += ev["verdict"] == V_REQUEST
             watch += ev["verdict"] == V_WATCH
+            p["ref"] = p.get("ref") or next_ref("P")
             sent.append(p)
             for msg in format_product(p, ev, sent):
                 print(msg, "\n" + "-" * 40) if dry else send(msg)
