@@ -1,0 +1,209 @@
+{
+  "id": "xl-litter-mat",
+  "concept": "extra large cat litter mat silicone double layer",
+  "root_id": 2619533011,
+  "share_anyway": true,
+  "name": "Extra-large cat litter mat \u2014 thick double-layer, raised edges, fits 2 boxes",
+  "category": "Pet Supplies \u203a Cats \u203a Litter & Housebreaking \u203a Litter Mats",
+  "customer": "Multi-cat owners tired of litter tracked through the house",
+  "summary": "Litter mats are a huge niche but Pieviev dominates (~7,700/mo across its listings, 74k reviews). The premium XL tier ($29\u201339) is where newcomers get in: Anywish ~2,000/mo at $29.69 with 388 reviews; Vacqueen ~1,000/mo at $37.98 with 232 reviews; PUPIBOO ~600/mo at $32.99; Powools XL ~500/mo at $36.99.",
+  "differentiation": "Anywish buyers say cats tear pieces off and creases won't flatten \u2014 thicker double-layer mat (EVA, or silicone if the quote allows), shipped rolled flat, raised edges.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=extra+large+cat+litter+mat",
+    "amazon_sells": true,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Pet Supplies",
+      "rank": 3443,
+      "source": "Amazon B0F83KTMTL",
+      "date": "2026-11-17"
+    },
+    "top_listings": [
+      {
+        "asin": "B01MTQNK6H",
+        "parent_asin": "B0DB5WWFHC",
+        "url": "https://www.amazon.com/dp/B01MTQNK6H",
+        "brand": "Pieviev",
+        "price": 24.99,
+        "reviews": 74328,
+        "monthly_units": 7700,
+        "units_scope": "parent (4 children)",
+        "listed_since": "2017-05",
+        "is_private_label": true,
+        "keepa": {
+          "now": 24.99,
+          "avg90": 24.7,
+          "avg180": 24.64,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B01MDNDDYS",
+        "parent_asin": "B0GCC52XV4",
+        "url": "https://www.amazon.com/dp/B01MDNDDYS",
+        "brand": "GORILLA GRIP",
+        "price": 18.99,
+        "reviews": 52043,
+        "monthly_units": 3500,
+        "units_scope": "parent",
+        "listed_since": "2016-12",
+        "is_private_label": true,
+        "keepa": {
+          "now": 18.99,
+          "avg90": 19.6,
+          "avg180": 19.6,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0DBLJK2B4",
+        "parent_asin": "B0DT9NSVCC",
+        "url": "https://www.amazon.com/dp/B0DBLJK2B4",
+        "brand": "Garoopion",
+        "price": 20.69,
+        "reviews": 3199,
+        "monthly_units": 2500,
+        "units_scope": "parent",
+        "listed_since": "2025-02",
+        "is_private_label": true,
+        "keepa": {
+          "now": 20.69,
+          "avg90": 22.22,
+          "avg180": 22.42,
+          "drops_per_month": 1
+        }
+      },
+      {
+        "asin": "B0F83KTMTL",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0F83KTMTL",
+        "brand": "Anywish",
+        "price": 29.69,
+        "reviews": 388,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2025",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0G4GCMHWK",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0G4GCMHWK",
+        "brand": "Vacqueen",
+        "price": 37.98,
+        "reviews": 232,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0CCBRKBLD",
+        "parent_asin": "B0DFVNP7QD",
+        "url": "https://www.amazon.com/dp/B0CCBRKBLD",
+        "brand": "PUPIBOO",
+        "price": 32.99,
+        "reviews": 5841,
+        "monthly_units": 600,
+        "units_scope": "asin",
+        "listed_since": "2023-10",
+        "is_private_label": true,
+        "keepa": {
+          "now": 32.99,
+          "avg90": 31.05,
+          "avg180": 30.99,
+          "drops_per_month": 0.5
+        }
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa: Pieviev #258 vs 365-day #273; Garoopion #1,465 vs #2,910 (rising); PUPIBOO #1,072 vs #848. Year-round.",
+    "new_listings_share": 0.3
+  },
+  "mid_competitor_daily_units": 33,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "None.",
+    "fda_class": "Not FDA",
+    "ip_check": "Check Pieviev honeycomb design patent. Not done."
+  },
+  "complaints": [
+    {
+      "issue": "Cats tear pieces off; creases don't flatten (Anywish)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Thick one-piece silicone, ship rolled not folded",
+      "manufacturable": "yes \u2014 material + packing spec",
+      "sample_test": "Scratch test with a fork; lay flat 24 h after unboxing",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0F83KTMTL#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Dongguan Wellfine Silicone Products Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601997502267.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 16,
+      "unit_price": 6.42,
+      "price_type": "advertised",
+      "moq": 200,
+      "country": "CN",
+      "notes": "silicone pet mat $6.42\u201317.32 by size \u2014 XL likely $10+"
+    },
+    {
+      "name": "Hebei Meimiao Pet Products Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1600912254960.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 5,
+      "unit_price": 2.36,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "EVA/PVC double-layer litter mat $1.96\u20132.36 (standard size)"
+    }
+  ],
+  "costs": {
+    "sell_price": 31.05,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0CCBRKBLD",
+    "fba_fee": 7.33,
+    "fba_fee_source": "Keepa pick&pack PUPIBOO (960 g)",
+    "freight_per_unit": 1.5,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.15
+  },
+  "brand_fit": {
+    "same_customer": true,
+    "same_use": false,
+    "separate_brand": false,
+    "note": "Pet brand \u2014 with cat toy #18 and dog grinder #14"
+  },
+  "risks": [
+    "Pieviev controls the niche (top-brand share well over 40%)",
+    "Amazon Basics sells a version",
+    "Silicone XL factory price unknown until quoted"
+  ],
+  "assumptions": "Sell at $31.05 (PUPIBOO avg90). Margin shown uses Hebei Meimiao EVA double-layer mat ($2.36). Silicone at Wellfine's base $6.42: net $4.10 (13%); a $11 XL silicone loses money. Get XL quotes first. Duty 40%. Freight ~$1.50/unit.",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 2 of top listings under 500 reviews",
+    "fails": [
+      "Only 2 of top listings under 500 reviews",
+      "Pieviev holds 45% of niche sales"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $18.99: net $0.86 (4%)"
+    ]
+  },
+  "ref": "#20"
+}
