@@ -126,3 +126,7 @@ BIG_BRANDS = ("3m", "amazon basics", "amazonbasics", "mueller", "copper fit", "d
               "sharpie", "bic", "crayola", "elmer's", "hp", "logitech", "sony", "lg", "ninja", "keurig", "yeti",
               "stanley 1913", "hydro flask", "contigo", "zojirushi", "vitamix", "dyson", "shark", "bissell")
 MAX_SCREEN_WEIGHT_G = 900       # ~2 lb billable ceiling, pre-screen
+
+# Existing-brand (wholesale) leads are sent to the TELEGRAM_EX_BRANDS chat only once the
+# Amazon seller account is live again (Ali, 2026-11-16). Flip to True when it is.
+SELLER_ACCOUNT_ACTIVE = False

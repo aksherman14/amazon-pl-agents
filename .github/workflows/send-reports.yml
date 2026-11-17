@@ -18,7 +18,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_WHOLESALE_CHAT_ID: ${{ secrets.TELEGRAM_WHOLESALE_CHAT_ID }}
+          TELEGRAM_EX_BRANDS_BOT_TOKEN: ${{ secrets.TELEGRAM_EX_BRANDS_BOT_TOKEN }}
+          TELEGRAM_EX_BRANDS_CHAT_ID: ${{ secrets.TELEGRAM_EX_BRANDS_CHAT_ID }}
       - name: Archive sent reports
         run: |
           git config user.name "pl-agents-bot"

@@ -23,7 +23,7 @@ Food IS allowed on the wholesale track (big opportunity); drinks are NOT (heavy)
   plus their own "🏪 Wholesale scan" summary message, separate from the private-label summary.
 
 ## Delivery (Ali, 2026-11-15)
-Wholesale goes ONLY to its own Telegram channel (secret TELEGRAM_WHOLESALE_CHAT_ID). Until it exists, leads are held, never mixed into the main chat.
+Existing-brand leads go ONLY to their own bot + chat (secrets TELEGRAM_EX_BRANDS_BOT_TOKEN, TELEGRAM_EX_BRANDS_CHAT_ID). Held in research/wholesale-held.md until the seller account is live (pl/config.py SELLER_ACCOUNT_ACTIVE = True). Never mixed into the main chat.
 Only actionable leads are sent (pl/wholesale.worth_sending): CONTACT SUPPLIER with a source, or WATCH where the only
 open item is the Seller Central check AND approval likelihood is open/high AND an authorised source is found.
 Everything else → research/wholesale-held.md (not sent). No reject lists in the channel.

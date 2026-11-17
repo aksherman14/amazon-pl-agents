@@ -219,12 +219,19 @@ def _chunk(text: str) -> list[str]:
 
 
 def send_wholesale(text: str) -> dict | None:
-    """Wholesale goes ONLY to its own channel. No channel set → hold, never mix into the main chat."""
-    cid = (os.environ.get("TELEGRAM_WHOLESALE_CHAT_ID") or "").strip()
-    if not cid:
-        print("HOLD (no TELEGRAM_WHOLESALE_CHAT_ID):", text[:80].replace("\n", " "))
+    """Existing-brand / wholesale leads go ONLY to their own bot + chat (TELEGRAM_EX_BRANDS_*).
+    Held (never mixed into the main chat) until the Amazon seller account is live again."""
+    from pl.config import SELLER_ACCOUNT_ACTIVE
+    token = (os.environ.get("TELEGRAM_EX_BRANDS_BOT_TOKEN") or "").strip()
+    cid = (os.environ.get("TELEGRAM_EX_BRANDS_CHAT_ID") or "").strip()
+    if not SELLER_ACCOUNT_ACTIVE or not token or not cid:
+        why = "seller account not live" if not SELLER_ACCOUNT_ACTIVE else "no TELEGRAM_EX_BRANDS secrets"
+        print(f"HOLD ({why}):", text[:80].replace("\n", " "))
+        from pathlib import Path
+        with open(Path(__file__).resolve().parent.parent / "research/wholesale-held.md", "a") as fh:
+            fh.write("\n---\n" + text + "\n")
         return None
-    return send(text, chat_id=cid)
+    return send(text, token=token, chat_id=cid)
 
 
 def send(text: str, token: str | None = None, chat_id: str | None = None) -> dict:
