@@ -1,0 +1,32 @@
+{
+ "id": "under-desk-cable-tray", "concept": "under desk cable management tray no drill", "root_id": 1064954, "share_anyway": true,
+ "name": "No-drill under-desk cable management tray — clamp mount, fits power strip, standing-desk friendly",
+ "category": "Office Products › Desk Accessories › Cable Management",
+ "customer": "Home-office and gaming desk owners, standing-desk users",
+ "summary": "Growing work-from-home niche: Univivi ~5,000/mo across 2 listings at $37.83–37.99 (one launched 2026 with 202 reviews, #2 in Computer Racks); two 25\" trays ~2,000/mo each at $23.99 (1,300 and 378 reviews); Cotohim ~1,000/mo at $32.79 (299); Scanfield ~1,000/mo at $31.95; cheap 13\" metal trays $13.89 sell 3,000–6,000/mo.",
+ "differentiation": "Univivi reviews: sturdy and easy, but the length runs long — offer 2 lengths (20\"/28\") and adjustable clamps for thick standing-desk tops.",
+ "amazon": {"search_url": "https://www.amazon.com/s?k=under+desk+cable+management+tray+no+drill", "amazon_sells": false, "amazon_retail": false,
+  "main_rank": {"category": "Computer Racks & Cabinets", "rank": 2, "source": "Amazon B0G7HH41FK", "date": "2026-11-18"},
+  "top_listings": [
+   {"asin": "B0G7HH41FK", "parent_asin": "", "url": "https://www.amazon.com/dp/B0G7HH41FK", "brand": "Univivi", "price": 37.83, "reviews": 202, "monthly_units": 5000, "units_scope": "2 listings", "listed_since": "2026", "is_private_label": true, "keepa": {"now": 37.83, "avg90": 37.83, "avg180": 37.83, "drops_per_month": 0.5}},
+   {"asin": "B0F217D84G", "parent_asin": "", "url": "https://www.amazon.com/dp/B0F217D84G", "brand": "(25-inch A)", "price": 23.99, "reviews": 1300, "monthly_units": 2000, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B0FHGW9PZW", "parent_asin": "", "url": "https://www.amazon.com/dp/B0FHGW9PZW", "brand": "(25-inch B)", "price": 23.99, "reviews": 378, "monthly_units": 2000, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B0FHFWXCKN", "parent_asin": "", "url": "https://www.amazon.com/dp/B0FHFWXCKN", "brand": "Cotohim", "price": 32.79, "reviews": 299, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2025", "is_private_label": true},
+   {"asin": "B09J5HH2LR", "parent_asin": "", "url": "https://www.amazon.com/dp/B09J5HH2LR", "brand": "Scanfield", "price": 31.95, "reviews": 6700, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2021", "is_private_label": true},
+   {"asin": "B0BZ3GHM8N", "parent_asin": "", "url": "https://www.amazon.com/dp/B0BZ3GHM8N", "brand": "(13-inch metal)", "price": 13.89, "reviews": 3500, "monthly_units": 6000, "units_scope": "asin", "listed_since": "2023", "is_private_label": true}
+  ]},
+ "history": {"bsr_summary": "No Keepa history (Keepa busy). Univivi #2 in Computer Racks & Cabinets. Year-round; back-to-school/January desk setups.", "new_listings_share": 0.6},
+ "mid_competitor_daily_units": 50,
+ "restrictions": {"can_list": null},
+ "compliance": {"halal_ok": true, "hazmat": false, "patent_risk": "low", "claims_check": "None.", "fda_class": "Not FDA", "ip_check": "Check clamp designs. Not done."},
+ "complaints": [{"issue": "Tray runs long for some desks (Univivi)", "type": "design", "fixable": true, "severity": 1, "fix": "Two lengths (20\"/28\") + adjustable clamps", "manufacturable": "yes — size variants", "sample_test": "Fit on 1\" and 2\" thick desk tops", "evidence_urls": ["https://www.amazon.com/dp/B0G7HH41FK#customerReviews"]}],
+ "manufacturers": [
+  {"name": "Baixiang Houseware Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601851367610.html", "type": "Manufacturer (per listing, unverified)", "years": 11, "unit_price": 3.5, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "under-desk cable management tray $3.30–3.50"},
+  {"name": "Qingyuan Xingxiang Hardware Products Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601746198260.html", "type": "Manufacturer (per listing, unverified)", "years": 4, "unit_price": 3.6, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "metal desktop cable tray $2.90–3.60"},
+  {"name": "Shanghai Qinkai Industrial Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1600927101209.html", "type": "Manufacturer (per listing, unverified)", "years": 10, "unit_price": 5.0, "price_type": "advertised", "moq": 300, "country": "CN", "notes": "wire metal cable tray $3.80–5.00"}
+ ],
+ "costs": {"sell_price": 37.83, "price_basis": "proven_listing", "price_proof_asin": "B0G7HH41FK", "fba_fee": 9.8, "fba_fee_source": "ESTIMATE (1.6–2.4 kg, 28–32\" long → large bulky)", "freight_per_unit": 2.8, "packaging_per_unit": 0.5, "package_cuft": 0.35},
+ "brand_fit": {"same_customer": false, "same_use": false, "separate_brand": true, "note": "Home office"},
+ "risks": ["Long (28–32\") + 1.4–2.4 kg → large-bulky FBA tier and higher freight", "Cheap $13.89 trays sell more units", "60% of listings launched in the last 18 months"],
+ "assumptions": "Sell at $37.83 (Univivi). Factory $3.50 (Baixiang). FBA estimated as large bulky (~$9.80). Freight ~$2.80/unit (2 kg, long carton). Duty 40%."
+}
