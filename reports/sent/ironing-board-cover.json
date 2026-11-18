@@ -1,0 +1,179 @@
+{
+  "id": "ironing-board-cover",
+  "concept": "ironing board cover and pad thick heat reflective",
+  "root_id": 1055398,
+  "share_anyway": true,
+  "name": "Extra-thick ironing board cover and pad \u2014 4-layer felt, heat-reflective silicone coat, elastic + 3 fasteners",
+  "category": "Home & Kitchen \u203a Laundry \u203a Ironing \u203a Ironing Board Covers",
+  "customer": "Households that iron weekly; quilters/sewers",
+  "summary": "Steady year-round niche: top 'cover and pad' listing ~5,000/mo at $21.99 (3,300 reviews); another ~2,000/mo at $21.99 (7,500); $23.99 15x54 cover ~1,000/mo (1,200); new GlenLan ~1,000/mo at $23.99 with 97 reviews. Whitmor (32.6k reviews) owns the cheap end at $7\u201313. Light (~320 g).",
+  "differentiation": "GlenLan buyers like the padding and easy fit \u2014 go thicker (4-layer felt), include sizes for standard 15x54 and 13x53 boards, add fastener straps so it never slides.",
+  "amazon": {
+    "search_url": "https://www.amazon.com/s?k=ironing+board+cover+and+pad",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {
+      "category": "Home & Kitchen",
+      "rank": 22006,
+      "source": "Amazon B0H14H8TPS",
+      "date": "2026-11-18"
+    },
+    "top_listings": [
+      {
+        "asin": "B08L5Z1ZM1",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B08L5Z1ZM1",
+        "brand": "(cover and pad A)",
+        "price": 21.99,
+        "reviews": 3300,
+        "monthly_units": 5000,
+        "units_scope": "asin",
+        "listed_since": "2020",
+        "is_private_label": true,
+        "keepa": {
+          "now": 21.99,
+          "avg90": 21.99,
+          "avg180": 21.99,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B08PZCNGTF",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B08PZCNGTF",
+        "brand": "(cover and pad B)",
+        "price": 21.99,
+        "reviews": 7500,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2020",
+        "is_private_label": true
+      },
+      {
+        "asin": "B013WOEC1I",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B013WOEC1I",
+        "brand": "Whitmor",
+        "price": 12.99,
+        "reviews": 32600,
+        "monthly_units": 3100,
+        "units_scope": "3 listings",
+        "listed_since": "2015",
+        "is_private_label": false
+      },
+      {
+        "asin": "B0853DGZ1Q",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0853DGZ1Q",
+        "brand": "(extra thick)",
+        "price": 16.99,
+        "reviews": 6200,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2020",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0C89J1MVX",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0C89J1MVX",
+        "brand": "(15x54)",
+        "price": 23.99,
+        "reviews": 1200,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2023",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0H14H8TPS",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0H14H8TPS",
+        "brand": "GlenLan",
+        "price": 23.99,
+        "reviews": 97,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "No Keepa history (Keepa busy). Stable household replacement item, year-round.",
+    "new_listings_share": 0.15
+  },
+  "mid_competitor_daily_units": 33,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "Heat-resistance claim \u2014 test at iron max temp.",
+    "fda_class": "Not FDA",
+    "ip_check": "Generic."
+  },
+  "complaints": [],
+  "manufacturers": [
+    {
+      "name": "Guangdong Wireking Household Supplies Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601605772631.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 7,
+      "unit_price": 2.48,
+      "price_type": "advertised",
+      "moq": 500,
+      "country": "CN",
+      "notes": "heavy-duty ironing board cover $2.34\u20132.48; extra-thick $2.12\u20132.24"
+    },
+    {
+      "name": "Zhejiang Lina Household Products Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1600910032153.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 5,
+      "unit_price": 2.09,
+      "price_type": "advertised",
+      "moq": 500,
+      "country": "CN",
+      "notes": "extra-thick 100% cotton cover $2.00\u20132.09"
+    }
+  ],
+  "costs": {
+    "sell_price": 21.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B08L5Z1ZM1",
+    "fba_fee": 4.5,
+    "fba_fee_source": "ESTIMATE (320 g small/large standard)",
+    "freight_per_unit": 0.5,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.05
+  },
+  "brand_fit": {
+    "same_customer": false,
+    "same_use": false,
+    "separate_brand": false,
+    "note": "Household basics"
+  },
+  "risks": [
+    "Low-excitement product \u2014 differentiation is thin",
+    "Whitmor anchors cheap price",
+    "Several unbranded sellers at $21.99 \u2014 price wars possible"
+  ],
+  "assumptions": "Sell at $21.99 (top two sellers). Factory $2.48 advertised (Wireking heavy-duty). Duty 40%. FBA estimated.",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 1 of top listings under 500 reviews",
+    "fails": [
+      "Only 1 of top listings under 500 reviews",
+      "No fixable complaint left unsolved by competitors \u2014 no improvement angle"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "A large/established brand is in the top 3",
+      "If forced to the cheapest comparable price $12.99: net $0.86 (7%)"
+    ]
+  },
+  "ref": "#28"
+}
