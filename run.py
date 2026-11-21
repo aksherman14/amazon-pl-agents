@@ -12,6 +12,7 @@ from pl.config import V_REQUEST, V_WATCH
 from pl.telegram import format_product, format_summary, format_wholesale, format_wholesale_summary, send, send_wholesale
 from pl.wholesale import evaluate_wholesale, worth_sending
 from pl.config import V_CONTACT
+import pl.config as C
 from pl.registry import load_sent, find_repeat_rec
 from pl.productdb import ProductDB
 
@@ -80,7 +81,11 @@ def main(dry: bool) -> int:
                 dups += 1
                 continue
         p["evaluation"] = {k: ev[k] for k in ("verdict", "reason", "fails", "warnings")}
-        if ev["verdict"] in (V_REQUEST, V_WATCH) or p.get("share_anyway"):   # Ali 16 Nov: share near misses, he decides
+        # Ali 16 Nov: share near misses, he decides. Ali 21 Nov: never over 2 lb, and a near miss
+        # must have a concrete improvement (a fixable buyer complaint) or it is not worth his time.
+        heavy = (p.get("weight_g") or 0) > C.MAX_PRODUCT_WEIGHT_G
+        near_ok = p.get("share_anyway") and ev["fixable_complaints"] and not heavy
+        if (ev["verdict"] in (V_REQUEST, V_WATCH) and not heavy) or near_ok:
             go += ev["verdict"] == V_REQUEST
             watch += ev["verdict"] == V_WATCH
             p["ref"] = p.get("ref") or next_ref("P")

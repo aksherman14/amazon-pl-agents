@@ -55,6 +55,20 @@ def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
         L.append(f"<b>Still unverified:</b> {e(', '.join(unk))}")
     if p.get("differentiation"):
         L.append(f"<b>Why buyers would pick ours:</b> {e(p['differentiation'])}")
+    # ---- 1b. What we improve (Ali 2026-11-21: improvement is the focus) ----
+    L.append("\n<b>🛠 WHAT WE IMPROVE</b>")
+    if not ev["fixable_complaints"]:
+        L.append("⚠️ No buyer complaint found to fix yet")
+    for c in ev["fixable_complaints"]:
+        ev_links = " ".join(link(f"[{i + 1}]", u) for i, u in enumerate(c.get("evidence_urls", [])[:3]))
+        freq = (f"{pct(c['share'])} of bad reviews" if c.get("share") else "frequency not counted — from Amazon review summary") + (f", n={c['sample_size']}" if c.get("sample_size") else "")
+        L.append(f"• {e(c['issue'])} ({freq}) → <b>{e(c['fix'])}</b> {ev_links}")
+        extra = [f"manufacturable: {e(c['manufacturable'])}" if c.get("manufacturable") else None,
+                 f"+{money(c['added_cost'])} quoted" if c.get("added_cost") else "added cost: not quoted",
+                 f"test: {e(c['sample_test'])}" if c.get("sample_test") else None]
+        L.append("  <i>" + " · ".join(x for x in extra if x) + "</i>")
+    for sp in p.get("improved_spec", []):
+        L.append(f"  ✓ {e(sp)}")
 
     # ---- 2. Demand & competition ----
     L.append("\n<b>📈 Demand & competition</b> <i>(estimates, last 30 days)</i>")
@@ -110,18 +124,6 @@ def format_product(p: dict, ev: dict, sent: list | None = None) -> list[str]:
             flag = "🔴" if r["margin"] < 0.05 else "🟡" if r["margin"] < C.MIN_NET_MARGIN else "🟢"
             L.append(f"{flag} {e(r['label'])}: {money(r['net'])} ({pct(r['margin'])})")
 
-    # ---- 6. Product ----
-    L.append("\n<b>🛠 Complaints → improvement</b>")
-    for c in ev["fixable_complaints"]:
-        ev_links = " ".join(link(f"[{i + 1}]", u) for i, u in enumerate(c.get("evidence_urls", [])[:3]))
-        freq = (f"{pct(c['share'])} of bad reviews" if c.get("share") else "frequency not counted — from Amazon review summary") + (f", n={c['sample_size']}" if c.get("sample_size") else "")
-        L.append(f"• {e(c['issue'])} ({freq}) → <b>{e(c['fix'])}</b> {ev_links}")
-        extra = [f"manufacturable: {e(c['manufacturable'])}" if c.get("manufacturable") else None,
-                 f"+{money(c['added_cost'])} quoted" if c.get("added_cost") else "added cost: not quoted",
-                 f"test: {e(c['sample_test'])}" if c.get("sample_test") else None]
-        L.append("  <i>" + " · ".join(x for x in extra if x) + "</i>")
-    for sp in p.get("improved_spec", []):
-        L.append(f"  ✓ {e(sp)}")
     b = p.get("bundle")
     if b and b.get("items"):
         L.append("\n<b>🔗 Bundle / variation</b>")

@@ -134,6 +134,13 @@ def evaluate(p: dict) -> dict:
     if not fixable:
         fails.append("No fixable complaint left unsolved by competitors — no improvement angle")
 
+    # --- Weight (Ali 2026-11-21: nothing over 2 lb) ---
+    wg = p.get("weight_g")
+    if wg is None:
+        warns.append("Product weight not recorded — must be ≤ 2 lb")
+    elif wg > C.MAX_PRODUCT_WEIGHT_G:
+        fails.append(f"Weight {wg / 453.6:.1f} lb > 2 lb — sourcing/shipping too expensive")
+
     # --- Sourcing ---
     mfrs = [m for m in p.get("manufacturers", []) if not is_trader(m)
             and (m.get("years") or 0) >= C.MIN_SUPPLIER_YEARS]

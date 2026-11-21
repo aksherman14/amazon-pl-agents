@@ -70,3 +70,7 @@ Wholesale: always check the brand's own website first (agent 18); rank leads by 
   Near misses go out as 🟠 NEAR MISS with the failed rules listed (`"share_anyway": true` in the report).
 - Battery/electric products allowed if they can carry UL/FCC (and UN38.3 for lithium) — flag the paperwork.
 - Code/threshold changes still recorded in research/proposals; data/report sharing needs no approval.
+
+## Rule update — Ali, 2026-11-21
+- **Nothing over 2 lb (907 g).** Sourcing and shipping get expensive. Every report records `weight_g`; anything heavier fails and is never shared, near miss or not. Scout skips heavy items at the first look (Amazon "Item Weight").
+- **Improvement first.** For each candidate, read the 1–3★ reviews / "Customers say" of the top 3–5 listings and write the concrete fix (what to change, can the factory make it, how to test the sample). A near miss with no fixable complaint is not shared. The Telegram report now opens with "🛠 WHAT WE IMPROVE" right after the headline.

@@ -159,3 +159,13 @@ def test_stability_scope_proof_only():
     q = copy.deepcopy(p)
     q["amazon"]["top_listings"][0]["keepa"] = {"now": 49.95, "avg90": 49.95, "avg180": 39.0, "drops_per_month": 0.2}
     assert any("LIVINGNISH" in f for f in evaluate(q)["fails"])
+
+
+def test_weight_over_2lb_fails():
+    import json
+    from pl.gates import evaluate
+    p = json.load(open("reports/sent/ironing-board-cover.json"))
+    p["weight_g"] = 1200
+    assert any("2 lb" in f for f in evaluate(p)["fails"])
+    p["weight_g"] = 320
+    assert not any("2 lb" in f for f in evaluate(p)["fails"])
