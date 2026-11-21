@@ -1,0 +1,224 @@
+{
+ "id": "uv-toothbrush-sanitizer-holder",
+ "concept": "uv toothbrush sanitizer holder wall mounted rechargeable",
+ "root_id": 3760901,
+ "share_anyway": true,
+ "weight_g": 165,
+ "name": "Wall-mounted UV-C toothbrush sanitizer holder \u2014 USB-C rechargeable, fits electric brush heads, strong mount",
+ "category": "Health & Household \u203a Oral Care \u203a Toothbrush Sanitizers",
+ "customer": "Families and electric-toothbrush owners who want a clean, tidy sink",
+ "summary": "Bitvae ~6,000/mo at $28.48 (2,500 reviews); UV-C sanitizer ~2,000/mo at $24.64 (6,800); iHave UV ~1,900/mo across 2 listings at $29.59\u201331.99; UV-C holder #7,806 Health ~800/mo at $22.94 (1,100); newcomers Jetfresh ~800/mo at $22.39 (213 + 74 reviews), another ~500/mo at $22.60 (539) and ~300/mo (253). All weigh 0.15\u20130.5 lb.",
+ "differentiation": "The SAME complaints repeat across 6 listings \u2014 fix all three: (1) stops working / battery dies after days\u2013weeks \u2192 better UV-C LEDs + 18650-class battery, 12-month warranty; (2) doesn't fit larger electric brushes (Oral-B/Sonicare heads) \u2192 deeper slots that take electric heads; (3) falls off the wall (iHave) \u2192 stronger 3M VHB pad + screw option.",
+ "improved_spec": [
+  "UV-C LED rated 10,000 h, auto-off when lid opens",
+  "USB-C, 2-month charge, battery level light",
+  "5 slots sized for Oral-B iO / Sonicare heads",
+  "3M VHB adhesive + screws in box",
+  "No 'kills 99.9%' claim unless lab-tested; EPA establishment number on box"
+ ],
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=uv+toothbrush+sanitizer+holder+wall+mounted",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Health & Household",
+   "rank": 7806,
+   "source": "Amazon B0CX9H71KN",
+   "date": "2026-11-21"
+  },
+  "top_listings": [
+   {
+    "asin": "B0F3JGLLB8",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F3JGLLB8",
+    "brand": "Bitvae",
+    "price": 28.48,
+    "reviews": 2500,
+    "monthly_units": 6000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true,
+    "keepa": {
+     "now": 28.48,
+     "avg90": 28.48,
+     "avg180": 28.48,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B09JRTFMH2",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B09JRTFMH2",
+    "brand": "(UV-C sanitizer)",
+    "price": 24.64,
+    "reviews": 6800,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2021",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0F74CG76T",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F74CG76T",
+    "brand": "iHave",
+    "price": 29.59,
+    "reviews": 2900,
+    "monthly_units": 1900,
+    "units_scope": "2 listings",
+    "listed_since": "2024",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0CX9H71KN",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0CX9H71KN",
+    "brand": "(UV-C holder)",
+    "price": 22.94,
+    "reviews": 1100,
+    "monthly_units": 800,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FJDQ9J3G",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FJDQ9J3G",
+    "brand": "Jetfresh",
+    "price": 22.39,
+    "reviews": 213,
+    "monthly_units": 800,
+    "units_scope": "2 listings",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0F5PQTYTL",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F5PQTYTL",
+    "brand": "(sanitizer + holder)",
+    "price": 22.6,
+    "reviews": 539,
+    "monthly_units": 500,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0DWRVQ4TK",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DWRVQ4TK",
+    "brand": "(electric brush holder)",
+    "price": 22.39,
+    "reviews": 253,
+    "monthly_units": 300,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "No Keepa history (Keepa scan stuck). Year-round bathroom item; gift lift in Q4.",
+  "new_listings_share": 0.4
+ },
+ "mid_competitor_daily_units": 30,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": true,
+  "patent_risk": "medium",
+  "claims_check": "UV 'sanitizer/kills germs' = EPA pesticide device: EPA establishment number on box; no unproven % kill claims.",
+  "fda_class": "Not FDA. FCC + lithium (UN38.3/MSDS) for the battery.",
+  "ip_check": "Check Bitvae / iHave design patents. Not done."
+ },
+ "complaints": [
+  {
+   "issue": "Stops working / battery dies after days\u2013weeks (UV-C sanitizer, iHave, Jetfresh, 2 others)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 3,
+   "fix": "Rated UV-C LEDs + larger battery, battery indicator, 12-month warranty",
+   "manufacturable": "yes \u2014 component spec; ask for LED lifetime + battery test",
+   "sample_test": "Run 4 cycles/day for 14 days; check charge holds 30+ days",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B09JRTFMH2#customerReviews",
+    "https://www.amazon.com/dp/B0F74CG76T#customerReviews",
+    "https://www.amazon.com/dp/B0DWRVQ4TK#customerReviews"
+   ]
+  },
+  {
+   "issue": "Doesn't fit larger electric toothbrush heads (UV-C holder, UV-C sanitizer)",
+   "type": "design",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Deeper, wider slots sized for Oral-B iO / Sonicare",
+   "manufacturable": "yes \u2014 mould change; ask if factory has a large-slot version",
+   "sample_test": "Fit Oral-B iO, Sonicare, and manual brushes",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0CX9H71KN#customerReviews"
+   ]
+  },
+  {
+   "issue": "Falls off the wall (iHave)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "3M VHB pad + screws included",
+   "manufacturable": "yes \u2014 packaging/accessory",
+   "sample_test": "Hang on tile 7 days in a steamy bathroom",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0F74CG76T#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Shenzhen Baolijie Technology Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_60571969510.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 14,
+   "unit_price": 8.6,
+   "price_type": "advertised",
+   "moq": 500,
+   "country": "CN",
+   "notes": "oral-care electronics maker; USB rechargeable sterilizer $8.10\u20138.60"
+  },
+  {
+   "name": "Shenzhen Relish Technology Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601900818361.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 14,
+   "unit_price": 3.4,
+   "price_type": "advertised",
+   "moq": 500,
+   "country": "CN",
+   "notes": "mini UV toothbrush sanitizer $3.00\u20133.40 (single-brush; ask for wall multi-slot)"
+  }
+ ],
+ "costs": {
+  "sell_price": 28.48,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0F3JGLLB8",
+  "fba_fee": 4.0,
+  "fba_fee_source": "ESTIMATE (165 g small standard, battery)",
+  "freight_per_unit": 0.3,
+  "packaging_per_unit": 0.5,
+  "package_cuft": 0.03
+ },
+ "brand_fit": {
+  "same_customer": false,
+  "same_use": false,
+  "separate_brand": true,
+  "note": "Bathroom / home"
+ },
+ "risks": [
+  "EPA pesticide-device rules for UV 'sanitizer' claims \u2014 label + establishment number",
+  "Lithium battery paperwork",
+  "Competitors have 2,500\u20136,800 reviews"
+ ],
+ "assumptions": "Sell at $28.48 (Bitvae). Margin shown uses the cheapest factory ($3.40 single mini sanitizer). The wall multi-slot unit at Baolijie's $8.60: net $3.87 (14%). Duty 40%. FBA estimated."
+}
