@@ -1,0 +1,246 @@
+{
+ "id": "silent-basketball",
+ "concept": "silent basketball indoor foam quiet dribble",
+ "root_id": 3375251,
+ "share_anyway": true,
+ "weight_g": 360,
+ "name": "Silent indoor basketball \u2014 high-rebound coated foam (no shedding), true size 7 / 5, 85% real-ball bounce",
+ "category": "Sports & Outdoors \u203a Team Sports \u203a Basketball \u203a Basketballs",
+ "customer": "Parents of kids who dribble indoors; apartment players practising handles",
+ "summary": "New 2025\u201326 trend with no dominant brand: NERO SPORT ~2,000/mo at $21.03 (#238 in Sports, 869 reviews); Rzkipdy size 5 ~3,000/mo at $21.79 (337); KOOWOD ~2,000/mo at $24.99 (67, launched Jan 2026); size-7 sellers at $22.48\u201325.97 selling 1,000/mo each with 298\u2013980 reviews; WAWAWEWA ~1,000/mo at $25.99; SKLZ (brand) ~800/mo at $31.28. About 10 sellers, most under 1,000 reviews.",
+ "differentiation": "Complaints repeat across 4 sellers \u2014 fix them: foam breaks down and sheds (Rzkipdy); bounce only 50\u201360% of a real ball (WAWAWEWA, B0DS25MK1T); smaller than expected / not round (NERO, B0DS25MK1T). Use denser high-rebound PU foam with a coated/laminated skin, mould to true size 7 (29.5\") and size 5 (27.5\"), and QC roundness.",
+ "improved_spec": [
+  "High-rebound PU foam, \u2265 80% of a real ball's bounce (state the % on the listing)",
+  "Coated skin \u2014 no flaking/shedding",
+  "True 29.5\" (size 7) and 27.5\" (size 5), roundness \u00b13 mm",
+  "Sizes in one listing as variations",
+  "Gift-ready box for Q4"
+ ],
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=silent+basketball+indoor",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Sports & Outdoors",
+   "rank": 238,
+   "source": "Amazon B0DB2YK57P",
+   "date": "2026-11-21"
+  },
+  "top_listings": [
+   {
+    "asin": "B0DB2YK57P",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DB2YK57P",
+    "brand": "NERO SPORT",
+    "price": 21.03,
+    "reviews": 869,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FHFSQWPP",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FHFSQWPP",
+    "brand": "Rzkipdy",
+    "price": 21.79,
+    "reviews": 337,
+    "monthly_units": 3000,
+    "units_scope": "asin",
+    "listed_since": "2025-07",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0GH2BPT8K",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0GH2BPT8K",
+    "brand": "KOOWOD",
+    "price": 24.99,
+    "reviews": 67,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2026-01",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0F6L9LJL9",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F6L9LJL9",
+    "brand": "(size 7 A)",
+    "price": 22.78,
+    "reviews": 298,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true,
+    "keepa": {
+     "now": 22.78,
+     "avg90": 22.78,
+     "avg180": 22.78,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0DS25MK1T",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DS25MK1T",
+    "brand": "(size 7 B)",
+    "price": 25.97,
+    "reviews": 980,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0CP6F37N5",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0CP6F37N5",
+    "brand": "WAWAWEWA",
+    "price": 25.99,
+    "reviews": 881,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2023",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HCW6TV7L",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HCW6TV7L",
+    "brand": "Pelidox",
+    "price": 23.74,
+    "reviews": 183,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026-08",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FTP1NTGZ",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FTP1NTGZ",
+    "brand": "SKLZ",
+    "price": 31.28,
+    "reviews": 166,
+    "monthly_units": 800,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": false
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa: KOOWOD (Jan 2026) and Pelidox (Aug 2026) already 1,000\u20132,000/mo. NERO #238 in all Sports. Q4 gift peak now; year-round indoor play.",
+  "new_listings_share": 0.5
+ },
+ "mid_competitor_daily_units": 40,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "State bounce % only if tested.",
+  "fda_class": "Not FDA. If marketed to kids under 12: CPSIA testing + Children's Product Certificate.",
+  "ip_check": "Avoid 'Bashhhketball' (SKLZ mark)."
+ },
+ "complaints": [
+  {
+   "issue": "Foam breaks down and sheds quickly (Rzkipdy, 3,000/mo)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 3,
+   "fix": "Denser PU foam with a coated/laminated skin",
+   "manufacturable": "yes \u2014 material spec; Nanjing Lexiu/Xiamen Zaifeng list PU-foam silent balls",
+   "sample_test": "500 dribbles on concrete + 500 on hardwood; check flaking",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0FHFSQWPP#customerReviews"
+   ]
+  },
+  {
+   "issue": "Bounce only 50\u201360% of a real ball (WAWAWEWA, size-7 B)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "High-rebound foam formula; measure and state bounce %",
+   "manufacturable": "yes \u2014 ask factories for rebound test data",
+   "sample_test": "Drop from 1.8 m, measure rebound vs. a real ball",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0CP6F37N5#customerReviews",
+    "https://www.amazon.com/dp/B0DS25MK1T#customerReviews"
+   ]
+  },
+  {
+   "issue": "Smaller than expected / not round (NERO SPORT, size-7 B)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "True 29.5\" / 27.5\" moulds + roundness QC",
+   "manufacturable": "yes \u2014 mould + QC spec",
+   "sample_test": "Measure circumference at 3 axes",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DB2YK57P#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Xiamen Zaifeng Sporting Equipment Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_11000038304518.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 7,
+   "unit_price": 5.0,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "silent basketball $4.10\u20135.00"
+  },
+  {
+   "name": "Nanjing Lexiu Sports Goods Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601627950633.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 4,
+   "unit_price": 6.8,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "indoor silent basketball $5.20\u20136.80; PU foam solid ball $2.90\u20133.50"
+  },
+  {
+   "name": "Ningbo Sun Fly Craft Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1600966787208.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 9,
+   "unit_price": 1.98,
+   "price_type": "advertised",
+   "moq": 500,
+   "country": "CN",
+   "notes": "custom-logo silent ball $1.60\u20131.98 (likely smaller/lower grade)"
+  }
+ ],
+ "costs": {
+  "sell_price": 22.78,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0F6L9LJL9",
+  "fba_fee": 6.3,
+  "fba_fee_source": "ESTIMATE (360 g but ~10\" cube box \u2192 large standard)",
+  "freight_per_unit": 1.2,
+  "packaging_per_unit": 0.6,
+  "package_cuft": 0.55
+ },
+ "brand_fit": {
+  "same_customer": false,
+  "same_use": false,
+  "separate_brand": true,
+  "note": "Sports / kids"
+ },
+ "risks": [
+  "Box is a ~10\" cube \u2014 FBA tier and storage driven by size, not weight",
+  "Kids' use \u2192 CPSIA testing",
+  "Trend may cool; price drifting from $26 to $21"
+ ],
+ "assumptions": "Sell at $22.78 (size-7 seller). Margin shown uses Ningbo Sun Fly's $1.98 (likely lower grade). Improved ball at $5.00: net $0.14 (1%) at $22.78, $1.77 (7%) at KOOWOD's $24.99. Duty 40%. FBA estimated."
+}

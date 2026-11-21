@@ -1,0 +1,35 @@
+{
+ "id": "pickleball-balls-durable", "concept": "outdoor pickleball balls 40 hole crack resistant pack", "root_id": 3375251, "share_anyway": true,
+ "weight_g": 160,
+ "name": "Crack-resistant outdoor pickleball balls — seamless rotational-molded, 40-hole, USA Pickleball approved, 6-pack + mesh bag",
+ "category": "Sports & Outdoors › Racquet Sports › Pickleball › Balls",
+ "customer": "Recreational and club pickleball players who go through balls fast",
+ "summary": "Fast-growing sport. Franklin X-40 dominates at $9.89 (~8,000/mo, 26.3k reviews); Amazon Basics at $6.79. Premium tier proves buyers pay for durability: Life Time 'LT Pro 48' ~4,000/mo at $23.99–44.99 (#830 in Sports, 30–46 reviews); PRO-SPIN PS-40 ~1,600/mo at $9.99–25.49 (85 reviews); Magicorange 12-pack ~700/mo at $18.98.",
+ "differentiation": "#1 complaint across the category: balls crack within weeks (LT Pro 48, Amazon Basics). Seamless rotational-molded shell (no weld seam to split), cold-weather formula, and a '30-day crack-free' replacement promise.",
+ "improved_spec": ["Rotational-molded seamless shell (vs. welded halves)", "USA Pickleball approval listing", "Cold-weather TPE blend", "Mesh carry bag", "Crack-free replacement promise"],
+ "amazon": {"search_url": "https://www.amazon.com/s?k=pickleball+balls+outdoor", "amazon_sells": true, "amazon_retail": false,
+  "main_rank": {"category": "Sports & Outdoors", "rank": 830, "source": "Amazon B0H2C3F8SQ", "date": "2026-11-21"},
+  "top_listings": [
+   {"asin": "B06XTW1BND", "parent_asin": "", "url": "https://www.amazon.com/dp/B06XTW1BND", "brand": "Franklin Sports", "price": 9.89, "reviews": 26300, "monthly_units": 8000, "units_scope": "asin", "listed_since": "2017", "is_private_label": false},
+   {"asin": "B0H2C3F8SQ", "parent_asin": "", "url": "https://www.amazon.com/dp/B0H2C3F8SQ", "brand": "Life Time (LT Pro 48)", "price": 23.99, "reviews": 46, "monthly_units": 3000, "units_scope": "asin", "listed_since": "2026", "is_private_label": false},
+   {"asin": "B0H2C56W1V", "parent_asin": "", "url": "https://www.amazon.com/dp/B0H2C56W1V", "brand": "Life Time (LT Pro 48, 12-pk)", "price": 44.99, "reviews": 30, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2026", "is_private_label": false},
+   {"asin": "B0HBZL4T7Y", "parent_asin": "", "url": "https://www.amazon.com/dp/B0HBZL4T7Y", "brand": "PRO-SPIN", "price": 9.99, "reviews": 85, "monthly_units": 1600, "units_scope": "2 listings", "listed_since": "2026", "is_private_label": true},
+   {"asin": "B0DM8YV5XQ", "parent_asin": "", "url": "https://www.amazon.com/dp/B0DM8YV5XQ", "brand": "cyclotron", "price": 9.89, "reviews": 786, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2024", "is_private_label": true},
+   {"asin": "B0CQBZ2WCN", "parent_asin": "", "url": "https://www.amazon.com/dp/B0CQBZ2WCN", "brand": "Magicorange", "price": 18.98, "reviews": 770, "monthly_units": 700, "units_scope": "asin", "listed_since": "2023", "is_private_label": true, "keepa": {"now": 18.98, "avg90": 18.98, "avg180": 18.98, "drops_per_month": 0.5}},
+   {"asin": "B0F1D8SH8F", "parent_asin": "", "url": "https://www.amazon.com/dp/B0F1D8SH8F", "brand": "Amazon Basics", "price": 6.79, "reviews": 149, "monthly_units": 1000, "units_scope": "asin", "listed_since": "2025", "is_private_label": false}
+  ]},
+ "history": {"bsr_summary": "No Keepa history (Keepa scan stuck). LT Pro 48 #830 in Sports. Pickleball still growing; spring–summer peak, indoor/winter steady.", "new_listings_share": 0.4},
+ "mid_competitor_daily_units": 35,
+ "restrictions": {"can_list": null},
+ "compliance": {"halal_ok": true, "hazmat": false, "patent_risk": "low", "claims_check": "'USA Pickleball approved' only if the ball is on the approved list.", "fda_class": "Not FDA", "ip_check": "Avoid 'Pro 48'/'X-40' marks."},
+ "complaints": [
+  {"issue": "Balls crack after < 3 weeks of play (LT Pro 48; Amazon Basics 'don't last')", "type": "defect", "fixable": true, "severity": 3, "fix": "Seamless rotational-molded shell + cold-weather blend; crack-free replacement promise", "manufacturable": "yes — Zhejiang Ama lists rotational-molded 40-hole balls", "sample_test": "Hit-wall test 2,000 strikes at 5 °C and 25 °C; check for cracks/softening", "evidence_urls": ["https://www.amazon.com/dp/B0H2C56W1V#customerReviews", "https://www.amazon.com/dp/B0F1D8SH8F#customerReviews"]}],
+ "manufacturers": [
+  {"name": "Zhejiang Ama Sport Goods Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601251513433.html", "type": "Manufacturer (per listing, unverified)", "years": 7, "unit_price": 3.6, "price_type": "advertised", "moq": 500, "country": "CN", "notes": "rotational-molded 40-hole ball $0.49–1.00 each → 6-pack ≈ $3–6 + bag"},
+  {"name": "Ningbo Sandlight Outdoor Co., Ltd.", "url": "https://www.alibaba.com/product-detail/_1601390256672.html", "type": "Manufacturer (per listing, unverified)", "years": 3, "unit_price": 3.6, "price_type": "advertised", "moq": 500, "country": "CN", "notes": "USAPA-style 40-hole outdoor balls $0.50–0.60 each"}
+ ],
+ "costs": {"sell_price": 18.98, "price_basis": "proven_listing", "price_proof_asin": "B0CQBZ2WCN", "fba_fee": 3.9, "fba_fee_source": "ESTIMATE (6 balls ~160 g + bag, small standard)", "freight_per_unit": 0.3, "packaging_per_unit": 0.4, "package_cuft": 0.05},
+ "brand_fit": {"same_customer": false, "same_use": false, "separate_brand": true, "note": "Sports"},
+ "risks": ["Franklin + Amazon Basics anchor $7–10 for standard balls", "USA Pickleball approval needed to compete for club players (testing cost)", "Life Time (gym chain) brand owns the premium 'Pro 48' story"],
+ "assumptions": "Sell a 6-pack + bag at $18.98 (Magicorange proves this price, though theirs is 12). 6 balls at ~$0.60 = $3.60. Duty 40%. FBA estimated."
+}
