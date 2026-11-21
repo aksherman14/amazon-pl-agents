@@ -1,0 +1,199 @@
+{
+ "id": "magnetic-cruise-fan",
+ "concept": "magnetic cruise approved fan rechargeable",
+ "root_id": 1055398,
+ "share_anyway": true,
+ "weight_g": 460,
+ "name": "Magnetic cruise-cabin fan \u2014 10,000 mAh all-night battery, strong magnet + hook, quiet, USB-C (cruise-approved, no plug)",
+ "category": "Home & Kitchen \u203a Heating, Cooling & Air Quality \u203a Household Fans",
+ "customer": "Cruise passengers (cabins have metal walls, no free outlets); RV/campers",
+ "summary": "Niche created by cruise travel: DRIFWIN ~4,000/mo at $21.24\u201326.99 (725 reviews, #5,942 Home & Kitchen, launched Nov 2025); same seller's 1-pack ~1,000/mo at $31.34 (544) and 2-pack ~900/mo at $38.24 (216); another ~1,000/mo at $20.39 (755); Nordmoose ~700/mo at $21.95 (432); another ~500/mo at $26.99 (240). All under 500\u2013800 reviews, ~0.7\u20131 lb.",
+ "differentiation": "Buyers love the magnet and quiet breeze; the repeated complaint (DRIFWIN, B0F1V8CF21) is that the battery doesn't last a full night. Lead with a 10,000 mAh cell and a stated 12+ hours on low, plus a ceiling hook and a 'night' mode.",
+ "improved_spec": [
+  "10,000 mAh battery, 12\u201320 h on low (tested and stated)",
+  "N52 magnet base + hanging hook",
+  "Quiet night mode < 30 dB",
+  "USB-C in, USB-A out (power bank)",
+  "Cruise-approved messaging: cordless, no surge protector needed"
+ ],
+ "amazon": {
+  "search_url": "https://www.amazon.com/s?k=magnetic+cruise+fan",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {
+   "category": "Home & Kitchen",
+   "rank": 5942,
+   "source": "Amazon B0G3XHRP4X",
+   "date": "2026-11-21"
+  },
+  "top_listings": [
+   {
+    "asin": "B0G3XHRP4X",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0G3XHRP4X",
+    "brand": "DRIFWIN",
+    "price": 21.24,
+    "reviews": 725,
+    "monthly_units": 4000,
+    "units_scope": "asin",
+    "listed_since": "2025-11",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0G3XFMHRG",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0G3XFMHRG",
+    "brand": "DRIFWIN (1-pack B)",
+    "price": 31.34,
+    "reviews": 544,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025-11",
+    "is_private_label": true,
+    "keepa": {
+     "now": 31.34,
+     "avg90": 31.34,
+     "avg180": 31.34,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0G3XKYDNK",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0G3XKYDNK",
+    "brand": "DRIFWIN (2-pack)",
+    "price": 38.24,
+    "reviews": 216,
+    "monthly_units": 900,
+    "units_scope": "asin",
+    "listed_since": "2025-11",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0F1V8CF21",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F1V8CF21",
+    "brand": "(cruise fan B)",
+    "price": 20.39,
+    "reviews": 755,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0H4QJ1TLG",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H4QJ1TLG",
+    "brand": "Nordmoose",
+    "price": 21.95,
+    "reviews": 432,
+    "monthly_units": 700,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0G6RZKRSF",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0G6RZKRSF",
+    "brand": "(cruise fan C)",
+    "price": 26.99,
+    "reviews": 240,
+    "monthly_units": 500,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa: DRIFWIN launched Nov 2025 and already ~6,000/mo across 3 listings. Cruise travel peaks Jan\u2013Aug; gift lift Q4.",
+  "new_listings_share": 0.5
+ },
+ "mid_competitor_daily_units": 33,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": true,
+  "patent_risk": "low",
+  "claims_check": "Runtime claims must match testing; don't claim a cruise line 'approves' \u2014 say 'cordless, cruise-friendly'.",
+  "fda_class": "Not FDA. FCC + lithium (UN38.3/MSDS); 10,000 mAh = 37 Wh, under 100 Wh.",
+  "ip_check": "Generic; not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Battery doesn't last a full night (DRIFWIN 4,000/mo, B0F1V8CF21)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 3,
+   "fix": "10,000 mAh cell, stated 12+ h on low, night mode",
+   "manufacturable": "yes \u2014 Shenzhen Hebron lists 6,000 mAh wall fans; ask for 10,000 mAh",
+   "sample_test": "Run on low from full until off; must exceed 12 h",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0G3XHRP4X#customerReviews",
+    "https://www.amazon.com/dp/B0F1V8CF21#customerReviews"
+   ]
+  },
+  {
+   "issue": "Durability mixed \u2014 stops working (B0F1V8CF21, DRIFWIN)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Brushless motor + 12-month warranty",
+   "manufacturable": "yes \u2014 component spec",
+   "sample_test": "72 h continuous run test",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0F1V8CF21#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Shenzhen Pioneer Technology Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601829957238.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 6,
+   "unit_price": 4.88,
+   "price_type": "advertised",
+   "moq": 500,
+   "country": "CN",
+   "notes": "magnetic bladeless fan $4.74\u20134.88; rechargeable 13,000 rpm fan $6.50\u20137.00 \u2014 ask for 10,000 mAh version"
+  },
+  {
+   "name": "Shenzhen Hebron Technology Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601267780723.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 8,
+   "unit_price": 14.4,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "6,000 mAh portable wall fan $13.40\u201314.40"
+  }
+ ],
+ "costs": {
+  "sell_price": 31.34,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0G3XFMHRG",
+  "fba_fee": 5.2,
+  "fba_fee_source": "ESTIMATE (460 g large standard, battery)",
+  "freight_per_unit": 0.7,
+  "packaging_per_unit": 0.5,
+  "package_cuft": 0.08
+ },
+ "brand_fit": {
+  "same_customer": false,
+  "same_use": false,
+  "separate_brand": true,
+  "note": "Travel \u2014 pairs with toiletry bag (#22), travel pillow (#16)"
+ },
+ "risks": [
+  "Lithium battery: hazmat review + paperwork",
+  "DRIFWIN owns most of the demand",
+  "10,000 mAh raises unit cost vs the cheap handheld fans"
+ ],
+ "assumptions": "Sell at $31.34 (DRIFWIN 1-pack). Margin shown uses Pioneer's $4.88 magnetic fan (standard battery). Bigger 10,000 mAh battery adds cost: at $8 \u2192 $5.10 (16%); at $10 \u2192 $2.30 (7%). DRIFWIN's main listing sells at $21.24 \u2014 at that price the improved fan barely breaks even. Duty 40%. FBA estimated."
+}
