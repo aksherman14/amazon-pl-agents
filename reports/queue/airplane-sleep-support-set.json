@@ -1,0 +1,190 @@
+{
+ "id": "airplane-sleep-support-set",
+ "concept": "airplane sleep support system headrest strap arm sling",
+ "root_id": 1055398,
+ "share_anyway": true,
+ "weight_g": 450,
+ "name": "3-in-1 airplane sleep support \u2014 headrest strap with quick buckle, padded arm sling, memory-foam head pad",
+ "category": "Home & Kitchen \u203a Bedding \u203a Bed Pillows \u203a Travel Pillows",
+ "customer": "Long-haul and red-eye flyers who can't sleep upright",
+ "summary": "New category beside classic neck pillows: AirSlyng 3-in-1 ~8,000/mo at $49.99 (655 reviews, launched Nov 2024); two 2026 '3-in-1 travel sleep sets' ~1,000/mo each at $44.99 (50 reviews); Trtl ~4,000/mo at $47.99 (37.8k); inflatable cushion ~1,000/mo at $75.99. Classic U-pillows sell at $15\u201331.",
+ "differentiation": "AirSlyng buyers love the arm sling but say it's hard to attach to the headrest and some still get neck discomfort. Fix: one-hand quick-release buckle that fits any headrest (no threading), adjustable head-pad height, softer memory foam.",
+ "improved_spec": [
+  "Quick-release buckle, fits any seat in < 10 s",
+  "Height-adjustable memory-foam head pad",
+  "Padded arm sling",
+  "Packs into its own pouch (< 1 lb)"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0DPBF69C3",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DPBF69C3",
+    "brand": "AirSlyng",
+    "price": 49.99,
+    "reviews": 655,
+    "monthly_units": 8000,
+    "units_scope": "asin",
+    "listed_since": "2024-11",
+    "is_private_label": true
+   },
+   {
+    "asin": "B00LB7REBE",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B00LB7REBE",
+    "brand": "Trtl",
+    "price": 47.99,
+    "reviews": 37800,
+    "monthly_units": 4000,
+    "units_scope": "asin",
+    "listed_since": "2014",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HLKS9JNX",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HLKS9JNX",
+    "brand": "(3-in-1 set A)",
+    "price": 44.99,
+    "reviews": 50,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true,
+    "keepa": {
+     "now": 44.99,
+     "avg90": 44.99,
+     "avg180": 44.99,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0HLPQL9TR",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HLPQL9TR",
+    "brand": "(3-in-1 set B)",
+    "price": 44.99,
+    "reviews": 50,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FTFN48GK",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FTFN48GK",
+    "brand": "(inflatable cushion)",
+    "price": 75.99,
+    "reviews": 334,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0D9PH3FRB",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0D9PH3FRB",
+    "brand": "(memory-foam U)",
+    "price": 31.2,
+    "reviews": 3100,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.35
+ },
+ "mid_competitor_daily_units": 33,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "medium",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Hard to attach to the headrest (AirSlyng)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Quick-release buckle strap, no threading",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Fit test on 3 airline-style headrests + car seat",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DPBF69C3#customerReviews"
+   ]
+  },
+  {
+   "issue": "Some users still get neck discomfort (AirSlyng)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Height-adjustable, softer memory-foam pad",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "10 testers, 1-hour seated trial",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DPBF69C3#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Yiwu Bewalker Commodity Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1601514745650.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 14,
+   "unit_price": 8.0,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "travel pillows $3.10\u20134.70, hooded $10 \u2014 custom strap + sling set est. ~$8"
+  },
+  {
+   "name": "Guangzhou Wenjian Household Products Co., Ltd.",
+   "url": "https://www.alibaba.com/product-detail/_1600336885836.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 10,
+   "unit_price": 8.0,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "memory-foam travel pillow $2.40\u20132.80; strap/sling extra"
+  }
+ ],
+ "costs": {
+  "sell_price": 44.99,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0HLKS9JNX",
+  "fba_fee": 5.4,
+  "fba_fee_source": "ESTIMATE (450 g large standard)",
+  "freight_per_unit": 0.8,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.15
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Travel \u2014 with hooded pillow (#16), toiletry bag (#22), cruise fan (#32)"
+ },
+ "risks": [
+  "AirSlyng may hold a patent on the strap+sling system \u2014 check before sampling",
+  "Custom sewn set: unit cost is an estimate until quoted",
+  "Trtl brand at $47.99"
+ ],
+ "assumptions": "Sell at $44.99 (B0HLKS9JNX). Factory prices advertised (not quotes). Other cost cases: at $6.00 factory \u2192 $17.63 (39%); at $10.00 factory \u2192 $12.03 (27%). Duty 40%. FBA ESTIMATE (450 g large standard)."
+}
