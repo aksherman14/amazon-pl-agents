@@ -1,0 +1,157 @@
+{
+  "id": "dial-angle-knife-sharpener",
+  "concept": "dial angle knife sharpener 5 in 1 diamond ceramic",
+  "root_id": 1055398,
+  "share_anyway": true,
+  "weight_g": 420,
+  "name": "5-in-1 dial-angle knife sharpener \u2014 15/17/20/25\u00b0 click dial, diamond + ceramic stages, scissors slot, suction base",
+  "category": "Home & Kitchen \u203a Kitchen Utensils \u203a Knife Sharpeners",
+  "customer": "Home cooks with mixed Western/Japanese knives",
+  "summary": "Croco Dial 5-in-1 (launched Feb 2026) ~6,000/mo at $37.99 with 682 reviews (#1,489 Kitchen); knife & scissor sharpener ~1,000/mo at $39.99 (3,200); Longzon 6-in-1 ~800/mo at $16.13. (Rolling sharpeners are a separate concept \u2014 see #1\u2013#2.)",
+  "differentiation": "Croco buyers: some say it sharpens great, others that it 'doesn't work at all' \u2014 usually wrong angle/grit. Fix: a clear click dial with the angle printed per knife type, a coarse diamond stage for dull knives + fine ceramic, and a suction base so it doesn't slip; a quick-start card with angles for common brands.",
+  "improved_spec": [
+    "Click dial 15\u00b0/17\u00b0/20\u00b0/25\u00b0 with knife-type labels",
+    "Coarse diamond + fine ceramic + honing stages",
+    "Scissor slot",
+    "Suction/silicone base",
+    "Angle cheat-sheet card"
+  ],
+  "amazon": {
+    "search_url": "",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {},
+    "top_listings": [
+      {
+        "asin": "B0GM8TBQTN",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0GM8TBQTN",
+        "brand": "Croco Dial",
+        "price": 37.99,
+        "reviews": 682,
+        "monthly_units": 6000,
+        "units_scope": "asin",
+        "listed_since": "2026-02",
+        "is_private_label": true,
+        "keepa": {
+          "now": 37.99,
+          "avg90": 37.99,
+          "avg180": 37.99,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B08FX7N8ZQ",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B08FX7N8ZQ",
+        "brand": "(knife & scissor)",
+        "price": 39.99,
+        "reviews": 3200,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2020",
+        "is_private_label": true
+      },
+      {
+        "asin": "B098J9GV2P",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B098J9GV2P",
+        "brand": "Longzon 6-in-1",
+        "price": 16.13,
+        "reviews": 4200,
+        "monthly_units": 800,
+        "units_scope": "asin",
+        "listed_since": "2021",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+    "new_listings_share": 0.35
+  },
+  "mid_competitor_daily_units": 60,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "medium",
+    "claims_check": "None.",
+    "fda_class": "Not FDA",
+    "ip_check": "Not checked."
+  },
+  "complaints": [
+    {
+      "issue": "'Doesn't work at all' for some buyers \u2014 wrong angle/grit (Croco Dial)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Labelled click dial + coarse diamond stage + angle card",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Sharpen 5 dull knives (German, Japanese, serrated excluded); paper-cut test",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0GM8TBQTN#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Chinagama Industrial Corporation",
+      "url": "https://www.alibaba.com/product-detail/_1601905829261.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 25,
+      "unit_price": 5.79,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "5-in-1 adjustable sharpener $4.79\u20135.79"
+    },
+    {
+      "name": "Yangjiang Yorkitchen Industrial Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1601487396083.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 11,
+      "unit_price": 2.3,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "6-in-1 all-in-one knife sharpener $2.10\u20132.30"
+    }
+  ],
+  "costs": {
+    "sell_price": 37.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0GM8TBQTN",
+    "fba_fee": 4.9,
+    "fba_fee_source": "ESTIMATE (420 g large standard)",
+    "freight_per_unit": 0.6,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.08
+  },
+  "brand_fit": {
+    "separate_brand": true,
+    "note": "Kitchen"
+  },
+  "risks": [
+    "Close to rolling sharpeners sent as #1\u2013#2 (same customer, different tool)",
+    "Croco Dial design may be patented \u2014 check",
+    "Kitchen tool reviews hinge on first-use success"
+  ],
+  "assumptions": "Sell at $37.99 (B0GM8TBQTN). Factory prices advertised (not quotes). Other cost cases: at $5.79 factory \u2192 $13.61 (36%). Duty 40%. FBA ESTIMATE (420 g large standard).",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Patent risk: medium",
+    "fails": [
+      "Patent risk: medium",
+      "Only 0 of top listings under 500 reviews",
+      "Croco Dial holds 77% of niche sales"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $16.13: net $2.33 (14%)"
+    ]
+  },
+  "ref": "#40"
+}
