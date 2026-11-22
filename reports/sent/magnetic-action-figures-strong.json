@@ -1,0 +1,203 @@
+{
+  "id": "magnetic-action-figures-strong",
+  "concept": "magnetic action figures building toys",
+  "root_id": 165793011,
+  "share_anyway": true,
+  "weight_g": 300,
+  "name": "Magnetic action figure set \u2014 24 pcs with strong fully-enclosed N52 magnets, thicker ABS limbs, storage case",
+  "category": "Toys & Games \u203a Building Toys \u203a Magnetic Building",
+  "customer": "Parents of kids 3\u20138",
+  "summary": "Newer niche: B0FR47VYKH ~5,000/mo at $25.19 (546 reviews, launched Oct 2025); B0BYTL335K ~2,000/mo at $24.49; B092YSK3SK and B0CJCRGFRX ~1,000/mo at $27\u201328; B0F1TD7QV4 ~700/mo at $32.99 (191 reviews). Very light (~0.4 lb).",
+  "differentiation": "Buyers say the magnets are weak (B0F1TD7QV4) and that pieces break easily (B0FSXBG5JG). Fix: stronger fully-enclosed magnets (pull strength printed on box), thicker ABS limbs with ultrasonic welding so magnets can't come loose, and a storage case.",
+  "improved_spec": [
+    "24 pieces, stronger enclosed magnets (pull force on box)",
+    "Thicker ABS, ultrasonic-welded \u2014 magnets can't fall out",
+    "Storage case + idea cards",
+    "Bright colors, BPA-free"
+  ],
+  "amazon": {
+    "search_url": "",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {},
+    "top_listings": [
+      {
+        "asin": "B0FR47VYKH",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0FR47VYKH",
+        "brand": "Generic A",
+        "price": 25.19,
+        "reviews": 546,
+        "monthly_units": 5000,
+        "units_scope": "asin",
+        "listed_since": "2025-10",
+        "is_private_label": true,
+        "keepa": {
+          "now": 25.19,
+          "avg90": 25.19,
+          "avg180": 25.19,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0BYTL335K",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0BYTL335K",
+        "brand": "Generic B",
+        "price": 24.49,
+        "reviews": 3413,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2023",
+        "is_private_label": true
+      },
+      {
+        "asin": "B092YSK3SK",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B092YSK3SK",
+        "brand": "Generic C",
+        "price": 27.19,
+        "reviews": 2102,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2021",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0CJCRGFRX",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0CJCRGFRX",
+        "brand": "Generic D",
+        "price": 27.99,
+        "reviews": 501,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2023",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0F1TD7QV4",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0F1TD7QV4",
+        "brand": "Generic E",
+        "price": 32.99,
+        "reviews": 191,
+        "monthly_units": 700,
+        "units_scope": "weak magnets",
+        "listed_since": "2025",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0FSXBG5JG",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0FSXBG5JG",
+        "brand": "Generic F",
+        "price": 27.99,
+        "reviews": 128,
+        "monthly_units": 500,
+        "units_scope": "break easily",
+        "listed_since": "2025",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+    "new_listings_share": 0.35
+  },
+  "mid_competitor_daily_units": 150,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "None.",
+    "fda_class": "Not FDA",
+    "ip_check": "Not checked."
+  },
+  "complaints": [
+    {
+      "issue": "Weak magnets (B0F1TD7QV4)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Stronger enclosed magnets, pull force on box",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Pull test on sample: hold 5-piece tower upside down",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0F1TD7QV4#customerReviews"
+      ]
+    },
+    {
+      "issue": "Pieces break easily (B0FSXBG5JG)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Thicker ABS + ultrasonic welding",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Drop test 1 m x 10 on sample",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FSXBG5JG#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Zhejiang Top Teaching Holdings",
+      "url": "https://www.alibaba.com/product-detail/_1600516828881.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 8,
+      "unit_price": 2.6,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "magnetic figures toy $2.58 (small set) \u2013 $7\u20138 (big set)"
+    },
+    {
+      "name": "Yuyao Jumbo Toys Technology",
+      "url": "https://www.alibaba.com/product-detail/_1601806587547.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 6,
+      "unit_price": 3.0,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "magnetic building figures $2.50\u20133.20"
+    }
+  ],
+  "costs": {
+    "sell_price": 25.19,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0FR47VYKH",
+    "fba_fee": 4.5,
+    "fba_fee_source": "ESTIMATE (300 g toy)",
+    "freight_per_unit": 0.45,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.1
+  },
+  "brand_fit": {
+    "separate_brand": true,
+    "note": "Toys"
+  },
+  "risks": [
+    "Magnets in a kids toy: ASTM F963 magnet rules + CPC \u2014 magnets must be fully enclosed",
+    "Leader holds a large share",
+    "Low price ceiling ~$25"
+  ],
+  "assumptions": "Sell at $25.19 (B0FR47VYKH). Factory prices advertised (not quotes). Other cost cases: at $4.00 factory \u2192 $7.15 (28%); at $6.00 factory \u2192 $4.35 (17%). Duty 40%. FBA ESTIMATE (300 g toy).",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 2 of top listings under 500 reviews",
+    "fails": [
+      "Only 2 of top listings under 500 reviews",
+      "Generic A holds 49% of niche sales"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $24.49: net $8.59 (35%)"
+    ]
+  },
+  "ref": "#46"
+}
