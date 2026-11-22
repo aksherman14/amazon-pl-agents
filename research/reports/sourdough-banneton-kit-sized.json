@@ -1,0 +1,192 @@
+{
+ "id": "sourdough-banneton-kit-sized",
+ "concept": "bread banneton proofing basket sourdough kit",
+ "root_id": 284507,
+ "share_anyway": true,
+ "weight_g": 700,
+ "name": "Sourdough banneton kit \u2014 10\" round + 10\" oval rattan baskets (sized for 1,000 g dough, printed on box), liners, lame, bowl + bench scrapers, dough whisk",
+ "category": "Home & Kitchen \u203a Kitchen & Dining \u203a Bakeware \u203a Bread & Loaf Pans \u203a Proofing Baskets",
+ "customer": "Home sourdough bakers and baking-gift buyers",
+ "summary": "Strong, fragmented kit market at $20\u201325: B0FP3SBXW9 ~6,000/mo at $24.67; B0DPJSTLH5 ~4,000/mo at $22.49; B0CXSGQKF6 ~4,000/mo at $17.47; Saint Germain banneton ~3,000/mo at $20.99 (745 reviews, launched Sep 2024); B0FMDW3GTB ~1,000/mo at $22.56 with only 279 reviews. Light (~1.5 lb).",
+ "differentiation": "Buyers say baskets are smaller than expected (Saint Germain, B0FMDW3GTB) and report construction issues / pieces not holding up. Fix: two full 10\" baskets with dough capacity printed on the box and in image 2 ('fits a 1,000 g loaf'), smooth sanded rattan with no splinters, and a sturdier metal lame with spare blades.",
+ "improved_spec": [
+  "10\" round + 10\" oval rattan baskets, sanded smooth \u2014 capacity printed",
+  "2 linen liners",
+  "Metal lame + 5 spare blades",
+  "Bowl scraper + steel bench scraper",
+  "Danish dough whisk"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0FP3SBXW9",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FP3SBXW9",
+    "brand": "Kit brand A",
+    "price": 24.67,
+    "reviews": 7810,
+    "monthly_units": 6000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0DPJSTLH5",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DPJSTLH5",
+    "brand": "Kit brand B",
+    "price": 22.49,
+    "reviews": 2052,
+    "monthly_units": 4000,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0DFXSL2G6",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DFXSL2G6",
+    "brand": "Saint Germain Bakery",
+    "price": 20.99,
+    "reviews": 745,
+    "monthly_units": 3000,
+    "units_scope": "size: some say smaller than expected",
+    "listed_since": "2024-09",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FMDW3GTB",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FMDW3GTB",
+    "brand": "Kit brand C",
+    "price": 22.56,
+    "reviews": 279,
+    "monthly_units": 1000,
+    "units_scope": "construction issues",
+    "listed_since": "2025",
+    "is_private_label": true,
+    "keepa": {
+     "now": 22.56,
+     "avg90": 22.56,
+     "avg180": 22.56,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0D91ZY3P4",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0D91ZY3P4",
+    "brand": "Kit brand D",
+    "price": 19.54,
+    "reviews": 301,
+    "monthly_units": 700,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.35
+ },
+ "mid_competitor_daily_units": 100,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Baskets smaller than expected (Saint Germain, B0FMDW3GTB)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Two 10\" baskets, capacity printed on box and image 2",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Proof a 1,000 g dough in the sample basket",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DFXSL2G6#customerReviews",
+    "https://www.amazon.com/dp/B0FMDW3GTB#customerReviews"
+   ]
+  },
+  {
+   "issue": "Construction issues / doesn't hold up",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Sanded rattan, metal lame with spare blades",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Check sample for splinters and loose cane",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0FMDW3GTB#customerReviews",
+    "https://www.amazon.com/dp/B0DNRSYQ2T#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Guangdong Wina Industrial",
+   "url": "https://www.alibaba.com/product-detail/_1601412192384.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 14,
+   "unit_price": 7.6,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "6-pc proofing basket baking set $7.29\u20137.99; 12-pc $9.90\u201310.60"
+  },
+  {
+   "name": "Yangjiang Golden View",
+   "url": "https://www.alibaba.com/product-detail/_1600149173695.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 13,
+   "unit_price": 4.2,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "9\" banneton $4.00\u20134.40"
+  },
+  {
+   "name": "Yiwu City Geling Bamboo",
+   "url": "https://www.alibaba.com/product-detail/_1601331622000.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 7,
+   "unit_price": 2.9,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "10\" basket $2.70\u20133.20 \u2014 cheapest basket source"
+  }
+ ],
+ "costs": {
+  "sell_price": 22.56,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0FMDW3GTB",
+  "fba_fee": 6.0,
+  "fba_fee_source": "ESTIMATE (700 g kit)",
+  "freight_per_unit": 0.9,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.2
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Kitchen / baking gifts"
+ },
+ "risks": [
+  "Rattan is a natural material \u2014 USDA/APHIS: needs fumigation/clean wood certificate",
+  "Mold complaints if buyers don't dry baskets \u2014 add care card",
+  "Many sellers; differentiate on images"
+ ],
+ "assumptions": "Sell at $22.56 (B0FMDW3GTB). Factory prices advertised (not quotes). Other cost cases: at $6.00 factory \u2192 $0.21 (1%); at $9.00 factory \u2192 $-3.99 (-18%). Duty 40%. FBA ESTIMATE (700 g kit)."
+}
