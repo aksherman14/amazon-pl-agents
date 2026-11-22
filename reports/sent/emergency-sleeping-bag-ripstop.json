@@ -1,0 +1,195 @@
+{
+  "id": "emergency-sleeping-bag-ripstop",
+  "concept": "emergency survival sleeping bag mylar bivy",
+  "root_id": 3375251,
+  "share_anyway": true,
+  "weight_g": 230,
+  "name": "Emergency survival sleeping bag \u2014 ripstop-reinforced thermal mylar, taped seams, drawstring hood, whistle + stuff sack",
+  "category": "Sports & Outdoors \u203a Camping & Hiking \u203a Emergency & Survival \u203a Bivy Sacks",
+  "customer": "Hikers, car/go-bag kits, winter driving",
+  "summary": "Steady prep/outdoor niche: Mylar sleeping bag ~2,000/mo at $31.99 (1,336 reviews); 2-pack ~3,000/mo at $22.99 (3,009); B0DKDVY9C7 ~1,000/mo at $24.99 (618); one with extras ~1,000/mo at $34.99 (62 reviews); Life Bivy ~700/mo at $21.95; a 2026 newcomer ~700/mo at $18.99 (2 reviews). All 0.2\u20130.9 lb.",
+  "differentiation": "B0DKDVY9C7 buyers: some bags rip. Fix: ripstop-reinforced thermal film with taped seams, a drawstring hood, and a reusable stuff sack + whistle \u2014 positioned as reusable, not one-time.",
+  "improved_spec": [
+    "Ripstop-laminated thermal film",
+    "Taped/welded seams",
+    "Drawstring hood",
+    "Stuff sack + whistle + paracord",
+    "Sizes: standard and XL"
+  ],
+  "amazon": {
+    "search_url": "",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {},
+    "top_listings": [
+      {
+        "asin": "B0C159G39Z",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0C159G39Z",
+        "brand": "(mylar bag A)",
+        "price": 31.99,
+        "reviews": 1336,
+        "monthly_units": 2000,
+        "units_scope": "asin",
+        "listed_since": "2023",
+        "is_private_label": true
+      },
+      {
+        "asin": "B01HGV8R50",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B01HGV8R50",
+        "brand": "(2-pack)",
+        "price": 22.99,
+        "reviews": 3009,
+        "monthly_units": 3000,
+        "units_scope": "asin",
+        "listed_since": "2016",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0DKDVY9C7",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0DKDVY9C7",
+        "brand": "(survival bag)",
+        "price": 24.99,
+        "reviews": 618,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2024-10",
+        "is_private_label": true,
+        "keepa": {
+          "now": 24.99,
+          "avg90": 24.99,
+          "avg180": 24.99,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0DKFZGRLK",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0DKFZGRLK",
+        "brand": "(bag + extras)",
+        "price": 34.99,
+        "reviews": 62,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2024",
+        "is_private_label": true
+      },
+      {
+        "asin": "B07681P4RZ",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B07681P4RZ",
+        "brand": "Life Bivy",
+        "price": 21.95,
+        "reviews": 5115,
+        "monthly_units": 700,
+        "units_scope": "asin",
+        "listed_since": "2017",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0HQNYQ89M",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0HQNYQ89M",
+        "brand": "(2026 newcomer)",
+        "price": 18.99,
+        "reviews": 2,
+        "monthly_units": 700,
+        "units_scope": "asin",
+        "listed_since": "2026",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+    "new_listings_share": 0.2
+  },
+  "mid_competitor_daily_units": 40,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "None.",
+    "fda_class": "Not FDA",
+    "ip_check": "Not checked."
+  },
+  "complaints": [
+    {
+      "issue": "Rips (B0DKDVY9C7)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Ripstop-laminated film + taped seams",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Body-weight roll test on gravel; seam pull test",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0DKDVY9C7#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Ningbo Homful Import And Export Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_62329066381.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 13,
+      "unit_price": 5.5,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "ultralight outdoor sleeping bags $3.80\u20135.50 (ask for thermal mylar bivy)"
+    },
+    {
+      "name": "Ningbo Homful (bivy line)",
+      "url": "https://www.alibaba.com/product-detail/_62327685676.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 13,
+      "unit_price": 8.1,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "outdoor ultralight bag $7.80\u20139.30"
+    }
+  ],
+  "costs": {
+    "sell_price": 24.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0DKDVY9C7",
+    "fba_fee": 3.9,
+    "fba_fee_source": "ESTIMATE (230 g small standard)",
+    "freight_per_unit": 0.3,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.03
+  },
+  "brand_fit": {
+    "separate_brand": true,
+    "note": "Outdoor/emergency \u2014 with headlamp (#15), lantern (#26)"
+  },
+  "risks": [
+    "Homful name says 'Import And Export' \u2014 may be a trader; find a 2nd factory",
+    "Cheap 2-packs at $11/bag",
+    "Mylar commodity \u2014 the ripstop upgrade must be visible in photos"
+  ],
+  "assumptions": "Sell at $24.99 (B0DKDVY9C7). Factory prices advertised (not quotes). Other cost cases: at $3.00 factory \u2192 $9.32 (37%); at $5.50 factory \u2192 $5.82 (23%). Duty 40%. FBA ESTIMATE (230 g small standard).",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 2 of top listings under 500 reviews",
+    "fails": [
+      "Only 2 of top listings under 500 reviews",
+      "Only 1 verified manufacturer(s); need 2",
+      "Net margin 9% < 30%",
+      "ROI 18% < 80%"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "Dropped as traders: Ningbo Homful Import And Export Co., Ltd.",
+      "If forced to the cheapest comparable price $18.99: net $-2.26 (-12%)"
+    ]
+  },
+  "ref": "#42"
+}

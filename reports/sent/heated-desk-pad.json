@@ -1,0 +1,147 @@
+{
+  "id": "heated-desk-pad",
+  "concept": "heated desk pad mouse pad warmer",
+  "root_id": 1064954,
+  "share_anyway": true,
+  "weight_g": 590,
+  "name": "Heated desk pad \u2014 3 heat levels with 2-hour auto-off, reinforced heating film, waterproof PU, 31.5\" x 13\"",
+  "category": "Office Products \u203a Desk Accessories \u203a Desk Pads",
+  "customer": "Home-office workers with cold hands in winter",
+  "summary": "Seasonal-winter office item with two sellers doing ~1,000/mo each: B0DC7TRL94 at $26.99 (735 reviews, launched Aug 2024) and B0DK8ZV5X2 at $22.99 (170 reviews). Both under 1.5 lb.",
+  "differentiation": "The SAME complaint on both listings: it breaks / stops heating after ~3 months. Fix: reinforced carbon-fibre heating film with strain relief at the cable, UL/ETL-listed adapter, 12-month warranty, plus a 2-hour auto-off and timer.",
+  "improved_spec": [
+    "Reinforced heating film + cable strain relief",
+    "3 heat levels, 1/2/4-h timer, auto-off",
+    "UL/ETL adapter",
+    "Waterproof PU top, non-slip base",
+    "12-month warranty card"
+  ],
+  "amazon": {
+    "search_url": "",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {},
+    "top_listings": [
+      {
+        "asin": "B0DC7TRL94",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0DC7TRL94",
+        "brand": "(heated pad A)",
+        "price": 26.99,
+        "reviews": 735,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2024-08",
+        "is_private_label": true,
+        "keepa": {
+          "now": 26.99,
+          "avg90": 26.99,
+          "avg180": 26.99,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0DK8ZV5X2",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0DK8ZV5X2",
+        "brand": "(heated pad B)",
+        "price": 22.99,
+        "reviews": 170,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2024",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+    "new_listings_share": 0.5
+  },
+  "mid_competitor_daily_units": 33,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "None.",
+    "fda_class": "Not FDA. Corded heater: UL/ETL listed adapter, FCC.",
+    "ip_check": "Not checked."
+  },
+  "complaints": [
+    {
+      "issue": "Breaks / stops heating after ~3 months (both sellers)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Reinforced heating film + strain relief + UL adapter + warranty",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Run 8 h/day for 21 days; flex the cable 500 times",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0DC7TRL94#customerReviews",
+        "https://www.amazon.com/dp/B0DK8ZV5X2#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Guangzhou Sanxing Technology Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1600396553673.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 6,
+      "unit_price": 4.85,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "heated 3-speed touch desk mat $4.78\u20134.85"
+    },
+    {
+      "name": "Zhenjiang Riyang Electrical Co., Ltd.",
+      "url": "https://www.alibaba.com/product-detail/_1602005395504.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 3,
+      "unit_price": 4.66,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "silicone heated desk mat $4.66"
+    }
+  ],
+  "costs": {
+    "sell_price": 26.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0DC7TRL94",
+    "fba_fee": 5.6,
+    "fba_fee_source": "ESTIMATE (590 g rolled, large standard)",
+    "freight_per_unit": 0.9,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.12
+  },
+  "brand_fit": {
+    "separate_brand": true,
+    "note": "Home office"
+  },
+  "risks": [
+    "Winter-seasonal (Oct\u2013Feb)",
+    "Corded heating product: UL/ETL and FCC paperwork",
+    "Only 2 sellers prove demand"
+  ],
+  "assumptions": "Sell at $26.99 (B0DC7TRL94). Factory prices advertised (not quotes). Other cost cases: at $6.50 factory \u2192 $3.38 (12%). Duty 40%. FBA ESTIMATE (590 g rolled, large standard).",
+  "evaluation": {
+    "verdict": "REJECT",
+    "reason": "Only 1 of top listings under 500 reviews",
+    "fails": [
+      "Only 1 of top listings under 500 reviews",
+      "(heated pad A) holds 50% of niche sales",
+      "Net margin 22% < 30%",
+      "ROI 76% < 80%"
+    ],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "If forced to the cheapest comparable price $22.99: net $3.00 (13%)"
+    ]
+  },
+  "ref": "#43"
+}
