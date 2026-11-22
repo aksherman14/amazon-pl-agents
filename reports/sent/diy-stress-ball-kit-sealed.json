@@ -1,0 +1,203 @@
+{
+  "id": "diy-stress-ball-kit-sealed",
+  "concept": "diy stress ball making kit",
+  "root_id": 165793011,
+  "share_anyway": true,
+  "weight_g": 300,
+  "name": "DIY stress ball making kit \u2014 thick double-layer skins, screw-cap seals (no zip ties), fillings, funnels, 12 balls",
+  "category": "Toys & Games \u203a Arts & Crafts \u203a Craft Kits",
+  "customer": "Kids 8+, tweens and party/gift buyers",
+  "summary": "Brand-new, fast-growing niche (listings launched mid-2025 to spring 2026): FG8GFPFL ~5,000/mo at $26.99 (269 reviews); FB8SQCBK ~4,000/mo at $38.39 (289); G7DV15M8 ~2,000/mo at $23.79 (222); GWPXSVHQ ~2,000/mo at $49.99 (60); Anergoo ~1,000/mo at $33.99 (222). Neighbouring Taba squishy kit does ~30,000/mo. Very light (~0.25 lb).",
+  "differentiation": "Clear, repeated complaints: 'no way to seal the plugs properly' (FG8GFPFL), 'zip ties don't stay secure' and 'skins developed holes quickly' (FB8SQCBK), 'breakage within an hour' (FG8GFPFL), low quality (GWPXSVHQ). Fix: thick double-layer TPR skins and a screw-cap seal plug for every ball \u2014 no zip ties, no leaks. Lead image: 'Sealed for good \u2014 no zip ties'.",
+  "improved_spec": [
+    "12 thick double-layer TPR skins",
+    "Screw-cap seal plugs (replace zip ties)",
+    "Fillings: beads, foam balls, flour-free dough, glitter",
+    "2 funnels + spoon + tray",
+    "Leak-tested: squeeze test card in box"
+  ],
+  "amazon": {
+    "search_url": "",
+    "amazon_sells": false,
+    "amazon_retail": false,
+    "main_rank": {},
+    "top_listings": [
+      {
+        "asin": "B0FG8GFPFL",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0FG8GFPFL",
+        "brand": "Generic A",
+        "price": 26.99,
+        "reviews": 269,
+        "monthly_units": 5000,
+        "units_scope": "plugs won't seal, breaks within an hour",
+        "listed_since": "2025-07",
+        "is_private_label": true,
+        "keepa": {
+          "now": 26.99,
+          "avg90": 26.99,
+          "avg180": 26.99,
+          "drops_per_month": 0.5
+        }
+      },
+      {
+        "asin": "B0FB8SQCBK",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0FB8SQCBK",
+        "brand": "Generic B",
+        "price": 38.39,
+        "reviews": 289,
+        "monthly_units": 4000,
+        "units_scope": "zip ties loosen, skins get holes",
+        "listed_since": "2025 (est. from ASIN)",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0G7DV15M8",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0G7DV15M8",
+        "brand": "Generic C",
+        "price": 23.79,
+        "reviews": 222,
+        "monthly_units": 2000,
+        "units_scope": "durability mixed",
+        "listed_since": "2026 H1 (est.)",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0GWPXSVHQ",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0GWPXSVHQ",
+        "brand": "Generic D",
+        "price": 49.99,
+        "reviews": 60,
+        "monthly_units": 2000,
+        "units_scope": "low quality",
+        "listed_since": "2026-04 (est.)",
+        "is_private_label": true
+      },
+      {
+        "asin": "B0GMBLJ4BF",
+        "parent_asin": "",
+        "url": "https://www.amazon.com/dp/B0GMBLJ4BF",
+        "brand": "Anergoo",
+        "price": 33.99,
+        "reviews": 222,
+        "monthly_units": 1000,
+        "units_scope": "asin",
+        "listed_since": "2026 H1 (est.)",
+        "is_private_label": true
+      }
+    ]
+  },
+  "history": {
+    "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+    "new_listings_share": 0.4
+  },
+  "mid_competitor_daily_units": 130,
+  "restrictions": {
+    "can_list": null
+  },
+  "compliance": {
+    "halal_ok": true,
+    "hazmat": false,
+    "patent_risk": "low",
+    "claims_check": "None.",
+    "fda_class": "Not FDA",
+    "ip_check": "Not checked."
+  },
+  "complaints": [
+    {
+      "issue": "Plugs won't seal / zip ties loosen (FG8GFPFL, FB8SQCBK)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Screw-cap seal plug per ball",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Fill 5 sample balls, squeeze 200x each, check for leaks",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FG8GFPFL#customerReviews",
+        "https://www.amazon.com/dp/B0FB8SQCBK#customerReviews"
+      ]
+    },
+    {
+      "issue": "Skins tear / holes quickly (FB8SQCBK, FG8GFPFL)",
+      "type": "defect",
+      "fixable": true,
+      "severity": 2,
+      "fix": "Thick double-layer TPR skins",
+      "manufacturable": "yes \u2014 spec change; confirm with factory",
+      "sample_test": "Puncture and stretch test on sample skins",
+      "evidence_urls": [
+        "https://www.amazon.com/dp/B0FB8SQCBK#customerReviews",
+        "https://www.amazon.com/dp/B0FG8GFPFL#customerReviews"
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Ningbo Hardwork Art & Craft",
+      "url": "https://www.alibaba.com/product-detail/_1601898931006.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 8,
+      "unit_price": 3.5,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "DIY stress ball / squishy craft kits $1.12\u20132.21 per set (small); 12-ball kit with screw caps est. ~$3.50"
+    },
+    {
+      "name": "Shantou Tengxin Edu-Toys",
+      "url": "https://www.alibaba.com/product-detail/_1600682396646.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 13,
+      "unit_price": 3.5,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "toy components from $0.10 \u2014 source skins/fillings, ask for screw-cap plugs"
+    },
+    {
+      "name": "Fuzhou Bison Import & Export (trader, backup)",
+      "url": "https://www.alibaba.com/product-detail/_1601934444107.html",
+      "type": "Manufacturer (per listing, unverified)",
+      "years": 15,
+      "unit_price": 3.5,
+      "price_type": "advertised",
+      "moq": 300,
+      "country": "CN",
+      "notes": "stress ball parts $0.49\u20130.78"
+    }
+  ],
+  "costs": {
+    "sell_price": 26.99,
+    "price_basis": "proven_listing",
+    "price_proof_asin": "B0FG8GFPFL",
+    "fba_fee": 4.2,
+    "fba_fee_source": "ESTIMATE (300 g kit)",
+    "freight_per_unit": 0.4,
+    "packaging_per_unit": 0.4,
+    "package_cuft": 0.08
+  },
+  "brand_fit": {
+    "separate_brand": true,
+    "note": "Toys / crafts"
+  },
+  "risks": [
+    "Toy for kids \u2014 needs CPC + ASTM F963 testing (small parts warning 3+)",
+    "Trend product: niche is ~1.5 years old, could cool",
+    "Many copycats launching monthly"
+  ],
+  "assumptions": "Sell at $26.99 (B0FG8GFPFL). Factory prices advertised (not quotes). Other cost cases: at $2.50 factory \u2192 $10.98 (41%); at $5.00 factory \u2192 $7.48 (28%). Duty 40%. FBA ESTIMATE (300 g kit).",
+  "evaluation": {
+    "verdict": "REQUEST SAMPLES",
+    "reason": "All checks pass \u00b7 2 new brands already selling 300+/mo \u00b7 worst stress case 23% margin",
+    "fails": [],
+    "warnings": [
+      "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering",
+      "Dropped as traders: Fuzhou Bison Import & Export (trader, backup)",
+      "If forced to the cheapest comparable price $23.79: net $7.21 (30%)"
+    ]
+  },
+  "ref": "#45"
+}
