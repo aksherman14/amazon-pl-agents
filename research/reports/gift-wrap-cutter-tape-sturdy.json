@@ -1,0 +1,191 @@
+{
+ "id": "gift-wrap-cutter-tape-sturdy",
+ "concept": "wrapping paper cutter tape dispenser",
+ "root_id": 1064954,
+ "share_anyway": true,
+ "weight_g": 250,
+ "name": "2-in-1 gift wrap cutter + tape dispenser (2-pack) \u2014 metal-reinforced body, smooth one-hand tape pull, 4 tapes + 4 spare blades",
+ "category": "Office Products \u203a Office & School Supplies \u203a Paper Cutters / Gift Wrap Supplies",
+ "customer": "Holiday gift-wrappers (strong Nov\u2013Dec + birthdays)",
+ "summary": "Hot seasonal niche: B0F3PDZ14G ~10,000/mo at $24.99 (922 reviews); B0F3PGL9NL ~5,000/mo at $21.59 (700); B0FKSH3N41 ~3,000/mo at $25 (302, launched Aug 2025); B0CZMWSTLM ~3,000/mo at $15.19. Older single cutter B07V738J4Y ~10,000/mo at $11.63. Very light (~0.5 lb).",
+ "differentiation": "Buyers call the $25 leader 'flimsy and cheaply made' (B0F3PDZ14G), say the tape part is hard to use (B0F3PGL9NL), and report uneven cutting (B0FKSH3N41, B07V738J4Y). Fix: thicker ABS body with a steel guide rail, a ceramic/steel blade that cuts clean, and a tape dispenser with a smooth wheel and serrated edge you can pull with one hand. Spare blades included.",
+ "improved_spec": [
+  "Thick ABS + steel guide rail",
+  "Steel/ceramic blade + 4 spares",
+  "One-hand tape dispenser with smooth wheel",
+  "4 tape rolls included",
+  "2-pack in gift-ready box"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0F3PDZ14G",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F3PDZ14G",
+    "brand": "Generic A",
+    "price": 24.99,
+    "reviews": 922,
+    "monthly_units": 10000,
+    "units_scope": "flimsy, cheaply made",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0F3PGL9NL",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0F3PGL9NL",
+    "brand": "Generic B",
+    "price": 21.59,
+    "reviews": 700,
+    "monthly_units": 5000,
+    "units_scope": "tape part hard to use",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0FKSH3N41",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FKSH3N41",
+    "brand": "Generic C",
+    "price": 25.0,
+    "reviews": 302,
+    "monthly_units": 3000,
+    "units_scope": "uneven cutting",
+    "listed_since": "2025-08",
+    "is_private_label": true,
+    "keepa": {
+     "now": 25.0,
+     "avg90": 25.0,
+     "avg180": 25.0,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0CZMWSTLM",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0CZMWSTLM",
+    "brand": "Generic D",
+    "price": 15.19,
+    "reviews": 1058,
+    "monthly_units": 3000,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.4
+ },
+ "mid_competitor_daily_units": 200,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Flimsy, cheaply made (B0F3PDZ14G)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Thicker ABS + steel guide rail",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Drop test + 100 cuts on sample",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0F3PDZ14G#customerReviews"
+   ]
+  },
+  {
+   "issue": "Tape part hard to use (B0F3PGL9NL)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Smooth wheel, serrated edge, one-hand pull",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Wrap 10 gifts with sample",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0F3PGL9NL#customerReviews"
+   ]
+  },
+  {
+   "issue": "Uneven cutting (B0FKSH3N41, B07V738J4Y)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Better blade + guide rail; spares in box",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Cut thin, thick and foil paper",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0FKSH3N41#customerReviews",
+    "https://www.amazon.com/dp/B07V738J4Y#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Guangzhou Zhengye Industrial",
+   "url": "https://www.alibaba.com/product-detail/_1600889982344.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 11,
+   "unit_price": 1.5,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "handy wrap/paper cutters $0.23\u20130.28 \u2014 2-pack with tape dispenser + tapes est. ~$1.50"
+  },
+  {
+   "name": "Guangzhou CLEZE Cleaning (cutters)",
+   "url": "https://www.alibaba.com/product-detail/_1600969305306.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 6,
+   "unit_price": 1.6,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "sliding paper cutters $0.45\u20130.57"
+  },
+  {
+   "name": "Dongguan Jiaxi Office Machinery",
+   "url": "https://www.alibaba.com/product-detail/_1600206114865.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 14,
+   "unit_price": 3.6,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "premium manual cutters $3.50\u20133.80"
+  }
+ ],
+ "costs": {
+  "sell_price": 25.0,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0FKSH3N41",
+  "fba_fee": 3.9,
+  "fba_fee_source": "ESTIMATE (250 g 2-pack)",
+  "freight_per_unit": 0.35,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.06
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Office / seasonal gifts"
+ },
+ "risks": [
+  "Strongly seasonal: ~60% of sales Nov\u2013Dec \u2014 order by September",
+  "Blade: keep it enclosed (safety images)",
+  "Copycats appeared in 2025"
+ ],
+ "assumptions": "Sell at $25.00 (B0FKSH3N41). Factory prices advertised (not quotes). Other cost cases: at $2.50 factory \u2192 $9.91 (40%); at $4.00 factory \u2192 $7.81 (31%). Duty 40%. FBA ESTIMATE (250 g 2-pack)."
+}
