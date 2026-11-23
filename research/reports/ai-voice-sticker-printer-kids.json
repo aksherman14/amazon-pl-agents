@@ -1,0 +1,179 @@
+{
+ "id": "ai-voice-sticker-printer-kids",
+ "concept": "ai voice sticker printer kids",
+ "root_id": 165793011,
+ "share_anyway": true,
+ "weight_g": 420,
+ "name": "Kids AI voice sticker printer \u2014 say it, print it; strong-adhesive sticker rolls (6 included), no-subscription app, kid-safe word filter, USB-C",
+ "category": "Toys & Games \u203a Kids' Electronics / Office Products \u203a Label & Sticker Printers",
+ "customer": "Parents of kids 4\u201312; Christmas gift buyers",
+ "summary": "Brand-new 2026 gift trend: Leapom ~2,000/mo at $59.99 (133 reviews); iPrint ~1,000/mo at $66 (33); JoyCat ~600/mo at $79.99 (24); Gisotu ~500/mo at $59.99 (33); iHeartYard ~500/mo at $57.99 (51). All newcomers, no big brand yet. Light (~0.9 lb).",
+ "differentiation": "AI-printer reviews are still too few to show a clear complaint (none found yet). The closest older product \u2014 Educational Insights sticker maker (B0FM4LLX9D) \u2014 gets 'stickers don't stick well' and refill complaints. Fix: strong-adhesive sticker paper, 6 refill rolls in the box, refills sold as a 2nd ASIN, no-subscription app, and a parent-controlled kid-safe prompt filter.",
+ "improved_spec": [
+  "AI voice-to-image + photo + text printing",
+  "Strong-adhesive thermal sticker rolls \u00d76 included",
+  "No subscription; parent controls + word filter",
+  "USB-C, 1,200 mAh battery",
+  "Coloring pens included"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0GLYD4S26",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0GLYD4S26",
+    "brand": "Leapom",
+    "price": 59.99,
+    "reviews": 133,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true,
+    "keepa": {
+     "now": 59.99,
+     "avg90": 59.99,
+     "avg180": 59.99,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0H7W2MJMC",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H7W2MJMC",
+    "brand": "iPrint",
+    "price": 66.0,
+    "reviews": 33,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0H4V7KBY9",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H4V7KBY9",
+    "brand": "JoyCat",
+    "price": 79.99,
+    "reviews": 24,
+    "monthly_units": 600,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0H7VV14DX",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H7VV14DX",
+    "brand": "Gisotu",
+    "price": 59.99,
+    "reviews": 33,
+    "monthly_units": 500,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0GLGPR9QY",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0GLGPR9QY",
+    "brand": "iHeartYard",
+    "price": 57.99,
+    "reviews": 51,
+    "monthly_units": 500,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.8
+ },
+ "mid_competitor_daily_units": 120,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": "",
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Stickers don't stick well / refills (neighbour product B0FM4LLX9D \u2014 no AI-printer complaint found yet)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Strong-adhesive rolls + 6 refills in box + refill ASIN",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Stick sample prints on paper, plastic, glass for 7 days",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0FM4LLX9D#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Shenzhen Hengfulong Technology",
+   "url": "https://www.alibaba.com/product-detail/_1601977122640.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 15,
+   "unit_price": 18.5,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "2.8\" AI voice sticker printer $18.00\u201318.99"
+  },
+  {
+   "name": "Xiamen Lujiang Technology (Luck Jingle)",
+   "url": "https://www.alibaba.com/product-detail/_1601978424500.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 4,
+   "unit_price": 20.3,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "AI50 AI printer $18\u201322"
+  },
+  {
+   "name": "Xiamen Aiyin Technology",
+   "url": "https://www.alibaba.com/product-detail/_1601452946255.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 8,
+   "unit_price": 11.5,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "kids thermal instant printer $10\u201311.90 (no AI)"
+  }
+ ],
+ "costs": {
+  "sell_price": 59.99,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0GLYD4S26",
+  "fba_fee": 4.6,
+  "fba_fee_source": "ESTIMATE (420 g boxed electronics)",
+  "freight_per_unit": 0.6,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.08
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Toys / kids electronics"
+ },
+ "risks": [
+  "Kids + voice + app: COPPA privacy and the factory app's data handling must be checked",
+  "Battery + wireless: FCC, UN38.3, CPC",
+  "AI image content for kids \u2014 filter quality matters",
+  "Trend may cool after holidays"
+ ],
+ "assumptions": "Sell at $59.99 (B0GLYD4S26). Factory prices advertised (not quotes). Other cost cases: at $20.00 factory \u2192 $10.30 (17%); at $25.00 factory \u2192 $3.30 (6%). Duty 40%. FBA ESTIMATE (420 g boxed electronics)."
+}
