@@ -1,0 +1,204 @@
+{
+ "id": "bedazzling-kit-low-odor",
+ "concept": "bedazzling kit rhinestones with tool",
+ "root_id": 2617941011,
+ "share_anyway": true,
+ "weight_g": 500,
+ "name": "Bedazzling kit \u2014 64,000 low-odor rhinestones in 60 colors, non-toxic water-based fabric glue (3 tubes), bedazzler pen + tweezers, labelled storage case",
+ "category": "Arts, Crafts & Sewing \u203a Beading & Jewelry Making \u203a Rhinestones / Craft Kits",
+ "customer": "Tweens/teens decorating clothes, cups, phone cases; gift buyers",
+ "summary": "Huge, fast-moving craft trend: B0FPF67JWL ~40,000/mo at $9.99; B0GYDSN3FK ~20,000/mo at $22.08 (638 reviews, launched 2026); its 64,000-pc version ~5,000/mo at $32.26; B0H8JTD972 ~8,000/mo at $13.29; B0GY6VX976 ~10,000/mo at $8.34; 60-color B0HBW8BFYJ ~2,000/mo at $16.14 (104). ~1.1 lb.",
+ "differentiation": "Clear, fixable complaints: the $22\u201332 leader's kit 'has an unpleasant odor, smelling like weed' (B0GYDSN3FK / B0HDP34D57); glue 'toxic' (B0GY6VX976); 'not enough glue' and rhinestone size mismatch (B0H8JTD972). Fix: low-odor rhinestones (aired + sealed before packing), non-toxic water-based glue (ASTM D4236 / AP seal) with 3 tubes, true size chart printed on the case.",
+ "improved_spec": [
+  "64,000 low-odor resin rhinestones, 60 colors, sizes 2\u20136 mm (size chart on lid)",
+  "3 \u00d7 non-toxic water-based fabric glue (ASTM D4236)",
+  "Bedazzler pick-up pen, wax pencil, tweezers, trays",
+  "Labelled 60-slot storage case"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0GYDSN3FK",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0GYDSN3FK",
+    "brand": "Leader",
+    "price": 22.08,
+    "reviews": 638,
+    "monthly_units": 20000,
+    "units_scope": "unpleasant odor",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HDP34D57",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HDP34D57",
+    "brand": "Leader (64k pcs)",
+    "price": 32.26,
+    "reviews": 638,
+    "monthly_units": 5000,
+    "units_scope": "unpleasant odor",
+    "listed_since": "2026",
+    "is_private_label": true,
+    "keepa": {
+     "now": 32.26,
+     "avg90": 32.26,
+     "avg180": 32.26,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0FPF67JWL",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0FPF67JWL",
+    "brand": "Budget A",
+    "price": 9.99,
+    "reviews": 2054,
+    "monthly_units": 40000,
+    "units_scope": "asin",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0H8JTD972",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H8JTD972",
+    "brand": "Budget B",
+    "price": 13.29,
+    "reviews": 1087,
+    "monthly_units": 8000,
+    "units_scope": "not enough glue, size",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0GY6VX976",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0GY6VX976",
+    "brand": "Budget C",
+    "price": 8.34,
+    "reviews": 575,
+    "monthly_units": 10000,
+    "units_scope": "glue feels toxic",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HBW8BFYJ",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HBW8BFYJ",
+    "brand": "Generic",
+    "price": 16.14,
+    "reviews": 104,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2026-10",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.5
+ },
+ "mid_competitor_daily_units": 600,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Unpleasant odor (B0GYDSN3FK, B0HDP34D57)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Low-odor rhinestones, aired before sealing",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Open sample box, smell test after 24 h sealed",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0GYDSN3FK#customerReviews",
+    "https://www.amazon.com/dp/B0HDP34D57#customerReviews"
+   ]
+  },
+  {
+   "issue": "Glue feels toxic / not enough glue (B0GY6VX976, B0H8JTD972)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "3 tubes non-toxic water-based glue, ASTM D4236",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Check glue label + MSDS; glue 50 stones on denim, wash test",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0GY6VX976#customerReviews",
+    "https://www.amazon.com/dp/B0H8JTD972#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Yiwu Jing Can Crystal Co.",
+   "url": "https://www.alibaba.com/product-detail/_1601975424511.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 6,
+   "unit_price": 4.81,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "eco rainbow rhinestone craft kits $3.10\u20134.20 (64k-pc version est. +30%)"
+  },
+  {
+   "name": "Yiwu Songshuo Jewelry Co.",
+   "url": "https://www.alibaba.com/product-detail/_1601954070374.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 7,
+   "unit_price": 3.9,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "DIY rhinestone kits $2.44\u20133.09 (64k-pc version est. +30%)"
+  },
+  {
+   "name": "Bengbu Chuangyuan",
+   "url": "https://www.alibaba.com/product-detail/_1602015588194.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 8,
+   "unit_price": 8.45,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "DIY diamond art / rhinestone kits $5.80\u20138.09 (64k-pc version est. +30%)"
+  }
+ ],
+ "costs": {
+  "sell_price": 32.26,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0HDP34D57",
+  "fba_fee": 4.8,
+  "fba_fee_source": "ESTIMATE (500 g kit)",
+  "freight_per_unit": 0.6,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.12
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Crafts"
+ },
+ "risks": [
+  "Priced at the $32 premium tier (64k pcs) \u2014 most volume is at $10\u201322",
+  "Price spread is wide ($8\u201332); budget kits at $10 sell the most",
+  "Small parts \u2014 'not for under 3' warning; ASTM D4236 for glue",
+  "Many new sellers in 2026"
+ ],
+ "assumptions": "Sell at $32.26 (B0HDP34D57). Factory prices advertised (not quotes). Other cost cases: at $5.00 factory \u2192 $10.48 (32%); at $7.00 factory \u2192 $7.68 (24%). Duty 40%. FBA ESTIMATE (500 g kit)."
+}
