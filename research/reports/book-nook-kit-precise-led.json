@@ -1,0 +1,191 @@
+{
+ "id": "book-nook-kit-precise-led",
+ "concept": "book nook kit diy miniature",
+ "root_id": 165793011,
+ "share_anyway": true,
+ "weight_g": 700,
+ "name": "Book nook kit \u2014 laser-cut wood that snaps together cleanly, pre-wired USB-C LED (tested), spare parts bag, glue-free",
+ "category": "Toys & Games \u203a Puzzles \u203a 3D Puzzles / Miniature building kits",
+ "customer": "Adult crafters, book lovers, gift buyers",
+ "summary": "Adult craft-gift niche at $25\u201338: CUTEBEE ~3,000/mo at $26.39 (1,591 reviews) plus 3 more CUTEBEE listings ~500\u2013600/mo; Rolife ~2,000/mo at $31.49 (2,927); ISSEVE ~1,000/mo at $25.49 (66 reviews, new 2026). Under 2 lb.",
+ "differentiation": "Complaints: interior 'doesn't light up properly' and pieces break (CUTEBEE B0D8FCS8HV); pieces 'don't snap together properly' (CUTEBEE B0DYHB9R1J); 'a few pieces are easy to break' (ISSEVE). Fix: tighter-tolerance laser cutting with thicker plywood, pre-wired LED tested before packing, and a spare-parts bag for the fragile pieces.",
+ "improved_spec": [
+  "3 mm plywood, laser-cut to tight tolerance",
+  "Pre-wired, factory-tested LED, USB-C + battery box",
+  "Spare-parts bag for small fragile pieces",
+  "Glue-free assembly, step photo manual",
+  "Non-figurative themes (library, alley, garden)"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0D8FCS8HV",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0D8FCS8HV",
+    "brand": "CUTEBEE",
+    "price": 26.39,
+    "reviews": 1591,
+    "monthly_units": 3000,
+    "units_scope": "LED doesn't light, pieces break",
+    "listed_since": "2024",
+    "is_private_label": true
+   },
+   {
+    "asin": "B07NZ2ZNVM",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B07NZ2ZNVM",
+    "brand": "Rolife",
+    "price": 31.49,
+    "reviews": 2927,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2019",
+    "is_private_label": true,
+    "keepa": {
+     "now": 31.49,
+     "avg90": 31.49,
+     "avg180": 31.49,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0H1QQJ1JX",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H1QQJ1JX",
+    "brand": "ISSEVE",
+    "price": 25.49,
+    "reviews": 66,
+    "monthly_units": 1000,
+    "units_scope": "pieces easy to break",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0DYHB9R1J",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0DYHB9R1J",
+    "brand": "CUTEBEE (2)",
+    "price": 37.99,
+    "reviews": 2542,
+    "monthly_units": 600,
+    "units_scope": "pieces don't snap together",
+    "listed_since": "2025",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0D8NSRFNH",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0D8NSRFNH",
+    "brand": "Generic",
+    "price": 26.39,
+    "reviews": 1662,
+    "monthly_units": 500,
+    "units_scope": "asin",
+    "listed_since": "2024",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.2
+ },
+ "mid_competitor_daily_units": 60,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "LED doesn't light properly (CUTEBEE)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Pre-wired, factory-tested LED",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Build one sample, test light 24 h",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0D8FCS8HV#customerReviews"
+   ]
+  },
+  {
+   "issue": "Pieces don't fit / break (CUTEBEE, ISSEVE)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Tight laser tolerance + thicker wood + spare parts",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Assemble sample, count misfits/breaks",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0DYHB9R1J#customerReviews",
+    "https://www.amazon.com/dp/B0H1QQJ1JX#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Guangzhou Know Me Craft",
+   "url": "https://www.alibaba.com/product-detail/_1602007270679.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 11,
+   "unit_price": 11.0,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "DIY wooden book nook kits $10.90\u201311.30"
+  },
+  {
+   "name": "Dongguan Xinyue Arts And Crafts",
+   "url": "https://www.alibaba.com/product-detail/_1601428674596.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 11,
+   "unit_price": 14.2,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "3D book nook kits $14.04\u201314.49"
+  },
+  {
+   "name": "Dongguan Haixun Technology",
+   "url": "https://www.alibaba.com/product-detail/_1601859164569.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 6,
+   "unit_price": 8.0,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "DIY miniature kits $7.39\u201312"
+  }
+ ],
+ "costs": {
+  "sell_price": 31.49,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B07NZ2ZNVM",
+  "fba_fee": 5.8,
+  "fba_fee_source": "ESTIMATE (700 g boxed kit)",
+  "freight_per_unit": 1.0,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.2
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Crafts / gifts"
+ },
+ "risks": [
+  "CUTEBEE has 4 listings \u2014 brand-led niche",
+  "Copyright: avoid any licensed/franchise theme",
+  "Battery/LED: CPC if marketed 14+, else general"
+ ],
+ "assumptions": "Sell at $31.49 (B07NZ2ZNVM). Factory prices advertised (not quotes). Other cost cases: at $9.00 factory \u2192 $2.72 (9%); at $13.00 factory \u2192 $-2.88 (-9%). Duty 40%. FBA ESTIMATE (700 g boxed kit)."
+}
