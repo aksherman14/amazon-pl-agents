@@ -41,7 +41,8 @@ def main(dry: bool) -> int:
     for f in files:
         p = json.loads(f.read_text())
         if "notice" in p:  # plain message, e.g. a correction
-            print(p["notice"]) if dry else send(p["notice"])
+            to = send_wholesale if p.get("channel") == "wholesale" else send
+            print(p["notice"]) if dry else to(p["notice"])
             if not dry:
                 f.unlink()
             continue

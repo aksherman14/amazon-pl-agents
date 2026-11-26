@@ -199,5 +199,14 @@
       "If forced to the cheapest comparable price $24.49: net $8.59 (35%)"
     ]
   },
-  "ref": "#46"
+  "ref": "#46",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "blocked",
+    "product_type": "TOY_BUILDING_BLOCK/TOY_FIGURE",
+    "listings_checked": 9,
+    "open_listings": 0,
+    "note": ""
+  }
 }

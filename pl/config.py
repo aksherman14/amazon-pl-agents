@@ -129,7 +129,7 @@ MAX_SCREEN_WEIGHT_G = 900       # ~2 lb billable ceiling, pre-screen
 
 # Existing-brand (wholesale) leads are sent to the TELEGRAM_EX_BRANDS chat only once the
 # Amazon seller account is live again (Ali, 2026-11-16). Flip to True when it is.
-SELLER_ACCOUNT_ACTIVE = False
+SELLER_ACCOUNT_ACTIVE = True  # Ali 2026-11-25: new seller account live
 
 # Ali 2026-11-21: nothing over 2 lb — sourcing/shipping too expensive. Hard rule, also for near misses.
 MAX_PRODUCT_WEIGHT_G = 907

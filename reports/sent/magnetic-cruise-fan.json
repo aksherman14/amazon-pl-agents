@@ -208,5 +208,14 @@
       "If forced to the cheapest comparable price $20.39: net $1.37 (7%)"
     ]
   },
-  "ref": "#32"
+  "ref": "#32",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "ELECTRIC_FAN",
+    "listings_checked": 8,
+    "open_listings": 8,
+    "note": ""
+  }
 }

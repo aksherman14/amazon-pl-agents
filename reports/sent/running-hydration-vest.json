@@ -241,5 +241,14 @@
       "If forced to the cheapest comparable price $31.34: net $7.79 (25%)"
     ]
   },
-  "ref": "#13"
+  "ref": "#13",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "HYDRATION_PACK",
+    "listings_checked": 8,
+    "open_listings": 6,
+    "note": ""
+  }
 }

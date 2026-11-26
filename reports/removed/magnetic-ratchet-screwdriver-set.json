@@ -312,5 +312,14 @@
       "If forced to the cheapest comparable price $21.24: net $0.80 (4%)"
     ]
   },
-  "ref": "#11"
+  "ref": "#11",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "blocked",
+    "product_type": "SCREWDRIVER",
+    "listings_checked": 7,
+    "open_listings": 0,
+    "note": ""
+  }
 }

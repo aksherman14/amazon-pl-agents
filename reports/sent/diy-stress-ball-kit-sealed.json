@@ -199,5 +199,14 @@
       "If forced to the cheapest comparable price $23.79: net $7.21 (30%)"
     ]
   },
-  "ref": "#45"
+  "ref": "#45",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "ART_CRAFT_KIT/SQUEEZE_TOY",
+    "listings_checked": 6,
+    "open_listings": 4,
+    "note": "some kits need product-liability insurance approval"
+  }
 }

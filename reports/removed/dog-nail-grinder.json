@@ -221,5 +221,14 @@
       "If forced to the cheapest comparable price $25.09: net $6.82 (27%)"
     ]
   },
-  "ref": "#14"
+  "ref": "#14",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "blocked",
+    "product_type": "PET_SUPPLIES",
+    "listings_checked": 5,
+    "open_listings": 0,
+    "note": ""
+  }
 }

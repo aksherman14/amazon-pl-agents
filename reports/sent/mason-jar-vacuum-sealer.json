@@ -226,5 +226,14 @@
       "If forced to the cheapest comparable price $19.37: net $0.80 (4%)"
     ]
   },
-  "ref": "#36"
+  "ref": "#36",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "VACUUM_SEALER_MACHINE",
+    "listings_checked": 8,
+    "open_listings": 5,
+    "note": ""
+  }
 }

@@ -185,5 +185,14 @@
       "If forced to the cheapest comparable price $19.99: net $4.79 (24%)"
     ]
   },
-  "ref": "#24"
+  "ref": "#24",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "CADDY",
+    "listings_checked": 7,
+    "open_listings": 5,
+    "note": ""
+  }
 }

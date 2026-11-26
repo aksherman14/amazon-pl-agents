@@ -200,5 +200,14 @@
       "If forced to the cheapest comparable price $13.99: net $-7.14 (-51%)"
     ]
   },
-  "ref": "#27"
+  "ref": "#27",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "CANDLE_HOLDER",
+    "listings_checked": 8,
+    "open_listings": 6,
+    "note": ""
+  }
 }

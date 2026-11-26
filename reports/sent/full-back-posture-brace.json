@@ -530,5 +530,14 @@
       "If forced to the cheapest comparable price $22.99: net $3.07 (13%)"
     ]
   },
-  "ref": "#8"
+  "ref": "#8",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "ORTHOPEDIC_BRACE",
+    "listings_checked": 9,
+    "open_listings": 8,
+    "note": ""
+  }
 }

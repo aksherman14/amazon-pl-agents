@@ -175,5 +175,14 @@
       "If forced to the cheapest comparable price $12.99: net $0.86 (7%)"
     ]
   },
-  "ref": "#28"
+  "ref": "#28",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "IRONING_BOARD_COVER",
+    "listings_checked": 3,
+    "open_listings": 1,
+    "note": "only 3 listings checked"
+  }
 }

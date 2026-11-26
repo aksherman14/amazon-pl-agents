@@ -186,5 +186,14 @@
       "If forced to the cheapest comparable price $18.99: net $1.21 (6%)"
     ]
   },
-  "ref": "#44"
+  "ref": "#44",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "ART_CRAFT_KIT",
+    "listings_checked": 8,
+    "open_listings": 8,
+    "note": ""
+  }
 }

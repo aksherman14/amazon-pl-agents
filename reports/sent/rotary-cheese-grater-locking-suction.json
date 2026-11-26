@@ -200,5 +200,14 @@
       "If forced to the cheapest comparable price $19.59: net $2.36 (12%)"
     ]
   },
-  "ref": "#33"
+  "ref": "#33",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "FOOD_GRATER",
+    "listings_checked": 8,
+    "open_listings": 7,
+    "note": ""
+  }
 }

@@ -197,5 +197,14 @@
       "If forced to the cheapest comparable price $12.36: net $-0.87 (-7%)"
     ]
   },
-  "ref": "#22"
+  "ref": "#22",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "COSMETIC_CASE",
+    "listings_checked": 8,
+    "open_listings": 5,
+    "note": ""
+  }
 }

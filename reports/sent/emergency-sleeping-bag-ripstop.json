@@ -191,5 +191,14 @@
       "If forced to the cheapest comparable price $18.99: net $-2.26 (-12%)"
     ]
   },
-  "ref": "#42"
+  "ref": "#42",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "SLEEPING_BAG",
+    "listings_checked": 7,
+    "open_listings": 7,
+    "note": ""
+  }
 }

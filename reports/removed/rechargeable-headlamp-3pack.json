@@ -201,5 +201,14 @@
       "If forced to the cheapest comparable price $28.59: net $5.82 (20%)"
     ]
   },
-  "ref": "#15"
+  "ref": "#15",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "blocked",
+    "product_type": "FLASHLIGHT",
+    "listings_checked": 9,
+    "open_listings": 1,
+    "note": ""
+  }
 }

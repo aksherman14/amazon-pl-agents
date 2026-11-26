@@ -153,5 +153,14 @@
       "If forced to the cheapest comparable price $16.13: net $2.33 (14%)"
     ]
   },
-  "ref": "#40"
+  "ref": "#40",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "KNIFE_SHARPENER",
+    "listings_checked": 10,
+    "open_listings": 7,
+    "note": ""
+  }
 }

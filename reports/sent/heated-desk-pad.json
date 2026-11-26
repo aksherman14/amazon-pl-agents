@@ -143,5 +143,14 @@
       "If forced to the cheapest comparable price $22.99: net $3.00 (13%)"
     ]
   },
-  "ref": "#43"
+  "ref": "#43",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "DESK_PAD",
+    "listings_checked": 7,
+    "open_listings": 2,
+    "note": "category closing to new applications on most listings"
+  }
 }

@@ -236,5 +236,14 @@
       "If forced to the cheapest comparable price $22.99: net $2.80 (12%)"
     ]
   },
-  "ref": "#12"
+  "ref": "#12",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "FOOD_STORAGE_BAG",
+    "listings_checked": 7,
+    "open_listings": 7,
+    "note": ""
+  }
 }

@@ -235,5 +235,14 @@
       "If forced to the cheapest comparable price $22.39: net $6.64 (30%)"
     ]
   },
-  "ref": "#31"
+  "ref": "#31",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "TOOTHBRUSH_HOLDER",
+    "listings_checked": 9,
+    "open_listings": 3,
+    "note": "UV 'kills germs' claim = EPA pesticide device rules"
+  }
 }

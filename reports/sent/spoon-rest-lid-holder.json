@@ -177,5 +177,14 @@
       "If forced to the cheapest comparable price $8.89: net $-2.76 (-31%)"
     ]
   },
-  "ref": "#29"
+  "ref": "#29",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "SPOON_REST",
+    "listings_checked": 7,
+    "open_listings": 7,
+    "note": ""
+  }
 }

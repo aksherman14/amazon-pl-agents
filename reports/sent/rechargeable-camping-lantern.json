@@ -176,5 +176,14 @@
       "If forced to the cheapest comparable price $23.55: net $8.32 (35%)"
     ]
   },
-  "ref": "#26"
+  "ref": "#26",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "ELECTRIC_LANTERN",
+    "listings_checked": 9,
+    "open_listings": 8,
+    "note": ""
+  }
 }

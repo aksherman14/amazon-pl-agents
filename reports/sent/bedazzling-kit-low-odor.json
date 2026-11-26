@@ -213,5 +213,14 @@
       "If forced to the cheapest comparable price $8.34: net $-5.68 (-68%)"
     ]
   },
-  "ref": "#50"
+  "ref": "#50",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "CRAFT_BEAD",
+    "listings_checked": 8,
+    "open_listings": 7,
+    "note": ""
+  }
 }

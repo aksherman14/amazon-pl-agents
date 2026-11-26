@@ -196,5 +196,14 @@
       "If forced to the cheapest comparable price $9.99: net $-5.14 (-51%)"
     ]
   },
-  "ref": "#23"
+  "ref": "#23",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "SLEEP_MASK",
+    "listings_checked": 9,
+    "open_listings": 4,
+    "note": "approval needed on about half"
+  }
 }

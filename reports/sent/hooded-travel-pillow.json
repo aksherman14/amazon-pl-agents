@@ -155,5 +155,14 @@
       "If forced to the cheapest comparable price $39.00: net $12.92 (33%)"
     ]
   },
-  "ref": "#16"
+  "ref": "#16",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "BODY_POSITIONER",
+    "listings_checked": 9,
+    "open_listings": 7,
+    "note": ""
+  }
 }

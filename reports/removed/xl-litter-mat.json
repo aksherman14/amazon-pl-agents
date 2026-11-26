@@ -205,5 +205,14 @@
       "If forced to the cheapest comparable price $18.99: net $0.86 (4%)"
     ]
   },
-  "ref": "#20"
+  "ref": "#20",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "blocked",
+    "product_type": "WASTE_BAG/PET_SUPPLIES",
+    "listings_checked": 7,
+    "open_listings": 0,
+    "note": ""
+  }
 }

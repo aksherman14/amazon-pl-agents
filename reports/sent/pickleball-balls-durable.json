@@ -211,5 +211,14 @@
       "If forced to the cheapest comparable price $6.79: net $-5.04 (-74%)"
     ]
   },
-  "ref": "#38"
+  "ref": "#38",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "RECREATION_BALL",
+    "listings_checked": 10,
+    "open_listings": 10,
+    "note": ""
+  }
 }

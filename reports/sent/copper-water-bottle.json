@@ -349,5 +349,14 @@
       "If forced to the cheapest comparable price $23.05: net $1.68 (7%)"
     ]
   },
-  "ref": "#10"
+  "ref": "#10",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "BOTTLE",
+    "listings_checked": 8,
+    "open_listings": 7,
+    "note": ""
+  }
 }

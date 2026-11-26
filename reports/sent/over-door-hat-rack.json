@@ -199,5 +199,14 @@
       "If forced to the cheapest comparable price $9.99: net $-2.59 (-26%)"
     ]
   },
-  "ref": "#25"
+  "ref": "#25",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "CLOTHES_RACK",
+    "listings_checked": 10,
+    "open_listings": 10,
+    "note": ""
+  }
 }

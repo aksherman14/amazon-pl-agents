@@ -264,5 +264,14 @@
       "If forced to the cheapest comparable price $19.99: net $3.26 (16%)"
     ]
   },
-  "ref": "#9"
+  "ref": "#9",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "PORTABLE_ELECTRONIC_DEVICE_MOUNT",
+    "listings_checked": 9,
+    "open_listings": 8,
+    "note": ""
+  }
 }

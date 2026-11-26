@@ -247,5 +247,14 @@
       "Priced as premium: proof listing Orivix holds $59.83 (180-day avg) at ~1000/mo"
     ]
   },
-  "ref": "#1"
+  "ref": "#1",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "KNIFE_SHARPENER",
+    "listings_checked": 7,
+    "open_listings": 6,
+    "note": ""
+  }
 }

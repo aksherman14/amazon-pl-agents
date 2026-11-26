@@ -198,5 +198,14 @@
       "If forced to the cheapest comparable price $13.89: net $-8.86 (-64%)"
     ]
   },
-  "ref": "#30"
+  "ref": "#30",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "CORD_MANAGEMENT_COVER",
+    "listings_checked": 8,
+    "open_listings": 3,
+    "note": "approval needed on most listings"
+  }
 }

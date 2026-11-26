@@ -153,5 +153,14 @@
       "Dropped as traders: Hebei Duoyang Trading Co., Ltd."
     ]
   },
-  "ref": "#41"
+  "ref": "#41",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "BODY_POSITIONER",
+    "listings_checked": 8,
+    "open_listings": 4,
+    "note": "approval needed on about half"
+  }
 }

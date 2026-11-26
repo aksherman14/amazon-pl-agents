@@ -253,5 +253,14 @@
       "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering"
     ]
   },
-  "ref": "#2"
+  "ref": "#2",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "KNIFE_SHARPENER",
+    "listings_checked": 7,
+    "open_listings": 6,
+    "note": ""
+  }
 }

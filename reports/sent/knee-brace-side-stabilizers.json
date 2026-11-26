@@ -297,5 +297,14 @@
       "Sellability NOT checked yet (Seller Central inactive) \u2014 verify before ordering"
     ]
   },
-  "ref": "#3"
+  "ref": "#3",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open",
+    "product_type": "ORTHOPEDIC_BRACE",
+    "listings_checked": 9,
+    "open_listings": 7,
+    "note": ""
+  }
 }

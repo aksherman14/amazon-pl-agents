@@ -187,5 +187,14 @@
       "If forced to the cheapest comparable price $10.19: net $-1.25 (-12%)"
     ]
   },
-  "ref": "#37"
+  "ref": "#37",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "open_with_conditions",
+    "product_type": "PEST_CONTROL_DEVICE",
+    "listings_checked": 8,
+    "open_listings": 5,
+    "note": "pest device \u2014 EPA establishment number on packaging"
+  }
 }

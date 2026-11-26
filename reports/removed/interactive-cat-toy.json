@@ -174,5 +174,14 @@
       "If forced to the cheapest comparable price $20.93: net $-0.72 (-3%)"
     ]
   },
-  "ref": "#18"
+  "ref": "#18",
+  "seller_check": {
+    "date": "2026-11-25",
+    "account": "Afia Market Place (new)",
+    "status": "blocked",
+    "product_type": "PET_TOY",
+    "listings_checked": 9,
+    "open_listings": 0,
+    "note": ""
+  }
 }

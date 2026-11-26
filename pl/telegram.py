@@ -271,10 +271,26 @@ def send(text: str, token: str | None = None, chat_id: str | None = None) -> dic
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
+            res = json.load(r)
+        _log_message(res, token, text)
+        return res
     except urllib.error.HTTPError as err:
         body = err.read().decode(errors="replace")
         _fail(f"Telegram error {err.code}: {body}")
+
+
+def _log_message(res: dict, token: str, text: str) -> None:
+    """Keep every sent message_id so old reports can later be edited (✅ checked) or deleted."""
+    try:
+        from pathlib import Path
+        mid = (res.get("result") or {}).get("message_id")
+        chan = "ex" if token == (os.environ.get("TELEGRAM_EX_BRANDS_BOT_TOKEN") or "").strip() else "main"
+        import re as _re
+        ref = (_re.search(r"#(\d+)|\bW\d+", text) or [None])[0]
+        with open(Path(__file__).resolve().parent.parent / "reports/message_log.jsonl", "a") as fh:
+            fh.write(json.dumps({"chan": chan, "id": mid, "ref": ref, "head": text[:60]}) + "\n")
+    except Exception as err:  # logging must never break a send
+        print("message log failed:", err)
 
 
 def _fail(msg: str):
