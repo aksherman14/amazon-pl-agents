@@ -1,0 +1,191 @@
+{
+ "id": "desk-goose-outfits-stretch-fit",
+ "concept": "desk goose outfits 7 inch",
+ "root_id": 1055398,
+ "share_anyway": true,
+ "weight_g": 120,
+ "name": "Desk goose outfits 8-set (7\") \u2014 stretch neck openings, true-to-size for 7\" desk geese, seasonal + everyday, zip storage pouch",
+ "category": "Home & Kitchen \u203a Home D\u00e9cor \u203a Sculptures/Figurine accessories",
+ "customer": "Desk-goose fans, office gift buyers, seasonal decorators",
+ "summary": "Brand-new 2026 trend (all listings launched this year): 8-set outfits ~3,000/mo at $28.39 (49 reviews), ~2,000/mo at $28.39 (31), Funle 8-pack ~3,000/mo at $31.83 (165), 8-pack ~1,000/mo at $28.49 (153), single outfits $22\u201324 ~1,000/mo (218\u2013350 reviews). Very light (~0.2 lb).",
+ "differentiation": "Buyers say 'the neck hole is too small' (B0HM3MRZ8M) and that outfits don't match their goose size \u2014 'a bit big', bought for a 24\" porch goose (B0HJN4VP47). Fix: stretch-knit neck openings, outfits cut and labelled for 7\" desk geese only, a size chart in image 2, and a zip pouch to store the set.",
+ "improved_spec": [
+  "8 outfits for 7\" desk geese (holidays + everyday)",
+  "Stretch-knit neck opening, velcro back",
+  "Size chart: fits 6.5\u20137.5\" desk goose",
+  "Zip storage pouch",
+  "Gift-ready box"
+ ],
+ "amazon": {
+  "search_url": "",
+  "amazon_sells": false,
+  "amazon_retail": false,
+  "main_rank": {},
+  "top_listings": [
+   {
+    "asin": "B0HHRJPQVR",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HHRJPQVR",
+    "brand": "Generic A",
+    "price": 28.39,
+    "reviews": 49,
+    "monthly_units": 3000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0H3Y4G1K6",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H3Y4G1K6",
+    "brand": "Funle",
+    "price": 31.83,
+    "reviews": 165,
+    "monthly_units": 3000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HMP6ZP1Y",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HMP6ZP1Y",
+    "brand": "Generic A (2)",
+    "price": 28.39,
+    "reviews": 31,
+    "monthly_units": 2000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0H2VP2DP1",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0H2VP2DP1",
+    "brand": "Generic B",
+    "price": 28.49,
+    "reviews": 153,
+    "monthly_units": 1000,
+    "units_scope": "asin",
+    "listed_since": "2026",
+    "is_private_label": true
+   },
+   {
+    "asin": "B0HM3MRZ8M",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HM3MRZ8M",
+    "brand": "Generic C",
+    "price": 22.79,
+    "reviews": 350,
+    "monthly_units": 1000,
+    "units_scope": "neck hole too small",
+    "listed_since": "2026",
+    "is_private_label": true,
+    "keepa": {
+     "now": 22.79,
+     "avg90": 22.79,
+     "avg180": 22.79,
+     "drops_per_month": 0.5
+    }
+   },
+   {
+    "asin": "B0HJN4VP47",
+    "parent_asin": "",
+    "url": "https://www.amazon.com/dp/B0HJN4VP47",
+    "brand": "Generic D",
+    "price": 23.99,
+    "reviews": 218,
+    "monthly_units": 1000,
+    "units_scope": "fit too big / wrong size",
+    "listed_since": "2026",
+    "is_private_label": true
+   }
+  ]
+ },
+ "history": {
+  "bsr_summary": "Keepa newcomer query 2026-11-21 (monthly sold, reviews, launch month).",
+  "new_listings_share": 0.9
+ },
+ "mid_competitor_daily_units": 60,
+ "restrictions": {
+  "can_list": null
+ },
+ "compliance": {
+  "halal_ok": true,
+  "hazmat": false,
+  "patent_risk": "low",
+  "claims_check": "None.",
+  "fda_class": "Not FDA",
+  "ip_check": "Not checked."
+ },
+ "complaints": [
+  {
+   "issue": "Neck hole too small (B0HM3MRZ8M)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Stretch-knit neck + velcro back",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Fit sample on a 7\" desk goose",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0HM3MRZ8M#customerReviews"
+   ]
+  },
+  {
+   "issue": "Wrong size / too big (B0HJN4VP47)",
+   "type": "defect",
+   "fixable": true,
+   "severity": 2,
+   "fix": "Cut for 7\" geese only + size chart",
+   "manufacturable": "yes \u2014 spec change; confirm with factory",
+   "sample_test": "Measure sample vs 3 common 7\" geese",
+   "evidence_urls": [
+    "https://www.amazon.com/dp/B0HJN4VP47#customerReviews"
+   ]
+  }
+ ],
+ "manufacturers": [
+  {
+   "name": "Jinhua Ivy Home Textile",
+   "url": "https://www.alibaba.com/product-detail/_1601960347868.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 8,
+   "unit_price": 9.6,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "7-inch goose outfits $1.20\u20131.60 each \u2192 8-set \u2248 $9.60"
+  },
+  {
+   "name": "Yiwu Comeon Household Goods",
+   "url": "https://www.alibaba.com/product-detail/_1602030624665.html",
+   "type": "Manufacturer (per listing, unverified)",
+   "years": 12,
+   "unit_price": 11.0,
+   "price_type": "advertised",
+   "moq": 300,
+   "country": "CN",
+   "notes": "8-set porch goose outfits $11\u201313.90 (porch size); desk-size 8-set listed $2.20\u20133.98 by a 2-yr Comeon store \u2014 get a quote"
+  }
+ ],
+ "costs": {
+  "sell_price": 22.79,
+  "price_basis": "proven_listing",
+  "price_proof_asin": "B0HM3MRZ8M",
+  "fba_fee": 3.6,
+  "fba_fee_source": "ESTIMATE (120 g soft goods)",
+  "freight_per_unit": 0.25,
+  "packaging_per_unit": 0.4,
+  "package_cuft": 0.04
+ },
+ "brand_fit": {
+  "separate_brand": true,
+  "note": "Home d\u00e9cor / gifts"
+ },
+ "risks": [
+  "Fad: trend started 2026 \u2014 could fade fast; order small",
+  "Must list as home d\u00e9cor (SCULPTURE) \u2014 Toys category is currently gated on your account",
+  "Animal-figure d\u00e9cor accessory \u2014 your call on fit with your brand"
+ ],
+ "assumptions": "Sell at $22.79 (B0HM3MRZ8M). Factory prices advertised (not quotes). Other cost cases: at $4.00 factory \u2192 $6.61 (29%); at $12.00 factory \u2192 $-4.59 (-20%). Duty 40%. FBA ESTIMATE (120 g soft goods)."
+}
