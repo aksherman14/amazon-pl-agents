@@ -9,8 +9,9 @@ Finds Amazon US private-label products worth sourcing from verified manufacturer
 ## How it works
 
 ```mermaid
-flowchart LR
-    S[Scout] --> F[Filter] --> R[Restrictions] --> C[Complaints] --> M[Sourcer] --> B[Bundle] --> P[Profit]
+flowchart TD
+    A[Find<br/>Scout · Filter · Restrictions] --> B[Improve and source<br/>Complaints · Sourcer · Bundle]
+    B --> P[Price<br/>Profit]
     P --> G{{Go / no-go gates}}
     G -->|pass| T[Telegram message]
     G -->|fail| X[Rejects summary]
