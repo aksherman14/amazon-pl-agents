@@ -8,6 +8,17 @@
 
 Finds Amazon US private-label products worth sourcing from verified manufacturers and improving based on real customer complaints. It sends **one Telegram message per product that passes**.
 
+## At a glance
+
+| | |
+|---|---|
+| **The problem** | Most product ideas lose money once every fee, fault and ad is counted. |
+| **What this does** | Finds products, reads their complaints, vets factories and adds up every cost. |
+| **The team** | 17 agents: 13 run by Claude, 4 written as code |
+| **What keeps it safe** | Plain code makes the go or no-go decision. An unverified number fails. |
+| **Who decides** | The owner chooses what to buy. |
+| **Proof** | Decision rules covered by automated tests |
+
 ![Seventeen agents in five groups: find, improve, analyze, wholesale and oversee](.github/assets/agents.webp)
 
 ## The production run
