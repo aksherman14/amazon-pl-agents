@@ -2,61 +2,74 @@
 
 # Private-Label Product Agents
 
+[![tests](https://github.com/aksherman14/amazon-pl-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/aksherman14/amazon-pl-agents/actions/workflows/tests.yml) ![Agents](https://img.shields.io/badge/AI%20agents-13-14213D) ![Decisions](https://img.shields.io/badge/decisions-plain%20Python-FFB627)
+
 ![Python](https://img.shields.io/badge/Python-3.12-14213D?logo=python&logoColor=white) ![Actions](https://img.shields.io/badge/GitHub%20Actions-automated-14213D?logo=githubactions&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram-reports-FFB627?logo=telegram&logoColor=white)
 
 Finds Amazon US private-label products worth sourcing from verified manufacturers and improving based on real customer complaints. It sends **one Telegram message per product that passes**.
 
-## How it works
+![Thirteen agents in four groups: find, improve, wholesale and oversee](.github/assets/agents.webp)
+
+## The production run
 
 ```mermaid
 flowchart TD
-    A[Find<br/>Scout · Filter · Restrictions] --> B[Improve and source<br/>Complaints · Sourcer · Bundle]
-    B --> P[Price<br/>Profit]
-    P --> G{{Go / no-go gates}}
-    G -->|pass| T[Telegram message]
-    G -->|fail| X[Rejects summary]
+    SC[Scout] --> F[Filter] --> RS[Restrictions]
+    RS --> CM[Complaint miner] --> SO[Sourcer] --> BU[Bundle] --> PR[Profit]
+    PR --> Q[(Product file<br/>in the queue)]
+    BS[Brand scout] --> BA[Brand access] --> WP[Wholesale profit]
+    WP --> WS[Wholesale sourcer] --> AP[Brand approval]
+    AP --> Q
+    Q --> T{{Tests}}
+    T -->|fail| ST[Nothing is sent]
+    T -->|pass| G{{Go or no-go gates}}
+    G -->|pass| TG[Telegram message]
+    G -->|fail| RJ[Rejects summary]
+    TG --> O[Owner decides]
+    TG --> AR[(Archive)]
+    AR --> AU[Auditor]
+    RJ --> AU
+    AU -->|numbered proposals| O
 ```
 
-1. **Research.** Agents (`agents/*.md`) work in Chrome across Amazon, Keepa, Seller Central, Alibaba and 1688.
-2. **Record.** Each product becomes a JSON file in `reports/queue/` (schema: `schema.example.json`).
-3. **Decide.** `run.py` applies every gate in `pl/config.py` and sizes the first order.
-4. **Report.** Only approved products go to Telegram, plus one summary of rejects. Pushing to `reports/queue/` triggers the GitHub Action that sends them.
+1. **Research.** Agents work in Chrome across Amazon, Keepa, Seller Central, Alibaba and 1688. Each one fills its part of one product file.
+2. **Queue.** The finished file goes to `reports/queue/`, which starts the GitHub Action.
+3. **Decide.** Tests run first. Then `run.py` applies every gate in `pl/config.py` and sizes the first order.
+4. **Report.** Approved products go to Telegram, one message each, with one summary of rejects.
 
-A number that can't be verified stays empty, and an empty number fails its gate.
+A number that can't be verified stays empty, and an empty number fails its gate. [Every step, gate and failure in detail](docs/workflow.md)
 
-## The AI agents
+## The agents
 
-Each agent is a written role in [`agents/`](agents) with one job, its own sources and a strict output format. Claude runs them, and plain Python makes the final go / no-go decision.
+Claude runs the agents. Plain Python makes the go or no-go decision.
 
 **Private-label track**
 
-| Agent | Job |
-|---|---|
-| [Scout](agents/01_scout.md) | Sweeps Amazon categories through Keepa and keeps the niches worth a full analysis |
-| [Filter](agents/02_filter.md) | Rejects big brands, restricted or non-halal products and patent risks |
-| [Restrictions](agents/07_restrictions.md) | Checks in Seller Central whether the product can be listed |
-| [Complaint miner](agents/03_complaints.md) | Reads negative reviews and finds problems a factory can fix |
-| [Sourcer](agents/04_sourcer.md) | Finds audited manufacturers and screens out trading companies |
-| [Bundle](agents/05_bundle.md) | Looks for a complementary item that raises the value of the listing |
-| [Profit](agents/06_profit.md) | Gathers fees, freight and duty for the margin and first-order math |
+| Agent | Role | Rule it can't break | Details |
+|---|---|---|---|
+| [Scout](.claude/agents/scout.md) | Sweeps Amazon categories and keeps the niches worth a full analysis | Skip anything already sent | [full instructions](agents/01_scout.md) |
+| [Filter](.claude/agents/filter.md) | Rejects big brands, restricted or non-halal products and patent risks | Unclear means no | [full instructions](agents/02_filter.md) |
+| [Restrictions](.claude/agents/restrictions.md) | Checks in Seller Central whether the product can be listed | Look only | [full instructions](agents/07_restrictions.md) |
+| [Complaint miner](.claude/agents/complaint-miner.md) | Reads negative reviews and finds problems a factory can fix | Every complaint needs review links | [full instructions](agents/03_complaints.md) |
+| [Sourcer](.claude/agents/sourcer.md) | Finds audited manufacturers and screens out trading companies | Never message a supplier | [full instructions](agents/04_sourcer.md) |
+| [Bundle](.claude/agents/bundle.md) | Looks for an item that raises the value of the listing | "None" is a valid answer | [full instructions](agents/05_bundle.md) |
+| [Profit](.claude/agents/profit.md) | Gathers fees, freight and duty for the margin and first order | Never invent a cost | [full instructions](agents/06_profit.md) |
 
 **Wholesale track**
 
-| Agent | Job |
-|---|---|
-| [Brand scout](agents/15_wholesale_scout.md) | Finds existing brands that allow resellers |
-| [Brand access](agents/16_brand_access.md) | Checks whether approval is needed to sell a brand |
-| [Wholesale profit](agents/17_wholesale_profit.md) | Works out the highest price worth paying a distributor |
-| [Wholesale sourcer](agents/18_wholesale_sourcer.md) | Finds authorized distributors |
-| [Brand approval](agents/19_ungating.md) | Scores how likely each brand is to approve the account |
+| Agent | Role | Rule it can't break | Details |
+|---|---|---|---|
+| [Brand scout](.claude/agents/brand-scout.md) | Finds existing brands that allow resellers | Skip brands that report resellers | [full instructions](agents/15_wholesale_scout.md) |
+| [Brand access](.claude/agents/brand-access.md) | Checks whether approval is needed to sell a brand | Never apply for approval | [full instructions](agents/16_brand_access.md) |
+| [Wholesale profit](.claude/agents/wholesale-profit.md) | Works out the highest price worth paying a distributor | Never invent a cost | [full instructions](agents/17_wholesale_profit.md) |
+| [Wholesale sourcer](.claude/agents/wholesale-sourcer.md) | Finds authorized distributors, starting with the brand's own site | Never contact a distributor | [full instructions](agents/18_wholesale_sourcer.md) |
+| [Brand approval](.claude/agents/brand-approval.md) | Scores how likely each brand is to approve the account | Say that a score is an estimate | [full instructions](agents/19_ungating.md) |
 
 **Oversight**
 
-| Agent | Job |
-|---|---|
-| [Auditor](agents/20_auditor.md) | Reviews each session for mistakes and proposes improvements. It can't change code or rules without approval. |
-
-**Guardrails:** agents are read-only, never message suppliers, and never invent a number.
+| Agent | Role | Rule it can't break | Details |
+|---|---|---|---|
+| [Auditor](.claude/agents/auditor.md) | Reviews each session for mistakes and proposes improvements | Never change code or rules without approval | [full instructions](agents/20_auditor.md) |
 
 ## What the gates check
 
