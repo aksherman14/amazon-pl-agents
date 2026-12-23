@@ -11,8 +11,9 @@ flowchart TD
     WP --> WS[Wholesale sourcer] --> AP[Brand approval]
     AP --> Q
     Q --> T{{Tests}}
+    T -->|pass| AN[Four analysis agents<br/>new sellers, ads, stress, evidence]
     T -->|fail| ST[Nothing is sent]
-    T -->|pass| G{{Go or no-go gates}}
+    AN --> G{{Go or no-go gates}}
     G -->|pass| TG[Telegram message]
     G -->|fail| RJ[Rejects summary]
     TG --> O[Owner decides]
@@ -30,7 +31,7 @@ flowchart TD
 | 2. Improve | The product can be sold | Complaint miner | A fix a factory can make | At least one fixable complaint that rivals haven't solved |
 | 3. Source | There is a fix | Sourcer, Bundle | Manufacturers, and an extra item if it helps | At least two manufacturers, with proof of what they make |
 | 4. Price | There are quotes or listed prices | Profit | Every cost, with its source | No empty number |
-| 5. Decide | A file lands in the queue | `run.py` on GitHub Actions | Verdict and first order size | Tests pass, then every gate passes |
+| 5. Decide | A file lands in the queue | Four analysis agents and `run.py`, on GitHub Actions | Verdict and first order size | Tests pass, then every gate passes |
 | 6. Report | The verdict is ready | Telegram | One message per product | Not sent before |
 | 7. Audit | The session ends | Auditor | Numbered proposals | The owner approves by number |
 

@@ -2,13 +2,13 @@
 
 # Private-Label Product Agents
 
-[![tests](https://github.com/aksherman14/amazon-pl-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/aksherman14/amazon-pl-agents/actions/workflows/tests.yml) ![Agents](https://img.shields.io/badge/AI%20agents-13-14213D) ![Decisions](https://img.shields.io/badge/decisions-plain%20Python-FFB627)
+[![tests](https://github.com/aksherman14/amazon-pl-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/aksherman14/amazon-pl-agents/actions/workflows/tests.yml) ![Agents](https://img.shields.io/badge/agents-17-14213D) ![Decisions](https://img.shields.io/badge/decisions-plain%20Python-FFB627)
 
 ![Python](https://img.shields.io/badge/Python-3.12-14213D?logo=python&logoColor=white) ![Actions](https://img.shields.io/badge/GitHub%20Actions-automated-14213D?logo=githubactions&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram-reports-FFB627?logo=telegram&logoColor=white)
 
 Finds Amazon US private-label products worth sourcing from verified manufacturers and improving based on real customer complaints. It sends **one Telegram message per product that passes**.
 
-![Thirteen agents in four groups: find, improve, wholesale and oversee](.github/assets/agents.webp)
+![Seventeen agents in five groups: find, improve, analyze, wholesale and oversee](.github/assets/agents.webp)
 
 ## The production run
 
@@ -21,8 +21,9 @@ flowchart TD
     WP --> WS[Wholesale sourcer] --> AP[Brand approval]
     AP --> Q
     Q --> T{{Tests}}
+    T -->|pass| AN[Four analysis agents<br/>new sellers, ads, stress, evidence]
     T -->|fail| ST[Nothing is sent]
-    T -->|pass| G{{Go or no-go gates}}
+    AN --> G{{Go or no-go gates}}
     G -->|pass| TG[Telegram message]
     G -->|fail| RJ[Rejects summary]
     TG --> O[Owner decides]
@@ -41,7 +42,7 @@ A number that can't be verified stays empty, and an empty number fails its gate.
 
 ## The agents
 
-Claude runs the agents. Plain Python makes the go or no-go decision.
+Seventeen in total: Claude runs 13, and 4 are written in Python. Plain Python also makes the go or no-go decision.
 
 **Private-label track**
 
@@ -54,6 +55,15 @@ Claude runs the agents. Plain Python makes the go or no-go decision.
 | [Sourcer](.claude/agents/sourcer.md) | Finds audited manufacturers and screens out trading companies | Never message a supplier | [full instructions](agents/04_sourcer.md) |
 | [Bundle](.claude/agents/bundle.md) | Looks for an item that raises the value of the listing | "None" is a valid answer | [full instructions](agents/05_bundle.md) |
 | [Profit](.claude/agents/profit.md) | Gathers fees, freight and duty for the margin and first order | Never invent a cost | [full instructions](agents/06_profit.md) |
+
+**Analysis, written as code**
+
+| # | Agent | Role | Rule it can't break |
+|---|---|---|---|
+| 8 | [New-seller opportunity](pl/analysis.py) | Checks whether new brands already win in this niche | A missing launch date counts as unknown |
+| 9 | [Advertising economics](pl/analysis.py) | Finds the break-even ad cost for each order and click | Unknown ad prices are shown as unknown |
+| 10 | [Stress test](pl/analysis.py) | Tries a lower price, higher costs and slower sales | Too thin a margin in any case means wait |
+| 14 | [Evidence quality](pl/analysis.py) | Labels every number verified, estimated or unknown | Key unknowns block a buy signal |
 
 **Wholesale track**
 
